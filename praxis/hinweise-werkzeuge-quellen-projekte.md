@@ -19,7 +19,11 @@ Hier finden Sie Hinweise zu hilfreichen Ressourcen, Publikationen und Werkzeugen
 - [AG Digitale Geschichtswissenschaft](https://www.historikerverband.de/ueber-uns/arbeitsgruppen/ag-digitale-geschichtswissenschaft) – Arbeitsgruppe zu Digitaler Geschichtswissenschaft im Verband der Historiker*innen Deutschlands (VHD)
 - [NFDI4Memory](https://4memory.de) – eines von 27 Konsortien in Deutschland zum Aufbau einer langfristigen und nachhaltigen Forschungsdateninfrastruktur (Nationale Forschungsdateninfrastruktur (NFDI))
 
-#### Digitale Tools und Plattformen
+## Resourcen für das Selbststudium
+
+- [DARIAH-CH Training Series 2026–2027: Building Digital Skills for the Arts and Humanities](https://www.dariah.eu/2026/08/20/dariah-ch-training-series-2026-2027-building-digital-skills-for-the-arts-and-humanities) – 11 90-minutes sessions on fundamental digital topics in arts and digital humanities
+
+## Digitale Tools und Plattformen
 
 **Transkription**
 - [Transkribus](https://readcoop.eu/transkribus/) – Automatische Texterkennung und Transkription historischer Dokumente
