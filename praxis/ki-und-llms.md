@@ -16,7 +16,7 @@ KI-Chatbots wie *ChatGPT*, also *Large Language Models (LLMs)*, machen nur einen
 
 Wenn von KI-Chatbots wie *ChatGPT* o. Ä. gesprochen wird, ist die Rede von *LLMs (Large Language Models)*. Diese machen aber nur einen kleinen Teil der Technologien und Konzepte aus, die unter den Schirm der *künstlichen Intelligenz* fallen, wie {numref}`begriffsabgrenzung-ki` zeigt.
 
-*Künstliche Intelligenz* bezeichnet zunächst einmal nur die Theorie, dass menschliche Intelligenz von einer Maschine gezeigt wird. 
+*Künstliche Intelligenz* bezeichnet zunächst einmal nur das Ziel, dass Maschinen Aufgaben lösen, für die Menschen Intelligenz einsetzen. 
 
 *Machine Learning* (ML), eines der größten und schnellstwachsenden Forschungsgebiete der Informatik, ist ein Teilbereich von KI. ML-Algorithmen verwenden große Datensätze, um Muster zu erkennen und zu lernen, autonome Entscheidungen und Vorhersagen zu treffen {cite:p}`sarkarPracticalMachineLearning2018`. Neben ML stehen weitere Forschungsansätze, die unter *Künstliche Intelligenz* fallen, z. B. formale Logik, die aber heute seltener diskutiert werden. 
 
@@ -158,7 +158,9 @@ Wie oben beschrieben sind LLMs *Large Language Models*, also sehr große neurona
 - welche Sätze Sinn ergeben
 - wie Fragen und Antworten zusammenhängen
 
-Das LLM generiert die Ausgabe Textbaustein für Textbaustein, d. h. für jedes Wort wird vorhergesagt, welches darauffolgende Wort am wahrscheinlichsten ist.
+Das LLM generiert die Ausgabe Textbaustein für Textbaustein (sogenannte *Tokens*, meist Wörter oder Wortteile), d. h. für jeden Textbaustein wird vorhergesagt, welcher darauffolgende am wahrscheinlichsten ist.
+
+Damit aus einem solchen Modell ein Chatbot wird, der Anweisungen befolgt, wird es anschließend mit Beispieldialogen und menschlichen Bewertungen nachtrainiert.
 
 
 ## Fazit
@@ -168,6 +170,8 @@ ML ist abhängig von seiner Datenbasis und kann Biases seiner Trainingsdaten rep
 ML-Modelle sind statistische Systeme → Die *wahrscheinlichste* Antwort wird zurückgegeben.
 
 ML basiert oft auf sehr großen Modellen und benötigt entsprechende Ressourcen (Rechenleistung, Energie, Datenmengen).
+
+Neben kommerziellen Diensten gibt es offene Modelle, die sich lokal betreiben lassen. Das ist relevant, wenn mit unveröffentlichten Quellen oder personenbezogenen Daten gearbeitet wird.
 
 
 ## Quellen und weiterführende Links

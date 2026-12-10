@@ -21,11 +21,11 @@ Dazu einige Beispiele:
 :width: 600px
 :align: left
 
-Bei der Frage nach einem erfundenen Bürger Erfurts antwortet der KI-Chatbot überzeugend, aber faktisch falsch.
+Bei der Frage nach einem erfundenen Bürger Erfurts antwortet der KI-Chatbot überzeugend, aber faktisch falsch (ChatGPT, GPT-4o mini, Stand: Mai 2025).
 ```
 <br/>
 
-In {numref}`jakob-viehausen` antwortet *ChatGPT* bei der Frage nach einem erfundenen Erfurter Bürger mit halluzinierten Informationen, die in ihrer Fülle und Darstellung überzeugend echt wirken.
+In {numref}`jakob-viehausen` antwortet *ChatGPT* bei der Frage nach einem erfundenen Erfurter Bürger mit halluzinierten Informationen, die in ihrer Fülle und Darstellung überzeugend echt wirken. Neuere Modelle erkennen diese Frage inzwischen teilweise als Falle. Das Beispiel zeigt aber, wie überzeugend Halluzinationen wirken können.
 
 ```{figure} ../img/europa.png
 :alt: KI-generierte Europakarte mit Ländernamen. Viele Beschriftungen sind falsch platziert oder verballhornt, so steht Poland auf Großbritannien und Czechia zweimal auf der Karte
@@ -33,7 +33,7 @@ In {numref}`jakob-viehausen` antwortet *ChatGPT* bei der Frage nach einem erfund
 :width: 500px
 :align: left
 
-Soll eine Karte mit den Ländern Europas erzeugt werden, werden die Grenzen der KI schnell deutlich.
+Soll eine Karte mit den Ländern Europas erzeugt werden, werden die Grenzen der KI schnell deutlich (ChatGPT, Stand: Mai 2025).
 ```
 <br/>
 
@@ -43,7 +43,7 @@ Soll eine Karte mit den Ländern Europas erzeugt werden, werden die Grenzen der 
 :width: 500px
 :align: left
 
-Beim Generieren einer Karte mit europäischen Hauptstädten fallen noch stärkere Halluzinationen auf.
+Beim Generieren einer Karte mit europäischen Hauptstädten fallen noch stärkere Halluzinationen auf (ChatGPT, Stand: Mai 2025).
 ```
 <br/>
 
@@ -63,7 +63,7 @@ Es gibt verschiedene Arten algorithmischer Biases, die im Kontext von Machine-Le
 
 Im Kontext von Machine-Learning-Pipelines entstehen verschiedene Arten algorithmischer Biases: *historical, representation, measurement, aggregation, learning, evaluation* und *deployment bias*. 
 ```
-Viele dieser Biases liegen in der Verantwortung der Entwickler\*innen, aber gerade der *historical Bias* als auch der *deployment bias* wirken über die Entwicklung hinaus und erfordern auch ein verantwortungsbewusstes Handeln seitens der Nutzer\*innen.
+Viele dieser Biases liegen in der Verantwortung der Entwickler\*innen, aber gerade der *historical bias* und der *deployment bias* wirken über die Entwicklung hinaus und erfordern auch ein verantwortungsbewusstes Handeln seitens der Nutzer\*innen.
 
 
 ## Zitierte Literatur

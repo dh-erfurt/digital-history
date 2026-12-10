@@ -69,9 +69,9 @@ Nicht betrachtet werden hier Qualitätsmerkmale, die sich auf technologische Asp
 - Wie verhält sich die Technologie zum Gemeinwohl? 
     - Dient es vielen oder wenigen?
     - Fördert das Tool Bildung und Zugang zu Wissen?
-- Welche ökologischen Auswirkungen hat das Tool?
+- Hat das Tool ökologische Auswirkungen, etwa durch einen hohen Energieverbrauch?
     - Falls ja: Wird dies benannt? Gibt es Anstrengungen, die Auswirkungen zu reduzieren?
-- Besteht Gefahr für Manipulation oder Desinformation? (z. B. Bias in Trainingsdaten, algorithmische Bias / Fairness?)
+- Besteht Gefahr für Manipulation oder Desinformation? (z. B. Bias in Trainingsdaten, algorithmischer Bias / Fairness?)
     - Welche Schutzmechanismen / Eigenverpflichtungen gibt es dagegen?
     - Können Fehler gemeldet werden?
 

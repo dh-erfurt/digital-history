@@ -33,21 +33,19 @@ parts:
       - file: praxis/nlp-methoden-in-der-digital-history
   - file: praxis/kuenstliche-intelligenz
     sections:
-    #- file: praxis/ki-in-geschichte.md
-    - file: praxis/ki-und-llms.md
-    #- file: praxis/ki-texte-schreiben.mdsa
-    - file: praxis/llms-geschichtswissenschaft.md
-    - file: praxis/ki-erinnerungskultur.md
-    - file: praxis/ki-texte-schreiben.md
-    - file: praxis/prompting.md
-    - file: praxis/ki-fehler-beispiele.md
-    - file: praxis/ki-uni-richtlinien.md
-    - file: praxis/ki-werkzeugkritik.md
+    - file: praxis/ki-und-llms
+    - file: praxis/ki-fehler-beispiele
+    - file: praxis/prompting
+    - file: praxis/ki-texte-schreiben
+    - file: praxis/llms-geschichtswissenschaft
+    - file: praxis/ki-erinnerungskultur
+    - file: praxis/ki-uni-richtlinien
+    - file: praxis/ki-werkzeugkritik
     - file: praxis/werkzeuge
   - file: praxis/historische-netzwerkanalyse
   - file: praxis/geographische-daten
   - file: praxis/hinweise-werkzeuge-quellen-projekte
-- caption: Projekte
+- caption: Lehrprojekte
   chapters:
     - file: projekte/scan-zu-html
       sections:

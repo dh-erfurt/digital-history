@@ -49,37 +49,37 @@ Weitere Strategien, um die Ausgabe präzise an die eigenen Bedarfe anzupassen, s
 
 ### Zusammenfassung: Grund„regeln“ für effektive Prompts
 
-- Rolle definieren („Du bist ein/e Expert\*in für…“)
+- Rolle der KI definieren („Du bist ein/e Expert\*in für…“)
 - Zielgruppe nennen („erkläre das für Schüler\*innen einer Grundschule“)
 - Format festlegen (Liste, Gliederung, ausformulierter Text…)
 - Kontext geben (Fachrichtung, Tonfall, Anwendungsziel)
 
 ### Prompt Engineering im Kontext aktueller Modelle 
-Mit neueren Modellen wie GPT‑5 hat sich die Rolle des Prompt Engineerings weiterentwickelt. Die Modelle unterscheiden nun zwischen Standard- und Reasoning-Modellen:
+Mit neueren Modellen wie GPT‑5 (Stand: 2025) hat sich die Rolle des Prompt Engineerings weiterentwickelt. Die Anbieter unterscheiden nun zwischen Standard- und Reasoning-Modellen:
 
 - Standard-Modelle liefern schnelle Antworten für einfache oder klar strukturierte Aufgaben.
 
 - Reasoning-Modelle sind auf schrittweises Denken und komplexe Aufgaben ausgelegt. Sie eignen sich besonders, wenn logische Abfolgen, mehrere Zwischenschritte oder tiefere Analysen notwendig sind.
 
-Für einfache Fragen reicht oft ein kurzer, unkomplizierter Prompt im Standardmodus. Für komplexere Problemstellungen kann es hingegen sinnvoll sein, gezielt das Reasoning-Modell zu nutzen. Dieses lässt sich auch aktiv über den Prompt ansprechen (durch Formulierungen wie „Denke Schritt für Schritt“ oder „Überlege genau“).
+Für einfache Fragen reicht oft ein kurzer, unkomplizierter Prompt im Standardmodus. Für komplexere Problemstellungen kann es hingegen sinnvoll sein, gezielt das Reasoning-Modell zu nutzen. Welches Modell genutzt wird, legt man meist in der Oberfläche fest. Teils entscheidet der Dienst auch automatisch. Formulierungen wie „Denke Schritt für Schritt“ oder „Überlege genau“ können aber auch bei Standardmodellen ausführlichere Zwischenschritte auslösen.
 
 Bewährte „Prompting-Tricks“ – wie Few-Shot-Beispiele, Schritt-für-Schritt-Anweisungen oder die Definition einer Rolle – können nach wie vor hilfreich sein, insbesondere für komplexe oder stark strukturierte Aufgaben. Gleichzeitig sollten Nutzer\*innen sich bewusst machen, welchen Modus sie einsetzen, um die Ergebnisse besser steuern und reproduzieren zu können.
 
 ## Worauf kann Prompt Engineering keinen Einfluss nehmen?
 
-Auch wenn klar formulierte Prompts helfen können, eine bessere Ausgabe zu erhalten, gibt es Grenzen, auf die Prompt Engineering keinen Einfluss hat. Diese betreffen grundlegende Eigenschaften und Beschränkungen von KI-Modellen, sowie die Daten, auf denen sie trainiert wurden.
+Auch wenn klar formulierte Prompts helfen können, eine bessere Ausgabe zu erhalten, gibt es Grenzen, auf die Prompt Engineering keinen Einfluss hat. Diese betreffen grundlegende Eigenschaften und Beschränkungen von KI-Modellen sowie die Daten, auf denen sie trainiert wurden.
 
 
 ```{dropdown} Exkurs: Welche Daten liegen ChatGPT zugrunde?
 
-Die Antworten von Sprachmodellen wie ChatGPT beruhen auf dem Training auf umfangreichen Textmengen, die zum großen Teil aus öffentlich zugänglichen Quellen stammen. OpenAI selbst hat keine vollständige, öffentlich verfügbare Liste aller verwendeten Datensätze veröffentlicht. Einige der bekanntesten Quellen lassen sich dennoch identifizieren. Diese sind:
+Die Antworten von Sprachmodellen wie ChatGPT beruhen auf dem Training auf umfangreichen Textmengen, die zum großen Teil aus öffentlich zugänglichen Quellen stammen. OpenAI selbst hat keine vollständige, öffentlich verfügbare Liste aller verwendeten Datensätze veröffentlicht. Für das Vorgängermodell GPT-3 (2020) sind die wichtigsten Quellen jedoch beschrieben. Diese sind:
 
 - **Common Crawl**, ein Internet-Corpus. Eigenbeschreibung: „The Common Crawl corpus contains petabytes of data, regularly collected since 2008...stored on Amazon Web Services’ Public Data Sets and on multiple academic cloud platforms across the world“ [[Common Crawl](https://commoncrawl.org/overview)]
 - **WebText2**, ein Datenset, das Inhalte enthält, die als Links in populären Reddit-Beiträgen (mindestens drei Upvotes) geteilt wurden; d. h. es sind Inhalte, die von Nutzenden als besonders relevant oder interessant bewertet wurden
 - **Internetbasierte Buchkorpora** aus offen lizenzierten Sammlungen wie Project Gutenberg oder anderen Open-Access-Plattformen zu digitalisierten Büchern
 - **Wikipedia**
 
-Quelle: Dennis Layton, ChatGPT — Show me the Data Sources, 30.1.2023, Medium, https://medium.com/@dlaytonj2/chatgpt-show-me-the-data-sources-11e9433d57e8
+Quelle: {cite:t}`Brown2020`, Tabelle 2.2; Dennis Layton, ChatGPT — Show me the Data Sources, 30.1.2023, Medium, https://medium.com/@dlaytonj2/chatgpt-show-me-the-data-sources-11e9433d57e8
 
 Über Partnerschaften mit Unternehmen wurden weitere, ansonsten kostenpflichtige Inhalte einbezogen, in Deutschland beispielsweise mit Axel Springer ([Mitteilung von OpenAI zur Partnerschaft mit Axel Springer](https://openai.com/index/axel-springer-partnership/)).
 ```
@@ -95,3 +95,8 @@ https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineerin
 
 Introduction to ChatGPT Edu: Your AI-Powered Academic Companion
 https://academy.openai.com/public/collections/chatgpt-on-campus-2025-03-20
+
+## Zitierte Literatur
+```{bibliography}
+:filter: docname in docnames
+```
