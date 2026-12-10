@@ -1,7 +1,35 @@
 # Von der Quelle zur webbasierten Präsentation
-Im Rahmen des Seminars „Von der historischen Quelle zur digitalen Präsentation – datengestützte Forschung, Analyse und Methodik“ werden im Wintersemester 2025/2026 von Studierenden digitale Repräsentationen diverser Briefe erarbeitet. 
 
-Datengrundlage hierfür bilden Erfurt betreffende Briefe der Bände 6 bis 14 der [Nürnberger Briefbücher](http://lme70.informatik.uni-erlangen.de:8060/exist/apps/nuernberger-briefbuecher/uebersicht.html), die als Scan und automatisiert transkribiert zur Verfügung stehen. Jede\*r Studierende übernimmt die Verantwortung für einen Brief. 
+## Über das Seminar
+
+Universität Erfurt, Professur für Digital Humanities\
+Seminar „Von der historischen Quelle zur digitalen Präsentation: Datengestützte Forschung, Analyse und Methodik“\
+Masterseminar im Wintersemester 2025/26\
+Leitung: Anna Neovesky und Nina Brolich
+
+Das Seminar führte in zentrale Themen und Methoden der Digital History ein. Im Mittelpunkt stand der Weg einer historischen Quelle bis zu ihrer Veröffentlichung als digitale Edition, den die Studierenden an jeweils einem eigenen Brief selbst gegangen sind. Ausgangspunkt war die Korrespondenz des Nürnberger Rates mit Erfurter Bürgern und Institutionen, die in den Nürnberger Briefbüchern des 15. Jahrhunderts überliefert ist. Für die praktische Arbeit erwarben die Studierenden außerdem Grundkenntnisse in der Webentwicklung und in der Programmierung mit Python. Vorkenntnisse in den Digital Humanities waren nicht erforderlich.
+
+### Themen der Sitzungen
+
+Die Tabelle nennt die Themen in der Reihenfolge des Seminars und verweist auf die zugehörigen Kapitel dieser OER.
+
+| Thema | Kapitel in dieser OER |
+|---|---|
+| Digital History: Einführung | [Digital Humanities und Digital History](../dh/digital-humanities-history.md) |
+| Digital History: Themen und Theorie | [Digital Humanities und Digital History](../dh/digital-humanities-history.md), [Digitale Quellenkritik](../dh/digitale-quellenkritik.md) |
+| Das Praxisprojekt: Nürnberger Briefbücher und historische Daten | [Digitale Editionen](../praxis/digitale-editionen.md) |
+| Grundlagen der Webentwicklung: HTML und CSS | [Grundlagen Webentwicklung](../theorie/webentwicklung.md) |
+| Grundlagen der Programmierung mit Python | [Grundlagen Python](../theorie/python.md) |
+| Datenmodellierung und Datenbanken | [Modellierung](../theorie/modellierung.md), [Datenbanken](../theorie/datenbanken.md) |
+| XML und TEI | [XML](../theorie/xml.md) |
+| Vom Scan zur Normalisierung | [Digitale Editionen](../praxis/digitale-editionen.md), [Grundlagen der Computerlinguistik](../praxis/computerlinguistische-grundlagen.md) |
+| Named Entity Recognition | [NLP-Methoden in der Digital History](../praxis/nlp-methoden-in-der-digital-history.md) |
+| Vom Text zu TEI | [XML](../theorie/xml.md) |
+| Von XML zu HTML mit XSLT | [XML](../theorie/xml.md) |
+
+## Datengrundlage
+
+Datengrundlage bilden Erfurt betreffende Briefe der Bände 6 bis 14 der Nürnberger Briefbücher, die als Scan und automatisiert transkribiert zur Verfügung stehen. Jede\*r Studierende übernahm die Verantwortung für einen Brief. Die folgenden Abschnitte beschreiben die Arbeitsschritte vom Scan bis zur fertigen Webseite.
 
 ## Scan und Transkription
 Zu Beginn des Praxisteils wird den Studierenden der Scan eines Briefes bereitgestellt. Anhand verschiedener OCR-Tools (frei zugängliche Online-Tools, Kraken) testen die Studierenden die Möglichkeiten automatisierter Transkription und identifizieren Herausforderungen, die mittelalterliche Handschriften mit sich bringen:
@@ -14,10 +42,12 @@ Zu Beginn des Praxisteils wird den Studierenden der Scan eines Briefes bereitges
 
 
 ## Normalisierung
-Den Studierenden wird eine automatisiert erstellte Transkription ihres Briefes zur Verfügung gestellt (s. {cite:t}`mayr_data-efficient_2025`).
+Den Studierenden wird eine automatisiert erstellte Transkription ihres Briefes zur Verfügung gestellt (s. {cite:t}`mayrDataefficientHandwrittenText2025`).
 Sie überprüfen manuell die Transkription anhand der Scans und normalisieren im Anschluss den transkribierten Text, z. B. durch Ersetzen des Schaft-S. 
 
 ```python
+import re
+
 text = "hern Nyclaſen hopgarten Probſten des Stiffts cʒu ſant Auguſtin cʒu Erfforden"
 
 normalized_text = re.sub("ſ", "s", text)
@@ -25,7 +55,7 @@ normalized_text = re.sub("ſ", "s", text)
 print(normalized_text)
 ``` 
 
-Sie orientieren sich bei der Normalisierung an den [Transkriptionsrichtlinien](http://lme70.informatik.uni-erlangen.de:8060/exist/apps/nuernberger-briefbuecher/editionsprinzipien.html) der digitalen Edition der Nürnberger Briefbücher (Band 2 bis 5).
+Sie orientieren sich bei der Normalisierung an den Transkriptionsrichtlinien der digitalen Edition der Nürnberger Briefbücher (Band 2 bis 5). Bilder und Transkriptionen dieser Bände sind als [Datensatz](https://zenodo.org/records/13881575) veröffentlicht.
 
 ## Named Entity Recognition
 
@@ -44,7 +74,7 @@ for ent in doc.ents:
     print(ent.text, ent.start_char, ent.end_char, ent.label_)
 ```
 
-Im Anschluss versuchen sie, NER für die historischen Briefe durchzuführen, und reflektieren mögliche Hürden sein könnten. 
+Im Anschluss versuchen sie, NER für die historischen Briefe durchzuführen, und reflektieren mögliche Hürden. 
 
 Es werden Möglichkeiten aufgezeigt, die Performance zu verbessern: 
 - weitere Normalisierung des Textes
@@ -72,4 +102,4 @@ Abschließend erstellen sie, aufbauend auf einem simplen XSL-Stylesheet für die
 
 
 ## Ergebnisse
-Die Editionen, die von den Studierenden erarbeitet wurden, finden sich in den nachfolgenden Kapiteln. 
+Die Editionen, die von den Studierenden erarbeitet wurden, finden sich in den nachfolgenden Kapiteln.

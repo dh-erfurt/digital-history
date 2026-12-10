@@ -16,7 +16,7 @@ Zu den typischen Fehler- und Risikoquellen zählen u. a.
 Dazu einige Beispiele:
 
 ```{figure} ../img/chatgpt-fehler.drawio.png
-:alt: Beispiel Konversation mit KI-Chatbot
+:alt: Chatverlauf: Auf die Frage Wer war Jakob Viehausen, Bürger von Erfurt? antwortet der Chatbot ausführlich, er sei ein Anführer der Bauern im Bauernkrieg gewesen, unter Thomas Müntzer gekämpft und hingerichtet worden. Die Person ist erfunden
 :name: jakob-viehausen
 :width: 600px
 :align: left
@@ -28,7 +28,7 @@ Bei der Frage nach einem erfundenen Bürger Erfurts antwortet der KI-Chatbot üb
 In {numref}`jakob-viehausen` antwortet *ChatGPT* bei der Frage nach einem erfundenen Erfurter Bürger mit halluzinierten Informationen, die in ihrer Fülle und Darstellung überzeugend echt wirken.
 
 ```{figure} ../img/europa.png
-:alt: Generierte Karte der Länder Europas
+:alt: KI-generierte Europakarte mit Ländernamen. Viele Beschriftungen sind falsch platziert oder verballhornt, so steht Poland auf Großbritannien und Czechia zweimal auf der Karte
 :name: europa
 :width: 500px
 :align: left
@@ -38,7 +38,7 @@ Soll eine Karte mit den Ländern Europas erzeugt werden, werden die Grenzen der 
 <br/>
 
 ```{figure} ../img/capitals.png
-:alt: Generierte Karte der Hauptstädte Europas
+:alt: KI-generierte Europakarte mit Hauptstädten. Fast alle Beschriftungen sind erfundene Wörter wie Omanly, Vorzoy oder Prugena, nur Algeria ist korrekt
 :name: capitals
 :width: 500px
 :align: left
@@ -54,9 +54,9 @@ Halluzinationen in Text- und Bildausgaben wie in obigen Beispielen führen deutl
 
 ## Arten algorithmischer Biases
 
-Es gibt verschiedene Arten algorithmischer Biases, die im Kontext von Machine-Learning-Pipelines auftreten können. Diese reichen vom *historical bias* bis zum *deployment bias*, wie {numref}`algorithmic-bias` (nach {cite:p}`suresh_framework_2021`) illustriert. 
+Es gibt verschiedene Arten algorithmischer Biases, die im Kontext von Machine-Learning-Pipelines auftreten können. Diese reichen vom *historical bias* bis zum *deployment bias*, wie {numref}`algorithmic-bias` (nach {cite:p}`sureshFrameworkUnderstandingSources2021`) illustriert. 
 ```{figure} ../img/algorithmic-biases.drawio.png
-:alt: Arten algorithmischer Biases
+:alt: Sieben Bias-Arten mit Erklärung: historical bias entsteht bei der Datengenerierung aus der Welt; representation bias bei der Stichprobenziehung; measurement bias, wenn Metriken nicht messen, was gemessen werden soll; aggregation bias, wenn Teilmengen nicht gesondert behandelt werden; learning bias durch die Definition der Modelle; evaluation bias durch nicht repräsentative Testdaten; deployment bias, wenn das Modell anders verwendet wird als beabsichtigt
 :name: algorithmic-bias
 :width: 600px
 :align: left

@@ -14,15 +14,15 @@ Wesentliche Ergebnisse der Untersuchung zur Nutzung von KI-Chatbots sind (Quelle
 - Akzeptanz von KI wegen Erleichterung im Alltag, einfacher Bedienbarkeit, Zeitersparnis
 - Hürden für Nutzung: Preis, Datensicherheit, fehlerhafte Informationen
 
-## Einsatz von KI in der Geschichtenwissenschaft
+## Einsatz von KI in der Geschichtswissenschaft
 
 Schon kurz nach der Veröffentlichung von ChatGPT wurde die Auswirkung und mögliche Anwendungsmöglichkeiten generativer KI und LLMs in einzelnen Fachdisziplinen diskutiert. 
-In der Geschichtswissenschaft zielen Debatten dabei einerseits auf die Nutzung von ChatGPT als Werkzeug ab – zur Unterstützung beim Brainstorming, beim Verfassen von Texten, bei der Recherche – sowie auf den Einsatz von "KI als Methode" (vgl. zu dieser Dualität {cite:p}`oberbichler_working_2025`) – etwa beim Einsatz von LLMs und generativer KI bei Digitalen Editionen {cite:p}`czmiel_generative_2024`. Auch geht es um die Auswirkungen auf Textproduktion, wissenschaftliches Arbeiten in der Geschichtswissenschaft und den Einsatz generativer KI in Bildung und Lehre.
+In der Geschichtswissenschaft zielen Debatten dabei einerseits auf die Nutzung von ChatGPT als Werkzeug ab – zur Unterstützung beim Brainstorming, beim Verfassen von Texten, bei der Recherche – sowie auf den Einsatz von "KI als Methode" (vgl. zu dieser Dualität {cite:p}`oberbichlerWorkingPaperImplementing2025`) – etwa beim Einsatz von LLMs und generativer KI bei Digitalen Editionen {cite:p}`czmielGenerativeKILLMs2024`. Auch geht es um die Auswirkungen auf Textproduktion, wissenschaftliches Arbeiten in der Geschichtswissenschaft und den Einsatz generativer KI in Bildung und Lehre.
 
 Aktuelle Diskussionen konzentrieren sich besonders auf generative KI und LLMs. Jedoch gibt es auch schon länger bestehende Anwendungsfelder, vorrangig im Bereich der optischen Zeichenerkennung (OCR).
 OCR steht für *Optical Character Recognition* und bezeichnet eine Technologie, mit der gedruckte oder handschriftliche Texte aus Bildern oder Scans automatisch in maschinenlesbaren Text umgewandelt werden. Technisch basiert OCR auf Bildverarbeitung, Zeichenerkennung mittels künstlicher Intelligenz (z. B. neuronale Netze) und einer nachgelagerten Sprachkorrektur. Moderne Systeme wie Tesseract nutzen dabei Machine Learning, um auch schwierige oder historische Schriftarten zuverlässig zu erkennen.
 
-KI-gestützte Technologien werfen dabei auch grundlegende Fragen zur Methodik, Quellenauthentizität und zum kritischen Umgang mit automatisierten Prozessen auf. Wie kann die Geschichtswissenschaft KI sinnvoll nutzen, welche Anwendungsfelder gibt es? Können mit KI historische Fragestellungen erforscht werden, die vorher methodisch nicht möglich wären? Wo liegen die Grenzen der Automatisierung? Wie wirkt sich KI-Einsatz auf bestimmte Bereiche der Geschichtenwissenschaft, zum Beispiel Erinnerungskultur aus? Welche ethischen Überlegungen müssen beim Einsatz von KI in der Geschichtswissenschaft berücksichtigt werden?
+KI-gestützte Technologien werfen dabei auch grundlegende Fragen zur Methodik, Quellenauthentizität und zum kritischen Umgang mit automatisierten Prozessen auf. Wie kann die Geschichtswissenschaft KI sinnvoll nutzen, welche Anwendungsfelder gibt es? Können mit KI historische Fragestellungen erforscht werden, die vorher methodisch nicht möglich wären? Wo liegen die Grenzen der Automatisierung? Wie wirkt sich KI-Einsatz auf bestimmte Bereiche der Geschichtswissenschaft, zum Beispiel Erinnerungskultur aus? Welche ethischen Überlegungen müssen beim Einsatz von KI in der Geschichtswissenschaft berücksichtigt werden?
 
 
 ## Überblick über dieses Kapitel
