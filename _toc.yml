@@ -47,10 +47,6 @@ parts:
   - file: praxis/historische-netzwerkanalyse
   - file: praxis/geographische-daten
   - file: praxis/hinweise-werkzeuge-quellen-projekte
-#    sections:
-#    - file: praxis/werkzeuge
-#    - file: praxis/projekte
-#    - file: praxis/literatur
 - caption: Projekte
   chapters:
     - file: projekte/scan-zu-html
@@ -62,6 +58,13 @@ parts:
       - file: projekte/letter-10
       - file: projekte/letter-15
       - file: projekte/letter-16
+    - file: projekte/martha-glass/uebersicht
+      sections:
+      - file: projekte/martha-glass/einfuehrung
+      - file: projekte/martha-glass/annotation
+      - file: projekte/martha-glass/lexikonbasiert
+      - file: projekte/martha-glass/ml-llm
+      - file: projekte/martha-glass/poster
 - caption: Bibliografie
   chapters:
     - file: bibliography

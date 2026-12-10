@@ -9,13 +9,13 @@ Bei der Transkription von historischen Quellen kommt oft *Optical Character Reco
 Ein zentrales Anwendungsfeld von LLMs ist nicht nur das Verfassen, sondern auch das Verstehen und die Analyse von Texten. Für die Geschichtswissenschaften hilfreich können u. a. *Named Entity Recognition*, *Sentiment Analysis*, *Topic Modelling* und *Stilometrie*-Analysen sein. Diese Methoden werden vor allem dann eingesetzt, wenn große Textmengen schnell und systematisch analysiert werden sollen.
 
 ## Fazit 
-LLMs können auf vielfältige Art und Weise zu einem vertieften Textverständnis beitragen – angefangen von Zusammenfassungen und „Übersetzungen“ in leichte Sprache über Verfeinerung automatischer Transkription bis hin zur computergestützten Textanalyse. Methoden wie  *NER*, *Sentiment Analysis* eröffnen neue Herangehensweisen an die Analyse historischer Quellen. Auf ihrer Basis können Daten ausgewertet und visualisiert werden – u. a. können identifizierte Entitäten (Personen, Orte, ...) in Beziehungsnetzwerken dargestellt, chronologische Zusammenhänge können erschlossen und Entitäten mit Ortsbezug können auf Karten projiziert werden.
+LLMs können auf vielfältige Art und Weise zu einem vertieften Textverständnis beitragen – angefangen von Zusammenfassungen und „Übersetzungen“ in leichte Sprache über Verfeinerung automatischer Transkription bis hin zur computergestützten Textanalyse. Methoden wie *NER* oder *Sentiment Analysis* eröffnen neue Herangehensweisen an die Analyse historischer Quellen. Auf ihrer Basis können Daten ausgewertet und visualisiert werden – u. a. können identifizierte Entitäten (Personen, Orte, ...) in Beziehungsnetzwerken dargestellt, chronologische Zusammenhänge können erschlossen und Entitäten mit Ortsbezug können auf Karten projiziert werden.
 
 
-# Quellen und weiterführende Ressourcen
+## Quellen und weiterführende Ressourcen
 Die Chancen und Herausforderungen von LLMs in der Geschichtswissenschaft schlüsselt auch [dieser](https://dhdhi.hypotheses.org/9197) Blogbeitrag auf. 
 
-## Zitierte Literatur
+### Zitierte Literatur
 ```{bibliography}
 :filter: docname in docnames
 ```

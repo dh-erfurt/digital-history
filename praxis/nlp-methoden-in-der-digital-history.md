@@ -1,18 +1,18 @@
 # NLP-Methoden in der Digital History
-*Natural Language Processing (NLP)* befasst sich damit, wie Computer natürliche Sprache interpretieren, analysieren und generieren können. Für die Geschichtswissenschaft ermöglicht NLP neue Möglichkeiten der Erschließung großer Textmengen. Dabei reicht das Spektrum der Anwendungen von der Erkennung und Klassifizierung historischer Personen und Orte zur Analyse von Stimmungen, Schreibstilen oder sozialen Netzwerken.
+*Natural Language Processing (NLP)* befasst sich damit, wie Computer natürliche Sprache interpretieren, analysieren und generieren können. Für die Geschichtswissenschaft ermöglicht NLP neue Möglichkeiten der Erschließung großer Textmengen. Dabei reicht das Spektrum der Anwendungen von der Erkennung und Klassifizierung historischer Personen und Orte bis zur Analyse von Stimmungen, Schreibstilen oder sozialen Netzwerken.
 
 ## Optical Character Recognition (OCR)
-Um NLP-Methoden auf historische Texte anwenden zu können, müssen sie in maschinenlesbarer Form vorliegen. Da viele Quellen nur als Scans zur Verfügung stehen, ist *Optical Character Recognition (OCR)* als Zwischenschritt notwendig. Dabei werden Zeichenfolgen und Texte automatisch aus gescannten Bildern extrahiert. Gerade historische Texte bringen hier besondere Herausforderungen mit sich: Alte Druckschriften wie Fraktur, verblasste Tinte, beschädigte Seiten und wenig normierte Sprache erschweren den Prozess. Spezialisierte OCR-Engines wie *Tesseract*, *eSriptorium*, *Kraken* und *Transkribus* bieten Modelle, die auf historische Schriften optimiert wurden. Trotzdem ist häufig Finetuning dieser Modelle nötig und eine Post-OCR-Korrektur bleibt unverzichtbar. Mit dem Aufkommen von leistungsstarken LLMs (s. [Künstliche Intelligenz](kuenstliche-intelligenz.md)) ergeben sich hier neue Potenziale, den OCR-Prozess zu optimieren.
+Um NLP-Methoden auf historische Texte anwenden zu können, müssen sie in maschinenlesbarer Form vorliegen. Da viele Quellen nur als Scans zur Verfügung stehen, ist *Optical Character Recognition (OCR)* als Zwischenschritt notwendig. Dabei werden Zeichenfolgen und Texte automatisch aus gescannten Bildern extrahiert. Gerade historische Texte bringen hier besondere Herausforderungen mit sich: Alte Druckschriften wie Fraktur, verblasste Tinte, beschädigte Seiten und wenig normierte Sprache erschweren den Prozess. Spezialisierte OCR-Engines wie *Tesseract*, *eScriptorium*, *Kraken* und *Transkribus* bieten Modelle, die auf historische Schriften optimiert wurden. Trotzdem ist häufig Finetuning dieser Modelle nötig und eine Post-OCR-Korrektur bleibt unverzichtbar. Mit dem Aufkommen von leistungsstarken LLMs (s. [Künstliche Intelligenz](kuenstliche-intelligenz.md)) ergeben sich hier neue Potenziale, den OCR-Prozess zu optimieren.
 
 
 ## Named Entity Recognition
-*Named Entity Recognition (NER)* bezeichnet die Aufgabe, Entitäten in Texten zu erkennen und zu klassifizieren (z. B. Personen, Orte, Organisationen, Zeitangaben etc.) {cite:p}`li_survey_2022`. Gerade im Kontext der Geschichtswissenschaften ist es hilfreich, zu wissen, wer in historischen Quellen erwähnt wird und welche Orte und Institutionen dabei eine Rolle spielen. *NER* ist also eine wichtige Basis für weitergehende Analysen, z. B. für die Untersuchung historischer Kommunikationsnetze, geografischer Bezüge oder institutioneller Strukturen.
+*Named Entity Recognition (NER)* bezeichnet die Aufgabe, Entitäten in Texten zu erkennen und zu klassifizieren (z. B. Personen, Orte, Organisationen, Zeitangaben etc.) {cite:p}`liSurveyDeepLearning2022`. Gerade im Kontext der Geschichtswissenschaften ist es hilfreich, zu wissen, wer in historischen Quellen erwähnt wird und welche Orte und Institutionen dabei eine Rolle spielen. *NER* ist also eine wichtige Basis für weitergehende Analysen, z. B. für die Untersuchung historischer Kommunikationsnetze, geografischer Bezüge oder institutioneller Strukturen.
 
-Gängige Python-Bibliotheken wie *spaCy*, *NLTK* oder *Stanford NER* bieten derartige Funktionalität einsatzfertig an und lassen sich darüber hinaus für spezifische Korpora trainieren, was bei historischen Texten aufgrund abweichender Orthografie, Ausdrucksweise und Zeichensetzung häufig nötig ist. 
+Gängige Python-Bibliotheken wie *spaCy*, *NLTK* oder *Stanza* (Stanford NLP Group) bieten derartige Funktionalität einsatzfertig an und lassen sich darüber hinaus für spezifische Korpora trainieren, was bei historischen Texten aufgrund abweichender Orthografie, Ausdrucksweise und Zeichensetzung häufig nötig ist. 
 Auch LLMs, deren Hauptaufgabe es ist, Sprache zu verstehen, haben sich als sehr hilfreich für *NER* erwiesen.
 
 ```{figure} ../img/ner.png
-:alt: Beispiel Named Entity Recognition
+:alt: Text über Erfurt mit farbig markierten Entitäten: Orte (LOC) wie Erfurt, Thüringen und Erfurter Dom; Organisationen (ORG) wie Freistaat Thüringen, Bundesarbeitsgericht, Universität Erfurt, Fachhochschule Erfurt und Bistum Erfurt; sonstige Angaben (MISC) wie 1991 und 220.000
 :name: ner
 :align: left
 
@@ -74,7 +74,7 @@ Eine *Sentiment-* bzw. *Emotionsanalyse* des obigen Zeitungsartikels mittels *Ch
 
 ## Textklassifikation
 Textklassifikation umfasst eine Vielzahl von Methoden, die Texte nach Merkmalen wie Genre, Thema, Stil oder Autorenschaft systematisch einordnen und analysieren. So lassen sich große Textkorpora strukturieren, Muster erkennen und historische Zusammenhänge besser verstehen.
-Ein Beispiel dafür ist Stilometrie – die Analyse individueller Schreibstile anhand sprachlicher Merkmale (z. B. Wortwahl, Satzstruktur). Ein Ziel kann hier beispielsweise sein, Autorenschaft zu erkennen oder mehrere Autoren in einem Text abzugrenzen.
+Ein Beispiel dafür ist Stilometrie – die Analyse individueller Schreibstile anhand sprachlicher Merkmale (z. B. Wortwahl, Satzstruktur). Ein Ziel kann hier beispielsweise sein, Autorenschaft zu erkennen oder mehrere Autor\*innen in einem Text abzugrenzen.
 
 Für den kurzen Abschnitt aus obigem Beispiel trifft *ChatGPT* folgende Stilometrie-Analyse.
 
@@ -91,7 +91,7 @@ Auch bei der Stilometrie ist die Methode besonders sinnvoll im Kontext von groß
 
 ## Quellen und weiterführende Ressourcen
 Es gibt viele hilfreiche Online-Ressourcen zum Thema NLP, z. B. 
-- [Überblick/Tutorial zu Named Entity Recognition mit Python](https://www.geeksforgeeks.org/named-entity-recognition/)
+- [Überblick/Tutorial zu Named Entity Recognition mit Python](https://www.geeksforgeeks.org/nlp/named-entity-recognition/)
 - [Einführung/Tutorial zu Topic Modelling mit Python](https://python-textbook.pythonhumanities.com/04_topic_modeling/04_01_01_intro.html)
 
 ## Zitierte Literatur

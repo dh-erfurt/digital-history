@@ -22,7 +22,7 @@ Im Gegensatz zu HTML, der Auszeichnungssprache für Webseiten, beschreibt XML di
 
 XML verwendet eine hierarchische Struktur bzw. eine Baumform zur Strukturierung der Daten. Es ist möglich, eigene *Tags* (z. B. `buch`, `autor`) zu definieren, XML legt lediglich die Syntax fest. Wichtig ist vor allem, dass jeder öffnende Tag einen schließenden Tag hat und die Verschachtelung korrekt ist, d. h. Tags nicht überlappen dürfen. 
 
-Zwar ist die Benennung der Tags grundsätzlich frei, sie sollte aber aussagekräftig, konsistent und fachlich sinnvoll sein. So ist <titel> besser verständlich als ein unspezifisches <t1>. Oft orientiert man sich an den Inhalten oder am Anwendungsgebiet (z. B. <gedicht>, <vers> in einer Edition von Gedichten). Einheitliche Benennungen erleichtern sowohl das Lesen durch Menschen als auch die Verarbeitung durch Maschinen.
+Zwar ist die Benennung der Tags grundsätzlich frei, sie sollte aber aussagekräftig, konsistent und fachlich sinnvoll sein. So ist `<titel>` besser verständlich als ein unspezifisches `<t1>`. Oft orientiert man sich an den Inhalten oder am Anwendungsgebiet (z. B. `<gedicht>`, `<vers>` in einer Edition von Gedichten). Einheitliche Benennungen erleichtern sowohl das Lesen durch Menschen als auch die Verarbeitung durch Maschinen.
 
 ### Weitere zentrale XML-Konzepte
 Zentral für XML sind darüber hinaus:
@@ -66,17 +66,17 @@ Der volle Umfang des TEI-Vokabulars ist [hier](https://tei-c.org/release/doc/tei
 
 ### Beispiel
 ```{figure} ../img/shakespeare-sonnet.png
-:alt: Shakespeare-Sonnett
+:alt: Druckseite von Shakespeares Sonett 130 in früher Schreibweise mit langem s, Überschrift 130 und vierzehn Versen; die letzten beiden Verse sind eingerückt
 :name: sonnet
 :align: left
 :width: 800px
 
-Shakespeares Sonnett 130 als Beispiel für TEI-Codierung [[Quelle Bild](https://books.openedition.org/oep/688#tocfrom1n2)]
+Shakespeares Sonett 130 als Beispiel für TEI-Codierung [[Quelle Bild](https://books.openedition.org/oep/688#tocfrom1n2)]
 ```
 <br/>
 
 
-Dieses Sonnett kann folgendermaßen in TEI codiert werden:
+Dieses Sonett kann folgendermaßen in TEI codiert werden:
 ```xml
 <lg type="sonnet">
     <head>130</head>
@@ -99,7 +99,7 @@ Dieses Sonnett kann folgendermaßen in TEI codiert werden:
 </lg>
 
 ```
-[Quelle Beispiel](https://www.dh.unibe.ch/dienstleistungen/tei/index_ger.html)
+[Quelle Beispiel: TEI-Crashkurs der Digital Humanities an der Universität Bern, archivierte Fassung](http://web.archive.org/web/20250326072339/https://www.dh.unibe.ch/dienstleistungen/tei/index_ger.html)
 
 ### Weitere Beispiele
 - [Editionsrichtlinien "Der Sturm" (digitale Quellenedition zur Geschichte der internationalen Avantgarde)](https://sturm-edition.de/edition.html)
@@ -141,9 +141,9 @@ Es gibt online XSLT-Prozessoren, mit denen man sein Stylesheet testen kann, z. B
 
 ```
 
-- `<xsl:template\>` definiert ein Template, das mit *match* einen Tag des XML-Dokuments anspricht
-    - `match="\\"` spricht das Root-Element des XML-Dokuments an, d. h. das ganze Dokument
-- `<xsl:apply-templates\>` wendet das Template auf das aktuelle Element an 
+- `<xsl:template>` definiert ein Template, das mit `match` einen Tag des XML-Dokuments anspricht
+    - `match="/"` spricht den Wurzelknoten des XML-Dokuments an, d. h. das ganze Dokument
+- `<xsl:apply-templates/>` wendet die passenden Templates auf die Kindelemente des aktuellen Elements an
 
 Die Funktionsweise wird anhand eines zweiten Beispiels klarer:
 
@@ -204,7 +204,7 @@ Wenn ein `<title>`-Element gefunden wird, wird daraus eine HTML-Überschrift `<h
     </book>
     <book>
         <title>Effi Briest</title>
-        <author>Theodor Fontante</author>
+        <author>Theodor Fontane</author>
         <year>1895</year>
     </book>
 </books>
@@ -237,19 +237,23 @@ Mit \<xsl:if\> wird eine Bedingung anhand des XML-Inhaltes überprüft.
 z. B.
 ```xml
 <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0">
-    <xsl:template match="/">
-        <html>
-            <body>
-                <xsl:apply-templates select="books/book">
-                <xsl:sort select="year" data-type="number" order="ascending"/>
-                </xsl:apply-templates>
-            </body>
-        </html>
-    </xsl:template>
+   <xsl:template match="/">
+      <html>
+         <body>
+            <xsl:apply-templates/>
+         </body>
+      </html>
+   </xsl:template>
+   <xsl:template match="book">
+      <h2><xsl:value-of select="title"/></h2>
+      <xsl:if test="year &lt; 1900">
+         <p>Klassiker</p>
+      </xsl:if>
+   </xsl:template>
 </xsl:stylesheet>
 ```
 
-In XML-Code müssen spitze Klammern (<, >) *escapet* werden, wie z. B. hier in der Bedingung, dass Bücher mit Erscheinungsjahr vor 1900 als Klassiker ausgezeichnet werden.
+In XML-Code müssen spitze Klammern (`<`, `>`) *escapet* werden, wie hier in der Bedingung `year &lt; 1900`, mit der Bücher mit einem Erscheinungsjahr vor 1900 als Klassiker ausgezeichnet werden.
 
 #### \<xsl:sort\>-Element
 Mit \<xsl:sort\> kann man die Inhalte sortieren.
@@ -275,6 +279,6 @@ Weitere Elemente und Möglichkeiten eines XSL-Stylesheets finden sich u. a. hier
 
 ## Weiterführende Informationen
 - TEI Dokumentation: https://tei-c.org/release/doc/tei-p5-doc/de/html/
-- Crashkurs TEI: https://www.dh.unibe.ch/dienstleistungen/tei/index_ger.html
+- Crashkurs TEI der Universität Bern (archivierte Fassung): http://web.archive.org/web/20250326072339/https://www.dh.unibe.ch/dienstleistungen/tei/index_ger.html
 - Elsner, Frank: Einführung in XML. https://www.home.uni-osnabrueck.de/elsner/Skripte/xml.pdf
 - Thilo Rottach, Sascha Groß. XML kompakt: die wichtigsten Standards. Spektrum 2002. 

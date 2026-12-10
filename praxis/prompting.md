@@ -24,7 +24,7 @@ Diese sind: **Kontext, Rolle, Erwartung**.
 Eine zentrale Strategie beim Schreiben effektiver Prompts besteht darin, der KI möglichst genau mitzuteilen, **worum es geht (Kontext), wer man selbst ist (Rolle) und welches Ziel man verfolgt (Erwartung)**.
 
 ```{figure} ../img/prompting.drawio.png
-:alt: Aspekte eines guten Prompts: Kontext, Rolle, Erwartung
+:alt: Drei Kästen fließen in einen Prompt ein: Kontext (Thema oder Sachverhalt), Rolle (Wer fragt?) und Erwartung (Was soll entstehen?)
 :align: left
 
 Ein guter Prompt definiert Kontext, Rolle und Erwartung.
@@ -50,7 +50,7 @@ Weitere Strategien, um die Ausgabe präzise an die eigenen Bedarfe anzupassen, s
 ### Zusammenfassung: Grund„regeln“ für effektive Prompts
 
 - Rolle definieren („Du bist ein/e Expert\*in für…“)
-- Zielgruppe nennen („erkläre das für Schüler:innen einer Grundschule“)
+- Zielgruppe nennen („erkläre das für Schüler\*innen einer Grundschule“)
 - Format festlegen (Liste, Gliederung, ausformulierter Text…)
 - Kontext geben (Fachrichtung, Tonfall, Anwendungsziel)
 
@@ -63,7 +63,7 @@ Mit neueren Modellen wie GPT‑5 hat sich die Rolle des Prompt Engineerings weit
 
 Für einfache Fragen reicht oft ein kurzer, unkomplizierter Prompt im Standardmodus. Für komplexere Problemstellungen kann es hingegen sinnvoll sein, gezielt das Reasoning-Modell zu nutzen. Dieses lässt sich auch aktiv über den Prompt ansprechen (durch Formulierungen wie „Denke Schritt für Schritt“ oder „Überlege genau“).
 
-Bewährte „Prompting-Tricks“ – wie Few-Shot-Beispiele, Schritt-für-Schritt-Anweisungen oder die Definition einer Rolle – können nach wie vor hilfreich sein, insbesondere für komplexe oder stark strukturierte Aufgaben. Gleichzeitig sollten Nutzer*innen sich bewusst machen, welchen Modus sie einsetzen, um die Ergebnisse besser steuern und reproduzieren zu können.
+Bewährte „Prompting-Tricks“ – wie Few-Shot-Beispiele, Schritt-für-Schritt-Anweisungen oder die Definition einer Rolle – können nach wie vor hilfreich sein, insbesondere für komplexe oder stark strukturierte Aufgaben. Gleichzeitig sollten Nutzer\*innen sich bewusst machen, welchen Modus sie einsetzen, um die Ergebnisse besser steuern und reproduzieren zu können.
 
 ## Worauf kann Prompt Engineering keinen Einfluss nehmen?
 
@@ -81,7 +81,7 @@ Die Antworten von Sprachmodellen wie ChatGPT beruhen auf dem Training auf umfang
 
 Quelle: Dennis Layton, ChatGPT — Show me the Data Sources, 30.1.2023, Medium, https://medium.com/@dlaytonj2/chatgpt-show-me-the-data-sources-11e9433d57e8
 
-Über Partnerschaften mit Unternehmen wurden weitere, ansonsten kostenpflichtige Inhalte einbezogen, in Deutschland beispielsweise mit Axel Springer ([Pressemitteilung von Axel Springer](https://www.axelspringer.com/de/ax-press-release/axel-springer-und-openai-neue-partnerschaft-staerkt-nutzen-von-ki-im-journalismus)).
+Über Partnerschaften mit Unternehmen wurden weitere, ansonsten kostenpflichtige Inhalte einbezogen, in Deutschland beispielsweise mit Axel Springer ([Mitteilung von OpenAI zur Partnerschaft mit Axel Springer](https://openai.com/index/axel-springer-partnership/)).
 ```
 
 
@@ -94,4 +94,4 @@ Prompt engineering best practices for ChatGPT, OpenAI:
 https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-the-openai-api
 
 Introduction to ChatGPT Edu: Your AI-Powered Academic Companion
-https://academy.openai.com/home/collections/chatgpt-on-campus-2025-03-20
+https://academy.openai.com/public/collections/chatgpt-on-campus-2025-03-20

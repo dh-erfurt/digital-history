@@ -1,7 +1,7 @@
 # Grundlagen, Methoden und Anwendungen der Digital History
 ## Über diese Open Educational Resource (OER)
 
-Diese Ressource wurde für die Lehrveranstaltungen der Professur für Digital Humanities – Hybride Bildungs- und Kommunikationsräume in Erfurt als Open Educational Resource (OER) erstellt.
+Diese Ressource wurde für die Lehrveranstaltungen der Professur für Digital Humanities (Hybride Bildungs- und Kommunikationsräume) in Erfurt als Open Educational Resource (OER) erstellt.
 Es geht hier um einen Überblick über Theorien, Methoden und Anwendungen der Digital Humanities, insbesondere der Digital History.
 
 Diese OER ist „work in progress“.
@@ -10,6 +10,8 @@ Die Digital Humanities in Erfurt bauen auf einer hochschulübergreifenden Kooper
 
 ## Zitierhinweis
 
-Nina Brolich, Anna Neovesky, Digital History. Open Educational Resource, 2025, [https://github.com/dh-erfurt/digital-history](https://github.com/dh-erfurt/digital-history).
+Nina Brolich, Anna Neovesky, Digital History. Open Educational Resource, 2026, [https://github.com/dh-erfurt/digital-history](https://github.com/dh-erfurt/digital-history).
 
-Lizenz: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+## Lizenz
+
+Die Texte und eigenen Abbildungen dieser OER stehen unter der Lizenz [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), sofern nicht anders angegeben. Abbildungen Dritter sind in der jeweiligen Bildunterschrift mit ihrer eigenen Lizenz gekennzeichnet. Der Programmcode steht unter der [GNU General Public License v3.0](https://github.com/dh-erfurt/digital-history/blob/main/LICENSE).

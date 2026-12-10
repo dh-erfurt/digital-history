@@ -50,7 +50,7 @@ Nicht betrachtet werden hier Qualitätsmerkmale, die sich auf technologische Asp
 
 - Wie transparent ist die Funktionsweise bzw. der Weg zu den Ergebnissen?
 - Basiert das Tool auf einer Datengrundlage / Algorithmen? Gibt es Informationen dazu?
-- Werden von mir als Nutzer*in Daten gespeichert? Welche und wo?
+- Werden von mir als Nutzer\*in Daten gespeichert? Welche und wo?
 - Gibt es Hinweise zu Einschränkungen?
 - Wer steht dahinter? Wo sind die Betreiber?
 - Wie langfristig wird das Tool verfügbar sein?
@@ -78,18 +78,18 @@ Nicht betrachtet werden hier Qualitätsmerkmale, die sich auf technologische Asp
 
 ## Leitfragen des Datenkompetenzzentrums HERMES
 
-Die nachfolgenden Leitfragen entstanden im Kontext des Datenkompetenzzentrums *HERMES – Humanities Education in Research, Data, and Methods*, vgl. Schlander, A., Konstanciak, J., & Reiche, R. (2025). LLMs in den Digital Humanities nutzen und reflektieren. Text+ Plenary, Mannheim. Zenodo. DOI: https://doi.org/10.5281/zenodo.15088755">https://doi.org/10.5281/zenodo.15088755.
+Die nachfolgenden Leitfragen entstanden im Kontext des Datenkompetenzzentrums *HERMES – Humanities Education in Research, Data, and Methods*, vgl. Schlander, A., Konstanciak, J., & Reiche, R. (2025). LLMs in den Digital Humanities nutzen und reflektieren. Text+ Plenary, Mannheim. Zenodo. DOI: [https://doi.org/10.5281/zenodo.15088755](https://doi.org/10.5281/zenodo.15088755).
 
 Leitfragen: 
 - Wie helfen LLMs in der Recherche?
 - Welchen Einfluss nehmen LLMs beim Verfassen und Bewerten von Texten?
-- Welchen Nutzen haben LLMs und KI-Tools für den GLAM-Bereich (GLAM = Galeries, Libraries, Archives, Museums)?
+- Welchen Nutzen haben LLMs und KI-Tools für den GLAM-Bereich (GLAM = Galleries, Libraries, Archives, Museums)?
 - Wie können LLMs zur Untersuchung von Daten eingesetzt werden?
 
 
 ## Standards zur Bewertung von Technologien und Softwarequalität 
 
-- Eng mit der Entstehung und Entwicklung  von Software verbunden
+- Eng mit der Entstehung und Entwicklung von Software verbunden
 - Verschiedene Qualitätsmodelle
 - Aufgliederung in übergeordnete und untergeordnete Qualitätsmerkmale
 - ISO-Standards (International Organization for Standardization) ISO/IEC 25000 als Leitfäden für Qualitätskriterien von Software und die Bewertung von Software
@@ -97,8 +97,8 @@ Leitfragen:
 
 ### ISO-Leitlinien
 
-Mit dem ISO-Standard *ISO/IEC 25000* gibt es eine internationale Norm für Softwarequalität, die "Systems and software engineering - Systems and software Quality Requirements and Evaluation (SQuaRE)". Die Kriterien bewerten dabei die Software und ihre Qualität des Produkts und nicht die Qualität der Herstellung (also Software-Enwticklung.) Die ISO – *[International Organization for Standardization](https://www.iso.org/about)*  mit Sitz in der Schweiz erarbeitet internationale Normen in nahezu allen Bereichen.  
-Die zentralen Kriterien sind:
+Mit dem ISO-Standard *ISO/IEC 25000* gibt es eine internationale Norm für Softwarequalität, die "Systems and software engineering - Systems and software Quality Requirements and Evaluation (SQuaRE)". Die Kriterien bewerten dabei die Software und ihre Qualität des Produkts und nicht die Qualität der Herstellung (also der Softwareentwicklung). Die ISO – *[International Organization for Standardization](https://www.iso.org/about)*  mit Sitz in der Schweiz erarbeitet internationale Normen in nahezu allen Bereichen.  
+Das Qualitätsmodell geht auf den älteren Standard ISO/IEC 9126 zurück, der sechs Hauptkriterien nennt:
 - Funktionalität
 - Zuverlässigkeit
 - Benutzerfreundlichkeit
@@ -106,16 +106,18 @@ Die zentralen Kriterien sind:
 - Wartbarkeit
 - Übertragbarkeit
 
+Die Nachfolgenorm ISO/IEC 25010 hat dieses Modell 2011 übernommen und überarbeitet. Sicherheit und Kompatibilität sind dort eigene Hauptkriterien. Bei ISO/IEC 9126 waren Sicherheit und Interoperabilität noch Unterpunkte der Funktionalität. Die überarbeitete Fassung von 2023 ergänzt außerdem den Aspekt der Betriebssicherheit (*safety*).
+
 Quellen: 
 The ISO/IEC 25000 series of standards, https://iso25000.com/index.php/en/iso-25000-standards
-David Zubrow, 2004, Measuring Software Product Quality: the ISO 25000 Series and CMMI (Präsentation), https://insights.sei.cmu.edu/library/measuring-software-product-quality-the-iso-25000-series-and-cmmi.
+David Zubrow, 2004, Measuring Software Product Quality: the ISO 25000 Series and CMMI (Präsentation), https://www.sei.cmu.edu/library/measuring-software-product-quality-the-iso-25000-series-and-cmmi/.
 
 ```{figure} ../img/iso-standard-9126.png
-:alt: Elemente des ISO-Standards für Softwarequalität
+:alt: Kreisdiagramm zu ISO 9126 mit sechs Hauptkriterien und ihren Unterpunkten: Funktionalität, Zuverlässigkeit, Benutzbarkeit, Effizienz, Änderbarkeit und Übertragbarkeit, dazu jeweils Konformität
 :width: 500px
 :align: left
 
-Die Qualitätskriterien für Software als Produkt nach ISO 9126 (ist 2001 im Standard ISO/IEC 25000 aufgegangen – hier noch die alte Bezeichnung). Bildnachweis: Sae1962, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ISO_9126_quality_(de).svg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en). 
+Die Qualitätskriterien für Software als Produkt nach ISO/IEC 9126 (2011 durch ISO/IEC 25010 aus der Normenreihe ISO/IEC 25000 abgelöst; hier noch die alte Fassung). Bildnachweis: Sae1962, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ISO_9126_quality_(de).svg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en). 
 ```
 
 <!-- 
