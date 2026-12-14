@@ -8,21 +8,47 @@ on:
 jobs:
   export-bib:
     permissions:
-          contents: write
+      contents: write
+      actions: write      # für das Aktivhalten des Workflows
     runs-on: ubuntu-latest
 
     steps:
     - name: Checkout repository
       uses: actions/checkout@v4
 
+    # Die Zotero-API liefert höchstens 100 Einträge pro Anfrage (ohne limit nur 25).
+    # Deshalb seitenweise abrufen. references.bib wird nur ersetzt, wenn der Export Einträge enthält.
     - name: Download latest BibTeX from Zotero
       run: |
-        curl -L -o references.bib "https://api.zotero.org/groups/${{ secrets.ZOTERO_GROUP_ID }}/collections/ZCUUTPNW/items?format=bibtex&key=${{ secrets.ZOTERO_API_KEY }}"
+        set -euo pipefail
+        tmp=$(mktemp)
+        start=0
+        while :; do
+          chunk=$(curl -sfL "https://api.zotero.org/groups/${{ secrets.ZOTERO_GROUP_ID }}/collections/ZCUUTPNW/items/top?format=bibtex&limit=100&start=${start}&key=${{ secrets.ZOTERO_API_KEY }}")
+          [ -z "$chunk" ] && break
+          printf '%s\n\n' "$chunk" >> "$tmp"
+          start=$((start + 100))
+        done
+        if grep -q '^@' "$tmp"; then
+          mv "$tmp" references.bib
+          echo "Einträge: $(grep -c '^@' references.bib)"
+        else
+          echo "Export leer, references.bib bleibt unverändert"
+        fi
 
     - name: Commit changes
       run: |
         git add references.bib
         git -c user.email="${{ secrets.EMAIL }}" -c user.name="${{ secrets.USERNAME }}" commit -am "Automatisches Update der .bib-Datei von Zotero" || echo "Keine Änderungen zum Commit"
-    
+
     - name: Push change to repo
       run: git push origin main
+
+    # GitHub deaktiviert zeitgesteuerte Workflows nach 60 Tagen ohne Aktivität im Repository.
+    # Das erneute Aktivieren über die API setzt diese Frist zurück.
+    - name: Workflow aktiv halten
+      run: |
+        curl -sf -X PUT \
+          -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" \
+          -H "Accept: application/vnd.github+json" \
+          "https://api.github.com/repos/${{ github.repository }}/actions/workflows/zotero-export.yml/enable"
