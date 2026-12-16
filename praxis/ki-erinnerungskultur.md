@@ -1,11 +1,11 @@
 # KI und Erinnerungskultur
 
-Auch in Gedenkstätten und im Kontext der Erinnerungskultur wird der Einsatz von KI diskutiert und erprobt. Vor allem geht es dabei um Überlegungen, wie Zeitzeugnisse digital bewahrt, erschlossen und für kommende Generationen erfahrbar gemacht werden können. KI-gestützte Spracherkennung, automatische Transkription und inhaltliche Analyse ermöglichen neue Zugänge zu umfangreichen Interviewarchiven. In Kombination mit Virtual Reality entstehen immersive Formate wie [Dimensions in Testimony](https://sfi.usc.edu/dit) und [In Echt? – Virtuelle Begegnung mit NS-Zeitzeug:innen](https://gesellschaft-kultur-geschichte.de/in-echt-virtuelle-begegnung-mit-ns-zeitzeuginnen), die ausgehend von aufgezeichneten Interviews von NS-Zeitzeug\*innen neue Formate der Geschichtsvermittlung erproben.
+Auch in Gedenkstätten und im Kontext der Erinnerungskultur wird der Einsatz von {term}`KI` diskutiert und erprobt. Vor allem geht es dabei um Überlegungen, wie Zeitzeugnisse digital bewahrt, erschlossen und für kommende Generationen erfahrbar gemacht werden können. KI-gestützte Spracherkennung, automatische Transkription und inhaltliche Analyse ermöglichen neue Zugänge zu umfangreichen Interviewarchiven. In Kombination mit Virtual Reality entstehen immersive Formate wie [Dimensions in Testimony](https://sfi.usc.edu/dit) und [In Echt? – Virtuelle Begegnung mit NS-Zeitzeug:innen](https://gesellschaft-kultur-geschichte.de/in-echt-virtuelle-begegnung-mit-ns-zeitzeuginnen), die ausgehend von aufgezeichneten Interviews von NS-Zeitzeug\*innen neue Formate der Geschichtsvermittlung erproben.
 Diese Entwicklungen werfen zugleich Fragen nach Authentizität und Verantwortung sowie ethische Fragen im Umgang mit biografischen Quellen auf.
 
 ## Erschließen oder erzeugen?
 
-Der Begriff KI fasst in der Erinnerungsarbeit Technologien zusammen, die sich in ihrer Funktionsweise und in ihren Folgen erheblich unterscheiden. Dazu zählen automatische Spracherkennung (*Automatic Speech Recognition*, ASR) und Handschriftenerkennung (*Handwritten Text Recognition*, HTR), maschinelle Übersetzung, die Erkennung von Personen und Orten (*Named Entity Recognition*) und die Suche nach semantisch ähnlichem Material, aber auch generative Systeme, die Texte, Bilder, Stimmen oder Videos hervorbringen. Für die Einordnung eines konkreten Angebots erweist sich daher die Unterscheidung als zentral, ob KI vorhandenes Material **erschließt** oder ob sie neue Inhalte **erzeugt**.
+Der Begriff KI fasst in der Erinnerungsarbeit Technologien zusammen, die sich in ihrer Funktionsweise und in ihren Folgen erheblich unterscheiden. Dazu zählen automatische Spracherkennung (*Automatic Speech Recognition*, ASR) und Handschriftenerkennung (*Handwritten Text Recognition*, {term}`HTR`), maschinelle Übersetzung, die Erkennung von Personen und Orten (*Named Entity Recognition*) und die Suche nach semantisch ähnlichem Material, aber auch generative Systeme, die Texte, Bilder, Stimmen oder Videos hervorbringen. Für die Einordnung eines konkreten Angebots erweist sich daher die Unterscheidung als zentral, ob KI vorhandenes Material **erschließt** oder ob sie neue Inhalte **erzeugt**.
 
 ## KI in der Erschließung
 
@@ -28,7 +28,7 @@ KI-gestützte Vermittlungsformate werden häufig mit Virtual Reality verbunden. 
 | Begriff | Kern |
 |---|---|
 | 360°-Video | aufgenommene Realität, Blickrichtung wählbar |
-| Virtual Reality (VR) | vollständig computergenerierte Umgebung |
+| Virtual Reality ({term}`VR`) | vollständig computergenerierte Umgebung |
 | Augmented Reality (AR) | Überlagerung der realen Umgebung |
 | Mixed Reality (MR) | Verzahnung von realem und virtuellem Raum |
 | XR | Sammelbegriff für alle Varianten |

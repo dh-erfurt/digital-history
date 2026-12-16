@@ -29,7 +29,7 @@ Veranschaulichung der Bestandteile einer relationalen Datenbank, nach {cite:t}`b
 
 ## SQL als Datenbankabfragesprache
 
-**SQL (Structured Query Language)** ist eine Abfragesprache für programmunabhängigen Zugriff auf Datenbanken. Sie ermöglicht u. a. das
+**{term}`SQL` (Structured Query Language)** ist eine Abfragesprache für programmunabhängigen Zugriff auf Datenbanken. Sie ermöglicht u. a. das
 - Erstellen von Datenbanken und Tabellen
 - Eingeben, Ändern und Löschen von Datensätzen
 - Abfragen (= Query) von Daten nach gewünschten Kriterien
@@ -46,7 +46,7 @@ Mit SQL sind aber auch weitaus komplexere Abfragen möglich.
 ## Weitere Datenbankkonzepte
 **Graphdatenbanken** verwenden Graphen (bestehend aus Knoten und Kanten) zur Darstellung und Speicherung von Daten. Damit eignen sie sich besonders für die Abbildung komplexer Netzwerke, etwa sozialer Beziehungen oder intertextueller Bezüge – ein Ansatz, der in den Digital Humanities häufig eingesetzt wird. Ein verbreitetes System ist Neo4j, das sich z. B. für Netzwerkanalysen eignet.
 
-**NoSQL-Datenbanken** umfassen verschiedene Systeme, die nicht dem klassischen relationalen Modell folgen und für besonders flexible oder skalierbare Anwendungen entwickelt wurden. Beispiele sind MongoDB, das häufig für die Speicherung unstrukturierter oder halbstrukturierter Daten (z. B. Texte, JSON-Dokumente) genutzt wird, sowie eXist-db, eine XML-basierte Datenbank, die speziell in den Geisteswissenschaften Verwendung findet, etwa zur Verwaltung und Edition digitaler Texte.
+**NoSQL-Datenbanken** umfassen verschiedene Systeme, die nicht dem klassischen relationalen Modell folgen und für besonders flexible oder skalierbare Anwendungen entwickelt wurden. Beispiele sind MongoDB, das häufig für die Speicherung unstrukturierter oder halbstrukturierter Daten (z. B. Texte, {term}`JSON`-Dokumente) genutzt wird, sowie eXist-db, eine {term}`XML`-basierte Datenbank, die speziell in den Geisteswissenschaften Verwendung findet, etwa zur Verwaltung und Edition digitaler Texte.
 
 
 ## Datenbanken in der Praxis
@@ -56,7 +56,7 @@ Will man nun in der Praxis eine Datenbank umsetzen, geht man nach folgenden Schr
     - Microsoft Access (bzw. LibreOffice Base), allerdings begrenzte Skalierbarkeit und Kompatibilität mit anderen Systemen 
     - MySQL / PostgreSQL
     - SQLite etc. 
-3. Entwickeln eines Datenmodells (z. B. mithilfe von ERM)
+3. Entwickeln eines Datenmodells (z. B. mithilfe von {term}`ERM`)
 4. Anlegen der Tabellen
 5. Einpflegen der Daten
 6. Abfragen und Auswertungen
@@ -79,7 +79,7 @@ In der Digital History finden sich insbesondere folgende Einsatzgebiete:
 | ------------------------------------- | ----------------------------------------------------------------------------------------- |
 | **Quelleneditionen**                  | Speicherung von digitalisierten Briefen, Urkunden, Tagebüchern, inkl. Metadaten           |
 | **Personendatenbanken**               | Register historischer Personen (z. B. Gelehrtennetzwerke, Biographien)                    |
-| **Orts- und Kartenbezug (GIS)**       | Verknüpfung historischer Orte mit Karten oder Koordinaten (z. B. mittelalterliche Städte) |
+| **Orts- und Kartenbezug ({term}`GIS`)**       | Verknüpfung historischer Orte mit Karten oder Koordinaten (z. B. mittelalterliche Städte) |
 | **Textanalyse / Korpusdatenbanken**   | Volltexte historischer Dokumente zur Analyse (Stil, Begriffe, Entwicklung)                |
 | **Projektdokumentation**              | Speicherung von Projekt-Metadaten, Provenienzen, Arbeitsschritten                         |
 | **Museums- und Archivdatenbanken**    | Sammlungen, Digitalisate, Objektbeschreibungen, Inventare                                 |

@@ -13,7 +13,7 @@ Die Digitalisierung und die Anwendung digitaler Methoden führen zu neuen Frages
 
 Die Hermeneutik als Lehre vom Verstehen und Auslegen von Texten und anderen Zeugnissen prägt die Geschichtswissenschaft seit dem 19. Jahrhundert. Wilhelm Dilthey verstand das Verstehen als Zugang zu historischer Erfahrung {cite:p}`Dilthey1900`. Grundlegend ist dabei die Figur des hermeneutischen Zirkels, in dem sich das Verständnis des Einzelnen und des Ganzen ebenso wechselseitig bedingen wie das Vorverständnis der Forschenden und die Quelle selbst {cite:p}`Gadamer1960`. Methodisch konkretisiert sich diese Haltung in der historisch-kritischen Methode mit ihren Arbeitsschritten Heuristik, Quellenkritik und Interpretation.
 
-Die Digitalisierung betrifft dieses Arbeiten in mehrfacher Hinsicht. Quellen liegen zunehmend als Digitalisate oder als genuin digitale Zeugnisse (*born digital*) vor und werden mit Werkzeugen gesucht und ausgewertet, die immer häufiger auf KI beruhen. Damit wandeln sich auch die Praktiken des Recherchierens, Schreibens und Publizierens. Zwischen Forschende und Quelle treten damit neue Vermittlungsinstanzen wie Benutzeroberflächen, Datenmodelle und Algorithmen. Eine digitale Hermeneutik versteht diese Instanzen als Teil des Verstehensprozesses und macht sie selbst zum Gegenstand der Reflexion {cite:p}`Hiltmann2022,Hiltmann2024`.
+Die Digitalisierung betrifft dieses Arbeiten in mehrfacher Hinsicht. Quellen liegen zunehmend als Digitalisate oder als genuin digitale Zeugnisse (*born digital*) vor und werden mit Werkzeugen gesucht und ausgewertet, die immer häufiger auf {term}`KI` beruhen. Damit wandeln sich auch die Praktiken des Recherchierens, Schreibens und Publizierens. Zwischen Forschende und Quelle treten damit neue Vermittlungsinstanzen wie Benutzeroberflächen, Datenmodelle und Algorithmen. Eine digitale Hermeneutik versteht diese Instanzen als Teil des Verstehensprozesses und macht sie selbst zum Gegenstand der Reflexion {cite:p}`Hiltmann2022,Hiltmann2024`.
 
 ## Quellenkritik im Digitalen
 
@@ -38,7 +38,7 @@ Die klassische hermeneutische Praxis ist das *Close Reading*, die genaue und int
 
 ## Deterministische und probabilistische Werkzeuge
 
-Für die Kritik digitaler Werkzeuge ist eine weitere Unterscheidung hilfreich. Deterministische Verfahren wie regelbasierte Systeme oder klassische Algorithmen liefern bei gleicher Eingabe stets dasselbe Ergebnis. Probabilistische Verfahren wie LLMs beruhen dagegen auf Wahrscheinlichkeiten, sodass ihre Ergebnisse auch bei identischer Eingabe variieren können. Das hat unmittelbare Folgen für das wissenschaftliche Arbeiten: Ergebnisse probabilistischer Werkzeuge lassen sich nicht ohne Weiteres reproduzieren und müssen daher sorgfältig dokumentiert und überprüft werden, bevor sie zitiert oder weiterverwendet werden.
+Für die Kritik digitaler Werkzeuge ist eine weitere Unterscheidung hilfreich. Deterministische Verfahren wie regelbasierte Systeme oder klassische Algorithmen liefern bei gleicher Eingabe stets dasselbe Ergebnis. Probabilistische Verfahren wie {term}`LLMs <LLM>` beruhen dagegen auf Wahrscheinlichkeiten, sodass ihre Ergebnisse auch bei identischer Eingabe variieren können. Das hat unmittelbare Folgen für das wissenschaftliche Arbeiten: Ergebnisse probabilistischer Werkzeuge lassen sich nicht ohne Weiteres reproduzieren und müssen daher sorgfältig dokumentiert und überprüft werden, bevor sie zitiert oder weiterverwendet werden.
 
 ## Digitale Kompetenzen
 

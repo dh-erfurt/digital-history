@@ -1,6 +1,6 @@
 # Texte schreiben mit KI
 
-Chatbots wie ChatGPT und [Mistral](https://mistral.ai) haben neue Wege und Praktiken der Texterstellung eröffnet. Als KI-basierte Sprachmodelle werden sie in vielfältigen Bereichen eingesetzt – in Unternehmen, im Marketing, im Journalismus und in der Wissenschaft. 
+Chatbots wie ChatGPT und [Mistral](https://mistral.ai) haben neue Wege und Praktiken der Texterstellung eröffnet. Als {term}`KI`-basierte Sprachmodelle werden sie in vielfältigen Bereichen eingesetzt – in Unternehmen, im Marketing, im Journalismus und in der Wissenschaft. 
 
 Wesentliche Einsatzfelder von KI beim Schreiben in verschiedenen Schreibphasen sind:
 - Brainstorming und Ideenfindung

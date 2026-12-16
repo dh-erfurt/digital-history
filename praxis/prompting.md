@@ -2,7 +2,7 @@
 
 ## Was ist ein Prompt?
 
-In der Informatik bezeichnet ein *Prompt* die Aufforderung an Nutzer\*innen, eine Eingabe (*input*) zu tätigen. Im Kontext von KI-Chatbots versteht man unter einem Prompt die Frage bzw. Aufgabe, die man stellt.
+In der Informatik bezeichnet ein *Prompt* die Aufforderung an Nutzer\*innen, eine Eingabe (*input*) zu tätigen. Im Kontext von {term}`KI`-Chatbots versteht man unter einem Prompt die Frage bzw. Aufgabe, die man stellt.
 
 **Überlegen Sie:**
 - Wie stellen Sie eine Anfrage an einen KI-Chatbot?

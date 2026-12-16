@@ -17,7 +17,7 @@ Hier finden Sie Hinweise zu hilfreichen Ressourcen, Publikationen und Werkzeugen
 - [DARIAH-EU](https://www.dariah.eu/) – Europäisches Netzwerk für Digital Humanities
 - [DHnet Jena](https://dhnet.uni-jena.de) – Community für Digital Humanities in Thüringen an der Universität Jena (unter Beteiligung weiterer Akteur\*innen)
 - [AG Digitale Geschichtswissenschaft](https://www.historikerverband.de/ueber-uns/arbeitsgruppen/ag-digitale-geschichtswissenschaft) – Arbeitsgruppe zu Digitaler Geschichtswissenschaft im Verband der Historikerinnen und Historiker Deutschlands (VHD)
-- [NFDI4Memory](https://4memory.de) – eines von 27 Konsortien in Deutschland zum Aufbau einer langfristigen und nachhaltigen Forschungsdateninfrastruktur (Nationale Forschungsdateninfrastruktur (NFDI))
+- [NFDI4Memory](https://4memory.de) – eines von 27 Konsortien in Deutschland zum Aufbau einer langfristigen und nachhaltigen Forschungsdateninfrastruktur (Nationale Forschungsdateninfrastruktur ({term}`NFDI`))
 
 ## Ressourcen für das Selbststudium
 
@@ -53,8 +53,8 @@ Hier finden Sie Hinweise zu hilfreichen Ressourcen, Publikationen und Werkzeugen
 - [FuD](https://fud.uni-trier.de/) - virtuelle Forschungsumgebung des Servicezentrum eSciences Trier
 - [Ediarum](https://www.ediarum.org/) – Digitale Editionen erstellen und publizieren
 - [eLaborate](https://elaborate.huygens.knaw.nl) – Plattform für digitale Editionen
-- [TEI Publisher](https://tei-publisher.org/) – Open-Source-Programm zur Veröffentlichung von TEI-kodierten Texten
+- [TEI Publisher](https://tei-publisher.org/) – Open-Source-Programm zur Veröffentlichung von {term}`TEI`-kodierten Texten
 
-**Listen mit DH-Tools**
+**Listen mit {term}`DH`-Tools**
 - Awesome Digital Humanities: Tools, resources, and services supporting the Digital Humanities, [https://dh-tech.adho.org/awesome-digital-humanities/](https://dh-tech.adho.org/awesome-digital-humanities/)
 - DARIAH, Tools and Services  – [https://de.dariah.eu/daten-und-dienste/dienste-und-werkzeuge/](https://de.dariah.eu/daten-und-dienste/dienste-und-werkzeuge/)

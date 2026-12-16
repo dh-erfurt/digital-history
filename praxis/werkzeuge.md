@@ -1,6 +1,6 @@
 # Werkzeuge
  
-Mit der fortschreitenden Entwicklung von KI-Technologien entstehen immer wieder neue Werkzeuge, die den wissenschaftlichen Arbeitsprozess unterstützen. Einige dieser Tools werden hier aufgelistet (Stand: Dezember 2026). Die Liste ist nicht zwingend als Empfehlung zu verstehen. Wie sich solche Werkzeuge einordnen und bewerten lassen, zeigt das Kapitel [KI-Werkzeuge einordnen und bewerten](ki-werkzeugkritik.md).
+Mit der fortschreitenden Entwicklung von {term}`KI`-Technologien entstehen immer wieder neue Werkzeuge, die den wissenschaftlichen Arbeitsprozess unterstützen. Einige dieser Tools werden hier aufgelistet (Stand: Dezember 2026). Die Liste ist nicht zwingend als Empfehlung zu verstehen. Wie sich solche Werkzeuge einordnen und bewerten lassen, zeigt das Kapitel [KI-Werkzeuge einordnen und bewerten](ki-werkzeugkritik.md).
 
 ## KI-Chatbots
 

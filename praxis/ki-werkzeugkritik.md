@@ -6,7 +6,7 @@ Wie bewertet man Technologien und digitale Werkzeuge allgemein?
 
 Überlegen Sie: **Welche Fragen können als Leitfragen für die Bewertung von Werkzeugen dienen?**
 
-Denken Sie dabei an konkrete Beispiele, die bei KI-Tools eine besondere Rolle spielen, aber auch an allgemeine Kriterien, wie man die Qualität von Software erkennt oder bewertet.
+Denken Sie dabei an konkrete Beispiele, die bei {term}`KI`-Tools eine besondere Rolle spielen, aber auch an allgemeine Kriterien, wie man die Qualität von Software erkennt oder bewertet.
 
 ## Werkzeugkritik mit Fokus auf KI-gestützte Tools: Vorschläge für Leitfragen
 
@@ -81,7 +81,7 @@ Nicht betrachtet werden hier Qualitätsmerkmale, die sich auf technologische Asp
 Die nachfolgenden Leitfragen entstanden im Kontext des Datenkompetenzzentrums *HERMES – Humanities Education in Research, Data, and Methods*, vgl. Schlander, A., Konstanciak, J., & Reiche, R. (2025). LLMs in den Digital Humanities nutzen und reflektieren. Text+ Plenary, Mannheim. Zenodo. DOI: [https://doi.org/10.5281/zenodo.15088755](https://doi.org/10.5281/zenodo.15088755).
 
 Leitfragen: 
-- Wie helfen LLMs in der Recherche?
+- Wie helfen {term}`LLMs <LLM>` in der Recherche?
 - Welchen Einfluss nehmen LLMs beim Verfassen und Bewerten von Texten?
 - Welchen Nutzen haben LLMs und KI-Tools für den GLAM-Bereich (GLAM = Galleries, Libraries, Archives, Museums)?
 - Wie können LLMs zur Untersuchung von Daten eingesetzt werden?

@@ -18,14 +18,14 @@ Zentrale Themenfelder der Digital History sind:
 - Digitalisierung, einschließlich ethischer Fragen etwa nach Nachhaltigkeit oder diskriminierungsfreien Daten
 - [Digitale Hermeneutik und Quellenkritik](digitale-quellenkritik.md)
 - Datenmodellierung, Annotation und Kodierung
-- Datenverarbeitung mit Software und KI
+- Datenverarbeitung mit Software und {term}`KI`
 - Webbasierte Präsentation und Kommunikation
 - [Digitale Editionen](../praxis/digitale-editionen.md) und digitale Sammlungen
-- [Forschungsdaten](../praxis/forschungsdaten.md) im Sinne von FAIR Data und Open Science
+- [Forschungsdaten](../praxis/forschungsdaten.md) im Sinne von {term}`FAIR` Data und Open Science
 - Einsatz und Auswirkungen von [Künstlicher Intelligenz](../praxis/kuenstliche-intelligenz.md)
 - Nicht-textuelle Quellen wie Bilder, Audio, Objekte oder 3D-Modelle
 
-Methodisch reicht das Spektrum von der digitalen Quellenarbeit mit Digitalisierung, OCR, Metadaten, Formaten wie XML und TEI, Linked Open Data und Information Retrieval über quantitative Analysen wie Distant Reading, Data Mining, Stilometrie oder [Natural Language Processing](../praxis/natural-language-processing.md) bis zu Informationsvisualisierung, Geoinformationssystemen und [Netzwerkanalyse](../praxis/historische-netzwerkanalyse.md). Schnittmengen bestehen zudem zur Citizen Science, zur Public History und zur Oral History.
+Methodisch reicht das Spektrum von der digitalen Quellenarbeit mit Digitalisierung, {term}`OCR`, Metadaten, Formaten wie {term}`XML` und {term}`TEI`, Linked Open Data und Information Retrieval über quantitative Analysen wie Distant Reading, Data Mining, Stilometrie oder [Natural Language Processing](../praxis/natural-language-processing.md) bis zu Informationsvisualisierung, Geoinformationssystemen und [Netzwerkanalyse](../praxis/historische-netzwerkanalyse.md). Schnittmengen bestehen zudem zur Citizen Science, zur Public History und zur Oral History.
 
 ## Fachgeschichte
 
@@ -35,7 +35,7 @@ Mit der Gründung der [Text Encoding Initiative](https://tei-c.org/about/history
 
 ## Institutionalisierung
 
-Inzwischen sind die Digital Humanities in Lehre und Forschung fest verankert. Neben eigenen Studiengängen und Professuren tragen dazu Fachverbände wie der Verband [Digital Humanities im deutschsprachigen Raum](https://dig-hum.de) (DHd), die internationale [Alliance of Digital Humanities Organizations](https://adho.org) (ADHO) und die [AG Digitale Geschichtswissenschaft](https://digigw.hypotheses.org) im Verband der Historiker und Historikerinnen Deutschlands bei. Infrastrukturen wie DARIAH, CLARIN und die Konsortien der Nationalen Forschungsdateninfrastruktur stellen Daten, Dienste und Beratung bereit. Wichtige Foren des fachlichen Austauschs sind die DHd-Jahrestagung, die internationale DH-Konferenz der ADHO und Zeitschriften wie die [Zeitschrift für digitale Geisteswissenschaften](https://zfdg.de), das [Journal of Digital History](https://journalofdigitalhistory.org) oder die [Digital Humanities Quarterly](https://dhq.digitalhumanities.org).
+Inzwischen sind die Digital Humanities in Lehre und Forschung fest verankert. Neben eigenen Studiengängen und Professuren tragen dazu Fachverbände wie der Verband [Digital Humanities im deutschsprachigen Raum](https://dig-hum.de) (DHd), die internationale [Alliance of Digital Humanities Organizations](https://adho.org) (ADHO) und die [AG Digitale Geschichtswissenschaft](https://digigw.hypotheses.org) im Verband der Historiker und Historikerinnen Deutschlands bei. Infrastrukturen wie DARIAH, CLARIN und die Konsortien der Nationalen Forschungsdateninfrastruktur stellen Daten, Dienste und Beratung bereit. Wichtige Foren des fachlichen Austauschs sind die DHd-Jahrestagung, die internationale {term}`DH`-Konferenz der ADHO und Zeitschriften wie die [Zeitschrift für digitale Geisteswissenschaften](https://zfdg.de), das [Journal of Digital History](https://journalofdigitalhistory.org) oder die [Digital Humanities Quarterly](https://dhq.digitalhumanities.org).
 
 ## Zwischen Geisteswissenschaften und Informatik
 

@@ -1,6 +1,6 @@
 # Grundlagen: KI und LLMs
 
-Künstliche Intelligenz ist nicht nur ein bedeutendes und interdisziplinäres Teilgebiet der Informatik, sondern spätestens seit dem Aufkommen von KI-Chatbots wie *ChatGPT* auch eines der meistdiskutierten gesellschaftlichen Themen. Um informiert und präzise über Chancen und Risiken sprechen zu können, ist es sinnvoll, zunächst zentrale Begrifflichkeiten zu klären und ein grundlegendes Verständnis der Funktionsweise von KI-Technologien zu entwickeln. Beides wird Gegenstand dieses Kapitels sein. 
+Künstliche Intelligenz ist nicht nur ein bedeutendes und interdisziplinäres Teilgebiet der Informatik, sondern spätestens seit dem Aufkommen von {term}`KI`-Chatbots wie *ChatGPT* auch eines der meistdiskutierten gesellschaftlichen Themen. Um informiert und präzise über Chancen und Risiken sprechen zu können, ist es sinnvoll, zunächst zentrale Begrifflichkeiten zu klären und ein grundlegendes Verständnis der Funktionsweise von KI-Technologien zu entwickeln. Beides wird Gegenstand dieses Kapitels sein. 
 
 
 ## Begriffsabgrenzung
@@ -14,11 +14,11 @@ KI-Chatbots wie *ChatGPT*, also *Large Language Models (LLMs)*, machen nur einen
 ```
 <br/>
 
-Wenn von KI-Chatbots wie *ChatGPT* o. Ä. gesprochen wird, ist die Rede von *LLMs (Large Language Models)*. Diese machen aber nur einen kleinen Teil der Technologien und Konzepte aus, die unter den Schirm der *künstlichen Intelligenz* fallen, wie {numref}`begriffsabgrenzung-ki` zeigt.
+Wenn von KI-Chatbots wie *ChatGPT* o. Ä. gesprochen wird, ist die Rede von *{term}`LLMs <LLM>` (Large Language Models)*. Diese machen aber nur einen kleinen Teil der Technologien und Konzepte aus, die unter den Schirm der *künstlichen Intelligenz* fallen, wie {numref}`begriffsabgrenzung-ki` zeigt.
 
 *Künstliche Intelligenz* bezeichnet zunächst einmal nur das Ziel, dass Maschinen Aufgaben lösen, für die Menschen Intelligenz einsetzen. 
 
-*Machine Learning* (ML), eines der größten und schnellstwachsenden Forschungsgebiete der Informatik, ist ein Teilbereich von KI. ML-Algorithmen verwenden große Datensätze, um Muster zu erkennen und zu lernen, autonome Entscheidungen und Vorhersagen zu treffen {cite:p}`sarkarPracticalMachineLearning2018`. Neben ML stehen weitere Forschungsansätze, die unter *Künstliche Intelligenz* fallen, z. B. formale Logik, die aber heute seltener diskutiert werden. 
+*Machine Learning* ({term}`ML`), eines der größten und schnellstwachsenden Forschungsgebiete der Informatik, ist ein Teilbereich von KI. ML-Algorithmen verwenden große Datensätze, um Muster zu erkennen und zu lernen, autonome Entscheidungen und Vorhersagen zu treffen {cite:p}`sarkarPracticalMachineLearning2018`. Neben ML stehen weitere Forschungsansätze, die unter *Künstliche Intelligenz* fallen, z. B. formale Logik, die aber heute seltener diskutiert werden. 
 
 *Deep Learning* (DL) ist wiederum ein Teilbereich von *Machine Learning*, bei dem künstliche neuronale Netze mit vielen Schichten zum Einsatz kommen (die Funktionsweise wird im Folgenden noch näher erläutert). DL ist sehr leistungsfähig und bildet die Grundlage vieler aktueller KI-Anwendungen, erfordert aber auch erhebliche Mengen an Daten- und Rechenressourcen {cite:p}`janieschMachineLearningDeep2021`.
 

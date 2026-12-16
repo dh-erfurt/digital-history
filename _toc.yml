@@ -66,4 +66,5 @@ parts:
 - caption: Bibliografie
   chapters:
     - file: bibliography
+    - file: abkuerzungen
 

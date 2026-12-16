@@ -87,7 +87,7 @@ Visualisierung der Wortvektoren zu den Themenfeldern *Natur*, *Kunst* und *Mensc
 <br/>
 
 ## Korpora
-Korpora sind strukturierte Sammlungen von Texten, die als Grundlage für computerlinguistische Analysen dienen. Dabei sind neben der reinen Textmenge auch die Qualität und Art der Annotationen entscheidend: Morphologische, syntaktische oder semantische Annotationen bereichern die Korpora um linguistische Metainformationen, die auch historische Auswertungen unterstützen können. Die Bereitstellung der Daten in standardisierten Formaten (wie z. B. [XML](../theorie/xml.md) oder JSON), angereichert mit aussagekräftigen Metadaten, ist essenziell, um die Nachvollziehbarkeit und Wiederverwendbarkeit der Daten gemäß den FAIR-Prinzipien (s. [Forschungsdaten](forschungsdaten.md)) zu gewährleisten.
+Korpora sind strukturierte Sammlungen von Texten, die als Grundlage für computerlinguistische Analysen dienen. Dabei sind neben der reinen Textmenge auch die Qualität und Art der Annotationen entscheidend: Morphologische, syntaktische oder semantische Annotationen bereichern die Korpora um linguistische Metainformationen, die auch historische Auswertungen unterstützen können. Die Bereitstellung der Daten in standardisierten Formaten (wie z. B. [XML](../theorie/xml.md) oder {term}`JSON`), angereichert mit aussagekräftigen Metadaten, ist essenziell, um die Nachvollziehbarkeit und Wiederverwendbarkeit der Daten gemäß den {term}`FAIR`-Prinzipien (s. [Forschungsdaten](forschungsdaten.md)) zu gewährleisten.
 
 Digitale Ressourcen, die (historische) Korpora zur Verfügung stellen, sind u. a.: 
 - [Deutsches Textarchiv](https://www.deutschestextarchiv.de/)

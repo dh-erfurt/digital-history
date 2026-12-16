@@ -1,6 +1,6 @@
 # Fehler und falsche Informationen in KI-Chatbots
 
-Es ist sehr wichtig, sich bewusst zu machen, dass KI-Chatbots trotz ihrer vielfältigen Einsatzmöglichkeiten und Potenziale nicht fehlerfrei sind.
+Es ist sehr wichtig, sich bewusst zu machen, dass {term}`KI`-Chatbots trotz ihrer vielfältigen Einsatzmöglichkeiten und Potenziale nicht fehlerfrei sind.
 Zu den typischen Fehler- und Risikoquellen zählen u. a. 
 
 - *Halluzinationen*: KI-Chatbots können auf überzeugende Weise faktisch falsche Informationen erzeugen. Sie haben weder Weltwissen noch ein Bewusstsein oder Meinungen, auch wenn ihre Antworten diesen Eindruck erwecken können.

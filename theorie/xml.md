@@ -1,15 +1,15 @@
 # XML
  
-XML (Extensible Markup Language) ist ein standardisiertes Format für hierarchisch strukturierte Daten. XML ist sowohl von Menschen als auch von Maschinen lesbar und es ist plattformunabhängig.
+{term}`XML` (Extensible Markup Language) ist ein standardisiertes Format für hierarchisch strukturierte Daten. XML ist sowohl von Menschen als auch von Maschinen lesbar und es ist plattformunabhängig.
 
 In den Digital Humanities ist XML ein zentrales Format und auch Werkzeug, da es erlaubt, geisteswissenschaftliche Daten (Texte, Metadaten, Editionsprojekte, ...) strukturiert und langfristig zugänglich aufzubereiten.
 
-Dieses Kapitel führt in die grundlegenden Prinzipien von XML ein und widmet sich darauf aufbauend den Grundlagen des auf XML basierenden Dokumentenformats zur Kodierung und zum Austausch von Texten **TEI (Text Encoding Initiative)**, der Programmiersprache zur Transformation von XML-Dokumenten **XSLT (eXtensible Stylesheet Language Transformations)** und anderen XML-basierten Technologien. 
+Dieses Kapitel führt in die grundlegenden Prinzipien von XML ein und widmet sich darauf aufbauend den Grundlagen des auf XML basierenden Dokumentenformats zur Kodierung und zum Austausch von Texten **{term}`TEI` (Text Encoding Initiative)**, der Programmiersprache zur Transformation von XML-Dokumenten **{term}`XSLT` (eXtensible Stylesheet Language Transformations)** und anderen XML-basierten Technologien. 
 
 ## Einführung XML
-XML wurde 1998 vom *W3C (World Wide Web Consortium)* als Auszeichnungssprache und einheitliches, plattformunabhängiges und menschen- sowie maschinenlesbares Format für den Austausch strukturierter Daten entwickelt. XML ist eine Metasprache, d. h. eine Sprache, mit der man andere Sprachen definieren kann.
+XML wurde 1998 vom *{term}`W3C` (World Wide Web Consortium)* als Auszeichnungssprache und einheitliches, plattformunabhängiges und menschen- sowie maschinenlesbares Format für den Austausch strukturierter Daten entwickelt. XML ist eine Metasprache, d. h. eine Sprache, mit der man andere Sprachen definieren kann.
 
-Im Gegensatz zu HTML, der Auszeichnungssprache für Webseiten, beschreibt XML die Bedeutung seiner Inhalte, nicht ihre Formatierung. 
+Im Gegensatz zu {term}`HTML`, der Auszeichnungssprache für Webseiten, beschreibt XML die Bedeutung seiner Inhalte, nicht ihre Formatierung. 
 
 ### Beispiel
 ```xml

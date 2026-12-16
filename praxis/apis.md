@@ -1,5 +1,15 @@
 # APIs
  
-APIs (Application Programming Interfaces) sind Programmierschnittstellen, die es ermöglichen, dass verschiedene Anwendungen miteinander kommunizieren. Eine API kann auch Zugang zu großen Datenmengen einer digitalen Sammlung geben. So können z. B. Forschungsdaten aus wissenschaftlichen Datenbanken automatisiert abgerufen und in eine eigene Anwendung integriert oder weiterverarbeitet werden. 
+{term}`APIs <API>` (Application Programming Interfaces) sind Programmierschnittstellen, die es ermöglichen, dass verschiedene Anwendungen miteinander kommunizieren. Eine API kann auch Zugang zu großen Datenmengen einer digitalen Sammlung geben. So können z. B. Forschungsdaten aus wissenschaftlichen Datenbanken automatisiert abgerufen und in eine eigene Anwendung integriert oder weiterverarbeitet werden.
 
-Diese Seite befindet sich im Aufbau.
+## Funktionsweise von Web-APIs
+
+Die meisten Schnittstellen, die in der Digital History genutzt werden, sind Web-APIs. Sie werden über das *Hypertext Transfer Protocol* ({term}`HTTP`) angesprochen, das auch der Browser beim Aufruf einer Webseite verwendet. Ein Programm, der *Client*, sendet eine Anfrage (*Request*) an eine {term}`URL`, den sogenannten *Endpoint*, und erhält vom Server eine Antwort (*Response*). Die Anfrage enthält eine HTTP-Methode, meist `GET` zum Abrufen von Daten, sowie gegebenenfalls Parameter, etwa einen Suchbegriff. Die Antwort enthält einen Statuscode, etwa `200` für eine erfolgreiche Anfrage oder `404`, wenn die angefragte Ressource nicht existiert, und die angeforderten Daten, häufig im Format {term}`JSON` (vgl. [Formate](formate.md)).
+
+Welche Endpoints und Parameter eine API anbietet, ist in ihrer Dokumentation beschrieben. Viele Anbieter verlangen einen *{term}`API`-Key*, der bei jeder Anfrage mitgeschickt wird und es ihnen erlaubt, den Zugang zu kontrollieren und die Zahl der Anfragen zu begrenzen. Solche Schlüssel sollten nicht in veröffentlichtem Code stehen. Abfragen lassen sich direkt im Browser ausprobieren und in einem zweiten Schritt etwa mit [Python](../theorie/python.md) automatisieren.
+
+## Schnittstellen für historische Daten
+
+Bibliotheken, Archive und Museen stellen ihre Bestände zunehmend über Schnittstellen bereit. Ein Beispiel ist die [lobid-gnd-API](https://lobid.org/gnd/api), über die sich Einträge der Gemeinsamen Normdatei als JSON abfragen lassen. Die [Deutsche Digitale Bibliothek](https://api.deutsche-digitale-bibliothek.de) und Europeana bieten APIs für die Metadaten ihrer Bestände an. Daneben haben sich im Kulturerbebereich spezialisierte Protokolle etabliert. Über [OAI-PMH](https://www.openarchives.org/pmh/) können Metadaten ganzer Bestände regelmäßig eingesammelt (*geharvestet*) werden, meist im Format Dublin Core. Das [International Image Interoperability Framework (IIIF)](https://iiif.io) legt fest, wie Digitalisate und ihre Beschreibungen ausgeliefert werden, sodass sie in unterschiedlichen Viewern angezeigt und über Bestandsgrenzen hinweg verglichen werden können. Wissensdatenbanken wie Wikidata lassen sich schließlich über einen [SPARQL-Endpoint](https://query.wikidata.org) abfragen, der auf den Prinzipien von Linked Data beruht (vgl. [Formate](formate.md)).
+
+Auch bei der Arbeit mit APIs gilt, dass die gelieferten Daten nicht neutral sind. Welche Felder eine Schnittstelle anbietet, wie Datensätze strukturiert sind und welche Bestände überhaupt digital erschlossen wurden, prägt die Fragen, die sich mit ihnen beantworten lassen.

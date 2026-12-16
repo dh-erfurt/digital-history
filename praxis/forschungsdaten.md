@@ -1,11 +1,11 @@
 # Forschungsdaten
  
-Forschungsdaten sind Daten, die im Verlauf oder als Ergebnis wissenschaftlicher Vorhaben entstehen. Dazu zählen Messdaten, Laborwerte, audiovisuelle Informationen, Texte, Surveydaten, Objekte aus Sammlungen oder Proben, aber auch Testverfahren, wie Fragebögen, Software und Simulationen, wie die Deutsche Forschungsgemeinschaft (DFG) in ihren Leitlinien zum Umgang mit Forschungsdaten ([DFG-Leitlinien zum Umgang mit Forschungsdaten](https://www.dfg.de/resource/blob/172112/leitlinien-forschungsdaten.pdf)) beschreibt.
+Forschungsdaten sind Daten, die im Verlauf oder als Ergebnis wissenschaftlicher Vorhaben entstehen. Dazu zählen Messdaten, Laborwerte, audiovisuelle Informationen, Texte, Surveydaten, Objekte aus Sammlungen oder Proben, aber auch Testverfahren, wie Fragebögen, Software und Simulationen, wie die Deutsche Forschungsgemeinschaft ({term}`DFG`) in ihren Leitlinien zum Umgang mit Forschungsdaten ([DFG-Leitlinien zum Umgang mit Forschungsdaten](https://www.dfg.de/resource/blob/172112/leitlinien-forschungsdaten.pdf)) beschreibt.
 Forschungsdaten bilden die Grundlage für viele wissenschaftliche Analysen, Erkenntnisse und Veröffentlichungen. 
 
 Ein Kernkriterium für die Nachnutzbarkeit von Forschungsdaten ist, dass sie der Forschungscommunity offen, frei lizenziert und dokumentiert verfügbar gemacht werden – als *Open Data*. Zur Bereitstellung und Speicherung dieser Daten sind leistungsfähige Infrastrukturen (Forschungsdateninfrastrukturen) erforderlich.
 
-Dieses Kapitel gibt einen Überblick zu Forschungsdaten in den Geisteswissenschaften, zu den Prinzipien guter Datenpraxis (FAIR und CARE), zum Forschungsdatenmanagement sowie zu Leitlinien und Infrastrukturen.
+Dieses Kapitel gibt einen Überblick zu Forschungsdaten in den Geisteswissenschaften, zu den Prinzipien guter Datenpraxis ({term}`FAIR` und CARE), zum Forschungsdatenmanagement sowie zu Leitlinien und Infrastrukturen.
 
 ## Forschungsdaten in den Geisteswissenschaften
 
@@ -17,9 +17,9 @@ Eng damit verbunden ist der Ansatz *Collections as Data*. Er versteht digitale S
 
 Damit Forschungsdaten von anderen nachgenutzt werden können, sollen sie nach den FAIR-Prinzipien bereitgestellt werden {cite:p}`Wilkinson2016`. Diese richten sich ausdrücklich an Menschen und Maschinen gleichermaßen:
 
-- **Findable** (auffindbar): Die Daten haben einen dauerhaften Identifikator wie einen DOI, sind mit aussagekräftigen Metadaten beschrieben und in Suchsystemen auffindbar.
+- **Findable** (auffindbar): Die Daten haben einen dauerhaften Identifikator wie einen {term}`DOI`, sind mit aussagekräftigen Metadaten beschrieben und in Suchsystemen auffindbar.
 - **Accessible** (zugänglich): Die Daten sind über offene, standardisierte Wege abrufbar. Die Metadaten bleiben auch dann erhalten, wenn die Daten selbst nicht mehr zugänglich sind.
-- **Interoperable** (interoperabel): Die Daten liegen in offenen Formaten vor, folgen etablierten Standards wie TEI und verwenden kontrollierte Vokabulare und Normdaten wie die GND.
+- **Interoperable** (interoperabel): Die Daten liegen in offenen Formaten vor, folgen etablierten Standards wie {term}`TEI` und verwenden kontrollierte Vokabulare und Normdaten wie die {term}`GND`.
 - **Reusable** (nachnutzbar): Die Daten haben eine klare Lizenz, ihre Herkunft (Provenienz) ist dokumentiert und sie entsprechen den Standards des jeweiligen Fachs.
 
 FAIR ist dabei nicht gleichbedeutend mit offen. Auch Daten, deren Zugang etwa aus rechtlichen oder ethischen Gründen beschränkt ist, können FAIR sein, sofern ihre Metadaten auffindbar sind und die Bedingungen des Zugangs transparent geregelt werden.
@@ -44,7 +44,7 @@ Unter Forschungsdatenmanagement versteht man alle Maßnahmen, die dafür sorgen,
 
 Den Rahmen für den Umgang mit Forschungsdaten setzen Leitlinien auf verschiedenen Ebenen. Der Kodex der Deutschen Forschungsgemeinschaft zur guten wissenschaftlichen Praxis {cite:p}`DeutscheForschungsgemeinschaft2019` behandelt Forschungsdaten unter anderem in den Leitlinien zu rechtlichen und ethischen Rahmenbedingungen (Leitlinie 10), zur Herstellung von öffentlichem Zugang zu Forschungsergebnissen (Leitlinie 13) und zur Archivierung (Leitlinie 17). Hinzu kommen die eingangs genannten Leitlinien der DFG zum Umgang mit Forschungsdaten sowie die Handlungsempfehlungen einzelner Hochschulen, an denen sich Forschende vor Ort orientieren können.
 
-Für den Aufbau gemeinsamer Infrastrukturen hat sich in Deutschland die Nationale Forschungsdateninfrastruktur (NFDI) etabliert. Für die Geschichtswissenschaft sind vor allem die Konsortien [NFDI4Memory](https://4memory.de) für die historisch arbeitenden Wissenschaften, [NFDI4Objects](https://www.nfdi4objects.net) für die Forschung zu materiellen Hinterlassenschaften und [Text+](https://text-plus.org) für text- und sprachbasierte Forschungsdaten relevant. Einen allgemeinen Einstieg in Fragen des Forschungsdatenmanagements bietet die Plattform [forschungsdaten.info](https://forschungsdaten.info).
+Für den Aufbau gemeinsamer Infrastrukturen hat sich in Deutschland die Nationale Forschungsdateninfrastruktur ({term}`NFDI`) etabliert. Für die Geschichtswissenschaft sind vor allem die Konsortien [NFDI4Memory](https://4memory.de) für die historisch arbeitenden Wissenschaften, [NFDI4Objects](https://www.nfdi4objects.net) für die Forschung zu materiellen Hinterlassenschaften und [Text+](https://text-plus.org) für text- und sprachbasierte Forschungsdaten relevant. Einen allgemeinen Einstieg in Fragen des Forschungsdatenmanagements bietet die Plattform [forschungsdaten.info](https://forschungsdaten.info).
 
 
 ## Literaturhinweise
