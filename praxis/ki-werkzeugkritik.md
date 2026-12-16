@@ -113,6 +113,7 @@ The ISO/IEC 25000 series of standards, https://iso25000.com/index.php/en/iso-250
 David Zubrow, 2004, Measuring Software Product Quality: the ISO 25000 Series and CMMI (Präsentation), https://www.sei.cmu.edu/library/measuring-software-product-quality-the-iso-25000-series-and-cmmi/.
 
 ```{figure} ../img/iso-standard-9126.png
+:name: iso-9126
 :alt: Kreisdiagramm zu ISO 9126 mit sechs Hauptkriterien und ihren Unterpunkten: Funktionalität, Zuverlässigkeit, Benutzbarkeit, Effizienz, Änderbarkeit und Übertragbarkeit, dazu jeweils Konformität
 :width: 500px
 :align: left

@@ -24,6 +24,7 @@ Diese sind: **Kontext, Rolle, Erwartung**.
 Eine zentrale Strategie beim Schreiben effektiver Prompts besteht darin, der KI möglichst genau mitzuteilen, **worum es geht (Kontext), wer man selbst ist (Rolle) und welches Ziel man verfolgt (Erwartung)**.
 
 ```{figure} ../img/prompting.drawio.png
+:name: prompt-schema
 :alt: Drei Kästen fließen in einen Prompt ein: Kontext (Thema oder Sachverhalt), Rolle (Wer fragt?) und Erwartung (Was soll entstehen?)
 :align: left
 

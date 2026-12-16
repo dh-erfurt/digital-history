@@ -19,7 +19,7 @@ Briefe der Berlinerin Marianne Joachim (1921–1943), die zur Widerstandsgruppe 
 
 ## Miriam Feiners Tagebuch (1935–1939)
 
-Tagebuch eines Mädchens, das 1928 mit seiner Familie nach Erfurt kam und 1938 ohne seine Eltern nach Palästina auswandern musste.
+Tagebuch von Miriam Feiner, die 1928 mit ihrer Familie nach Erfurt kam und 1938 ohne ihre Eltern nach Palästina auswandern musste.
 
 ```{image} poster/poster-miriam-feiner.jpg
 :alt: Poster „Miriam Feiners Tagebuch (1935–1939)“

@@ -70,4 +70,5 @@ parts:
   chapters:
     - file: bibliography
     - file: abkuerzungen
+    - file: abbildungsverzeichnis
 
