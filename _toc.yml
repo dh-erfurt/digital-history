@@ -37,8 +37,11 @@ parts:
     - file: praxis/ki-fehler-beispiele
     - file: praxis/prompting
     - file: praxis/ki-texte-schreiben
+    - file: praxis/ki-in-geschichte
     - file: praxis/llms-geschichtswissenschaft
     - file: praxis/ki-erinnerungskultur
+    - file: praxis/ki-ethik
+    - file: praxis/ki-modelle-betreiben
     - file: praxis/ki-uni-richtlinien
     - file: praxis/ki-werkzeugkritik
     - file: praxis/werkzeuge

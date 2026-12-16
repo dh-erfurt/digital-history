@@ -171,7 +171,7 @@ ML-Modelle sind statistische Systeme → Die *wahrscheinlichste* Antwort wird zu
 
 ML basiert oft auf sehr großen Modellen und benötigt entsprechende Ressourcen (Rechenleistung, Energie, Datenmengen).
 
-Neben kommerziellen Diensten gibt es offene Modelle, die sich lokal betreiben lassen. Das ist relevant, wenn mit unveröffentlichten Quellen oder personenbezogenen Daten gearbeitet wird.
+Neben kommerziellen Diensten gibt es offene Modelle, die sich lokal betreiben lassen. Das ist relevant, wenn mit unveröffentlichten Quellen oder personenbezogenen Daten gearbeitet wird (vgl. [Offene, lokale und gehostete Modelle](ki-modelle-betreiben.md)).
 
 
 ## Quellen und weiterführende Links

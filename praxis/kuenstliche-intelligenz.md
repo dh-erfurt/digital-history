@@ -29,6 +29,7 @@ KI-gestützte Technologien werfen dabei auch grundlegende Fragen zur Methodik, Q
 
 In diesem Kapitel werden zunächst Grundlagen für ein Verständnis von Large Language Models (LLM) und deren Verortung im Feld der Künstlichen Intelligenz vermittelt und mögliche Fehler bei der Nutzung von KI-Chatbots an konkreten Beispielen aufgezeigt.
 Dann werden die Möglichkeiten, mit optimierten Anfragen – dem *Prompt Engineering* – bestmögliche Ergebnisse zu erzielen, das Schreiben von Texten mit KI-Chatbots und wesentliche Anwendungsfelder von KI in der Geschichtswissenschaft und der Erinnerungskultur betrachtet.
+Anschließend werden ethische Fragen beim Einsatz von KI sowie offene, lokal oder auf wissenschaftlicher Infrastruktur betriebene Modelle behandelt.
 Abschließend werden die Richtlinien von Universitäten, die einen Rahmen für die Nutzung bilden, sowie Leitfragen und Kriterien für einen reflektierten Einsatz und eine Bewertung von KI-Werkzeugen behandelt.
 
 ## Einleitende Literatur
