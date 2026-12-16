@@ -65,13 +65,13 @@ TEI bietet ein umfangreiches Schema mit über 500 Elementen, u. a.
 Der volle Umfang des TEI-Vokabulars ist [hier](https://tei-c.org/release/doc/tei-p5-doc/de/html/) dokumentiert. 
 
 ### Beispiel
-```{figure} ../img/shakespeare-sonnet.png
+```{figure} https://upload.wikimedia.org/wikipedia/commons/7/7d/Sonnet_130_1609.jpg
 :alt: Druckseite von Shakespeares Sonett 130 in früher Schreibweise mit langem s, Überschrift 130 und vierzehn Versen; die letzten beiden Verse sind eingerückt
 :name: sonnet
 :align: left
-:width: 800px
+:width: 500px
 
-Shakespeares Sonett 130 als Beispiel für TEI-Codierung [[Quelle Bild](https://books.openedition.org/oep/688#tocfrom1n2)]
+Shakespeares Sonett 130 in der Quarto-Ausgabe von 1609 als Beispiel für TEI-Codierung. Quelle: Folger Shakespeare Library über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sonnet_130_1609.jpg), gemeinfrei
 ```
 <br/>
 
