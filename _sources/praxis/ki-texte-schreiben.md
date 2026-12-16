@@ -1,6 +1,6 @@
 # Texte schreiben mit KI
 
-Chatbots wie ChatGPT und [Mistral](https://mistral.ai) haben neue Wege und Praktiken der Texterstellung eröffnet. Als KI-basierte Sprachmodelle werden sie in vielfältigen Bereichen eingesetzt – in Unternehmen, im Marketing, im Journalismus und in der Wissenschaft. 
+Chatbots wie ChatGPT und [Mistral](https://mistral.ai) haben neue Wege und Praktiken der Texterstellung eröffnet. Als {term}`KI`-basierte Sprachmodelle werden sie in vielfältigen Bereichen eingesetzt – in Unternehmen, im Marketing, im Journalismus und in der Wissenschaft. 
 
 Wesentliche Einsatzfelder von KI beim Schreiben in verschiedenen Schreibphasen sind:
 - Brainstorming und Ideenfindung
@@ -20,9 +20,9 @@ Um KI-gestützte Tools sinnvoll zu nutzen, ist ein reflektierter Umgang nötig. 
 - Der generierte Text muss kritisch geprüft und ergänzt werden.
 - KI sollte als Hilfsmittel verstanden werden und nicht als Autor\*in. Die Verantwortung für den fertigen Text liegt bei den Schreibenden.
 
-Auch sollte man sich beim Einsatz von KI-Chatbots insgesamt bewusst sein, dass die gestellten Fragen an die Betreiber der KI-Plattform und damit an Unternehmen gesendet werden. Diese sind nicht automatisch anonym und sie können von den Betreibern ausgewertet werden, insbesondere zur Verbesserung des Modells. Wie genau die Daten gespeichert und verwendet werden, formulieren die Betreiber in ihrer *privacy policy*. OpenAI benennt als gespeicherte Daten neben den Informationen, die man bei einer Anmeldung übergibt, etwa *„Personal Data that you provide in the input to our Services (“Content”), including your prompts and other content you upload“*  [[OpenAI privacy policy](https://openai.com/policies/eu-privacy-policy/)]
+Auch sollte man sich beim Einsatz von KI-Chatbots insgesamt bewusst sein, dass die gestellten Fragen an die Betreiber der KI-Plattform und damit an Unternehmen gesendet werden. Diese sind nicht automatisch anonym und sie können von den Betreibern ausgewertet werden, insbesondere zur Verbesserung des Modells. Wie genau die Daten gespeichert und verwendet werden, formulieren die Betreiber in ihrer *privacy policy*. OpenAI benennt als gespeicherte Daten neben den Informationen, die man bei einer Anmeldung übergibt, etwa *„Personal Data that you provide in the input to our Services (“Content”), including your prompts and other content you upload“*  [[OpenAI privacy policy](https://openai.com/policies/eu-privacy-policy/), Stand: 24.08.2026].
 
-Auch wenn der Chat mit einem KI-Chatbot privat wirkt, erfolgt die Kommunikation über Server, die von einer Organisation verwaltet werden. Sensible und persönliche Daten sollten daher immer mit Bedacht formuliert werden.
+Auch wenn der Chat mit einem KI-Chatbot privat wirkt, erfolgt die Kommunikation über Server, die von einer Organisation verwaltet werden. Sensible und persönliche Daten sollten daher immer mit Bedacht eingegeben werden.
 
 ## Literaturhinweise
 

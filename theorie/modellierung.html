@@ -59,8 +59,10 @@
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script defer="defer" src="https://unpkg.com/@popperjs/core@2"></script>
+    <script defer="defer" src="https://unpkg.com/tippy.js@6"></script>
+    <script defer="defer" src="../_static/tippy/theorie/modellierung.59611122-5fe0-4c34-879f-0a70ddac28fb.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'theorie/modellierung';</script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="Datenbanken" href="datenbanken.html" />
@@ -207,11 +209,14 @@
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../praxis/kuenstliche-intelligenz.html">Künstliche Intelligenz</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/ki-und-llms.html">Grundlagen: KI und LLMs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/prompting.html">Prompting und Prompt Engineering</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-in-geschichte.html">KI als Werkzeug und als Methode</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/llms-geschichtswissenschaft.html">LLMs in der Geschichtswissenschaft</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/ki-erinnerungskultur.html">KI und Erinnerungskultur</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../praxis/prompting.html">Prompting und Prompt Engineering</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-ethik.html">KI und ethische Fragen</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-modelle-betreiben.html">Offene, lokale und gehostete Modelle</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/ki-uni-richtlinien.html">KI-Richtlinien an der Universität</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/ki-werkzeugkritik.html">KI-Werkzeuge einordnen und bewerten</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/werkzeuge.html">Werkzeuge</a></li>
@@ -221,7 +226,7 @@
 <li class="toctree-l1"><a class="reference internal" href="../praxis/geographische-daten.html">Geographische Daten und Karten</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../praxis/hinweise-werkzeuge-quellen-projekte.html">Weiterführende Ressourcen</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">Projekte</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Lehrprojekte</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="../projekte/scan-zu-html.html">Von der Quelle zur webbasierten Präsentation</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../projekte/letter-2.html">Brief 2: Ladung vor ein geistliches Gericht</a></li>
@@ -245,6 +250,7 @@
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Bibliografie</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../bibliography.html">Bibliografie</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../abkuerzungen.html">Abkürzungen</a></li>
 </ul>
 
     </div>
@@ -484,14 +490,14 @@ document.write(`
 <li><p>sichern eine höhere Qualität der Daten, indem sie Bedingungen formulieren, denen Daten bei der Eingabe entsprechen müssen</p></li>
 <li><p>ermöglichen den Austausch oder das Zusammenführen von Daten (→ Nachhaltigkeit)</p></li>
 </ul>
-<p>Diese Definition und eine tiefergehende Einführung finden sich bei <span id="id1">[<a class="reference internal" href="#id14" title="Fotis Jannidis, Hubertus Kohle, and Malte Rehbein. Digital Humanities. Eine Einführung. J.B. Metzler Stuttgart, 2017. ISBN 978-3-476-02622-4. URL: https://doi.org/10.1007/978-3-476-05446-3, doi:10.1007/978-3-476-05446-3.">JKR17</a>]</span>. Dieses Kapitel erläutert grundlegende Begriffe und Konzepte.</p>
+<p>Diese Definition und eine tiefergehende Einführung finden sich bei <span id="id1">[<a class="reference internal" href="#id84" title="Fotis Jannidis, Hubertus Kohle, and Malte Rehbein. Digital Humanities. Eine Einführung. J.B. Metzler Stuttgart, 2017. ISBN 978-3-476-02622-4. URL: https://doi.org/10.1007/978-3-476-05446-3, doi:10.1007/978-3-476-05446-3.">JKR17</a>]</span>. Dieses Kapitel erläutert grundlegende Begriffe und Konzepte.</p>
 <section id="einfuhrung">
 <h2>Einführung<a class="headerlink" href="#einfuhrung" title="Link to this heading">#</a></h2>
 <p>Datenmodellierung bezeichnet einen Prozess, bei dem eine visuelle Darstellung der Daten und ihrer Beziehungen erstellt wird. Das Ergebnis ist ein formales Modell, das ein oder mehrere Objekte repräsentiert (= <strong>Datenmodell</strong>). Das Datenmodell wiederum ist eine Blaupause dafür, wie Daten strukturiert, gespeichert und abgerufen werden, um Konsistenz und Klarheit im Datenmanagement zu gewährleisten. Durch die Datenmodellierung wird ihre Speicherung, beispielsweise in einer Datenbank, vorbereitet.</p>
 </section>
 <section id="entity-relationship-modell-erm">
 <h2>Entity-Relationship-Modell (ERM)<a class="headerlink" href="#entity-relationship-modell-erm" title="Link to this heading">#</a></h2>
-<p>Das <em>Entity-Relationship-Modell</em> ist eine Art des Datenmodells, das von Peter Chen entwickelt wurde <span id="id2">[<a class="reference internal" href="#id4" title="Peter Pin-Shan Chen. The entity-relationship model—toward a unified view of data. ACM transactions on database systems (TODS), 1(1):9–36, 1976.">Che76</a>]</span>. Es stellt dar, wie Daten miteinander in Beziehung stehen, und besteht aus folgenden Elementen:</p>
+<p>Das <em>Entity-Relationship-Modell</em> ist eine Art des Datenmodells, das von Peter Chen entwickelt wurde <span id="id2">[<a class="reference internal" href="#id74" title="Peter Pin-Shan Chen. The entity-relationship model—toward a unified view of data. ACM transactions on database systems (TODS), 1(1):9–36, 1976.">Che76</a>]</span>. Es stellt dar, wie Daten miteinander in Beziehung stehen, und besteht aus folgenden Elementen:</p>
 <ul class="simple">
 <li><p><em>Entity (Entität)</em>: beschreibt Objekt der realen Welt (z. B. “Person”, “Brief”), nicht einzelne Instanzen (z. B. “Max Müller”, “Brief vom 4. Mai”)</p></li>
 <li><p><em>Attribut</em>: beschreibt Entität näher</p></li>
@@ -504,7 +510,7 @@ document.write(`
 </figcaption>
 </figure>
 <br/>
-<p><a class="reference internal" href="#simples-erm"><span class="std std-numref">Fig. 1</span></a> zeigt ein simples ERM, in dem der Prozess des Verschickens und Empfangens von Briefkorrespondenz modelliert ist. Jede Entität hat genau einen <strong>Primärschlüssel</strong>, der sie eindeutig identifiziert (<code class="docutils literal notranslate"><span class="pre">PersonID</span></code>, <code class="docutils literal notranslate"><span class="pre">BriefID</span></code>).</p>
+<p><a class="reference internal" href="#simples-erm"><span class="std std-numref">Fig. 1</span></a> zeigt ein simples <a class="reference internal" href="../abkuerzungen.html#term-ERM"><span class="xref std std-term">ERM</span></a>, in dem der Prozess des Verschickens und Empfangens von Briefkorrespondenz modelliert ist. Jede Entität hat genau einen <strong>Primärschlüssel</strong>, der sie eindeutig identifiziert (<code class="docutils literal notranslate"><span class="pre">PersonID</span></code>, <code class="docutils literal notranslate"><span class="pre">BriefID</span></code>).</p>
 <p>In einem komplexeren Szenario kann es auch <strong>Fremdschlüssel</strong> geben, welche auf den Primärschlüssel einer anderen Entität verweisen. <strong>Kardinalitäten</strong> beschreiben, wie viele Entitäten eines Typs an einer Beziehung beteiligt sein können: <em>z. B.: Jeder Brief wird von einer Person gesendet, eine Person kann n Briefe senden.</em></p>
 <p>Für ein Szenario, angelehnt an die <a class="reference external" href="https://zenodo.org/records/13881575">Nürnberger Briefbücher</a>, in dem Briefe von Personen und Städten versendet und empfangen werden können, sie aber von einem Stadtschreiber verfasst werden, reicht obiges ERM nicht mehr aus.</p>
 <figure class="align-left" id="nbb-erm">
@@ -532,11 +538,11 @@ document.write(`
 <h3>Zitierte Literatur<a class="headerlink" href="#zitierte-literatur" title="Link to this heading">#</a></h3>
 <div class="docutils container" id="id3">
 <div role="list" class="citation-list">
-<div class="citation" id="id4" role="doc-biblioentry">
+<div class="citation" id="id74" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id2">Che76</a><span class="fn-bracket">]</span></span>
 <p>Peter Pin-Shan Chen. The entity-relationship model—toward a unified view of data. <em>ACM transactions on database systems (TODS)</em>, 1(1):9–36, 1976.</p>
 </div>
-<div class="citation" id="id14" role="doc-biblioentry">
+<div class="citation" id="id84" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id1">JKR17</a><span class="fn-bracket">]</span></span>
 <p>Fotis Jannidis, Hubertus Kohle, and Malte Rehbein. <em>Digital Humanities. Eine Einführung.</em> J.B. Metzler Stuttgart, 2017. ISBN 978-3-476-02622-4. URL: <a class="reference external" href="https://doi.org/10.1007/978-3-476-05446-3">https://doi.org/10.1007/978-3-476-05446-3</a>, <a class="reference external" href="https://doi.org/10.1007/978-3-476-05446-3">doi:10.1007/978-3-476-05446-3</a>.</p>
 </div>

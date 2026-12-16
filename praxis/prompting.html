@@ -59,12 +59,14 @@
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script defer="defer" src="https://unpkg.com/@popperjs/core@2"></script>
+    <script defer="defer" src="https://unpkg.com/tippy.js@6"></script>
+    <script defer="defer" src="../_static/tippy/praxis/prompting.a0208f03-687e-498e-b87b-a8be61ca9400.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'praxis/prompting';</script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Fehler und falsche Informationen in KI-Chatbots" href="ki-fehler-beispiele.html" />
-    <link rel="prev" title="Texte schreiben mit KI" href="ki-texte-schreiben.html" />
+    <link rel="next" title="Texte schreiben mit KI" href="ki-texte-schreiben.html" />
+    <link rel="prev" title="Fehler und falsche Informationen in KI-Chatbots" href="ki-fehler-beispiele.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   </head>
@@ -207,11 +209,14 @@
 </details></li>
 <li class="toctree-l1 current active has-children"><a class="reference internal" href="kuenstliche-intelligenz.html">Künstliche Intelligenz</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="ki-und-llms.html">Grundlagen: KI und LLMs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">Prompting und Prompt Engineering</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-in-geschichte.html">KI als Werkzeug und als Methode</a></li>
 <li class="toctree-l2"><a class="reference internal" href="llms-geschichtswissenschaft.html">LLMs in der Geschichtswissenschaft</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-erinnerungskultur.html">KI und Erinnerungskultur</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
-<li class="toctree-l2 current active"><a class="current reference internal" href="#">Prompting und Prompt Engineering</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-ethik.html">KI und ethische Fragen</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-modelle-betreiben.html">Offene, lokale und gehostete Modelle</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-uni-richtlinien.html">KI-Richtlinien an der Universität</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-werkzeugkritik.html">KI-Werkzeuge einordnen und bewerten</a></li>
 <li class="toctree-l2"><a class="reference internal" href="werkzeuge.html">Werkzeuge</a></li>
@@ -221,7 +226,7 @@
 <li class="toctree-l1"><a class="reference internal" href="geographische-daten.html">Geographische Daten und Karten</a></li>
 <li class="toctree-l1"><a class="reference internal" href="hinweise-werkzeuge-quellen-projekte.html">Weiterführende Ressourcen</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">Projekte</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Lehrprojekte</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="../projekte/scan-zu-html.html">Von der Quelle zur webbasierten Präsentation</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../projekte/letter-2.html">Brief 2: Ladung vor ein geistliches Gericht</a></li>
@@ -245,6 +250,7 @@
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Bibliografie</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../bibliography.html">Bibliografie</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../abkuerzungen.html">Abkürzungen</a></li>
 </ul>
 
     </div>
@@ -470,6 +476,7 @@ document.write(`
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#worauf-kann-prompt-engineering-keinen-einfluss-nehmen">Worauf kann Prompt Engineering keinen Einfluss nehmen?</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#literatur-und-hinweise">Literatur und Hinweise</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zitierte-literatur">Zitierte Literatur</a></li>
 </ul>
             </nav>
         </div>
@@ -485,7 +492,7 @@ document.write(`
 <h1>Prompting und Prompt Engineering<a class="headerlink" href="#prompting-und-prompt-engineering" title="Link to this heading">#</a></h1>
 <section id="was-ist-ein-prompt">
 <h2>Was ist ein Prompt?<a class="headerlink" href="#was-ist-ein-prompt" title="Link to this heading">#</a></h2>
-<p>In der Informatik bezeichnet ein <em>Prompt</em> die Aufforderung an Nutzer*innen, eine Eingabe (<em>input</em>) zu tätigen. Im Kontext von KI-Chatbots versteht man unter einem Prompt die Frage bzw. Aufgabe, die man stellt.</p>
+<p>In der Informatik bezeichnet ein <em>Prompt</em> die Aufforderung an Nutzer*innen, eine Eingabe (<em>input</em>) zu tätigen. Im Kontext von <a class="reference internal" href="../abkuerzungen.html#term-KI"><span class="xref std std-term">KI</span></a>-Chatbots versteht man unter einem Prompt die Frage bzw. Aufgabe, die man stellt.</p>
 <p><strong>Überlegen Sie:</strong></p>
 <ul class="simple">
 <li><p>Wie stellen Sie eine Anfrage an einen KI-Chatbot?</p></li>
@@ -503,10 +510,10 @@ Diese sind: <strong>Kontext, Rolle, Erwartung</strong>.</p>
 <section id="einen-effektiven-prompt-formulieren">
 <h3>Einen effektiven Prompt formulieren<a class="headerlink" href="#einen-effektiven-prompt-formulieren" title="Link to this heading">#</a></h3>
 <p>Eine zentrale Strategie beim Schreiben effektiver Prompts besteht darin, der KI möglichst genau mitzuteilen, <strong>worum es geht (Kontext), wer man selbst ist (Rolle) und welches Ziel man verfolgt (Erwartung)</strong>.</p>
-<figure class="align-left" id="id1">
+<figure class="align-left" id="id94">
 <img alt="Drei Kästen fließen in einen Prompt ein: Kontext (Thema oder Sachverhalt), Rolle (Wer fragt?) und Erwartung (Was soll entstehen?)" src="../_images/prompting.drawio.png" />
 <figcaption>
-<p><span class="caption-number">Fig. 22 </span><span class="caption-text">Ein guter Prompt definiert Kontext, Rolle und Erwartung.</span><a class="headerlink" href="#id1" title="Link to this image">#</a></p>
+<p><span class="caption-number">Fig. 26 </span><span class="caption-text">Ein guter Prompt definiert Kontext, Rolle und Erwartung.</span><a class="headerlink" href="#id94" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
 <section id="beispiel-fur-die-formulierung-von-kontext-rolle-und-erwartung">
@@ -535,7 +542,7 @@ Diese sind: <strong>Kontext, Rolle, Erwartung</strong>.</p>
 <section id="zusammenfassung-grundregeln-fur-effektive-prompts">
 <h3>Zusammenfassung: Grund„regeln“ für effektive Prompts<a class="headerlink" href="#zusammenfassung-grundregeln-fur-effektive-prompts" title="Link to this heading">#</a></h3>
 <ul class="simple">
-<li><p>Rolle definieren („Du bist ein/e Expert*in für…“)</p></li>
+<li><p>Rolle der KI definieren („Du bist ein/e Expert*in für…“)</p></li>
 <li><p>Zielgruppe nennen („erkläre das für Schüler*innen einer Grundschule“)</p></li>
 <li><p>Format festlegen (Liste, Gliederung, ausformulierter Text…)</p></li>
 <li><p>Kontext geben (Fachrichtung, Tonfall, Anwendungsziel)</p></li>
@@ -543,29 +550,29 @@ Diese sind: <strong>Kontext, Rolle, Erwartung</strong>.</p>
 </section>
 <section id="prompt-engineering-im-kontext-aktueller-modelle">
 <h3>Prompt Engineering im Kontext aktueller Modelle<a class="headerlink" href="#prompt-engineering-im-kontext-aktueller-modelle" title="Link to this heading">#</a></h3>
-<p>Mit neueren Modellen wie GPT‑5 hat sich die Rolle des Prompt Engineerings weiterentwickelt. Die Modelle unterscheiden nun zwischen Standard- und Reasoning-Modellen:</p>
+<p>Mit neueren Modellen wie GPT‑5 (Stand: 2025) hat sich die Rolle des Prompt Engineerings weiterentwickelt. Die Anbieter unterscheiden nun zwischen Standard- und Reasoning-Modellen:</p>
 <ul class="simple">
 <li><p>Standard-Modelle liefern schnelle Antworten für einfache oder klar strukturierte Aufgaben.</p></li>
 <li><p>Reasoning-Modelle sind auf schrittweises Denken und komplexe Aufgaben ausgelegt. Sie eignen sich besonders, wenn logische Abfolgen, mehrere Zwischenschritte oder tiefere Analysen notwendig sind.</p></li>
 </ul>
-<p>Für einfache Fragen reicht oft ein kurzer, unkomplizierter Prompt im Standardmodus. Für komplexere Problemstellungen kann es hingegen sinnvoll sein, gezielt das Reasoning-Modell zu nutzen. Dieses lässt sich auch aktiv über den Prompt ansprechen (durch Formulierungen wie „Denke Schritt für Schritt“ oder „Überlege genau“).</p>
+<p>Für einfache Fragen reicht oft ein kurzer, unkomplizierter Prompt im Standardmodus. Für komplexere Problemstellungen kann es hingegen sinnvoll sein, gezielt das Reasoning-Modell zu nutzen. Welches Modell genutzt wird, legt man meist in der Oberfläche fest. Teils entscheidet der Dienst auch automatisch. Formulierungen wie „Denke Schritt für Schritt“ oder „Überlege genau“ können aber auch bei Standardmodellen ausführlichere Zwischenschritte auslösen.</p>
 <p>Bewährte „Prompting-Tricks“ – wie Few-Shot-Beispiele, Schritt-für-Schritt-Anweisungen oder die Definition einer Rolle – können nach wie vor hilfreich sein, insbesondere für komplexe oder stark strukturierte Aufgaben. Gleichzeitig sollten Nutzer*innen sich bewusst machen, welchen Modus sie einsetzen, um die Ergebnisse besser steuern und reproduzieren zu können.</p>
 </section>
 </section>
 <section id="worauf-kann-prompt-engineering-keinen-einfluss-nehmen">
 <h2>Worauf kann Prompt Engineering keinen Einfluss nehmen?<a class="headerlink" href="#worauf-kann-prompt-engineering-keinen-einfluss-nehmen" title="Link to this heading">#</a></h2>
-<p>Auch wenn klar formulierte Prompts helfen können, eine bessere Ausgabe zu erhalten, gibt es Grenzen, auf die Prompt Engineering keinen Einfluss hat. Diese betreffen grundlegende Eigenschaften und Beschränkungen von KI-Modellen, sowie die Daten, auf denen sie trainiert wurden.</p>
+<p>Auch wenn klar formulierte Prompts helfen können, eine bessere Ausgabe zu erhalten, gibt es Grenzen, auf die Prompt Engineering keinen Einfluss hat. Diese betreffen grundlegende Eigenschaften und Beschränkungen von KI-Modellen sowie die Daten, auf denen sie trainiert wurden.</p>
 <details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
 <summary class="sd-summary-title sd-card-header">
 <span class="sd-summary-text">Exkurs: Welche Daten liegen ChatGPT zugrunde?</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
-<p class="sd-card-text">Die Antworten von Sprachmodellen wie ChatGPT beruhen auf dem Training auf umfangreichen Textmengen, die zum großen Teil aus öffentlich zugänglichen Quellen stammen. OpenAI selbst hat keine vollständige, öffentlich verfügbare Liste aller verwendeten Datensätze veröffentlicht. Einige der bekanntesten Quellen lassen sich dennoch identifizieren. Diese sind:</p>
+<p class="sd-card-text">Die Antworten von Sprachmodellen wie ChatGPT beruhen auf dem Training auf umfangreichen Textmengen, die zum großen Teil aus öffentlich zugänglichen Quellen stammen. OpenAI selbst hat keine vollständige, öffentlich verfügbare Liste aller verwendeten Datensätze veröffentlicht. Für das Vorgängermodell GPT-3 (2020) sind die wichtigsten Quellen jedoch beschrieben. Diese sind:</p>
 <ul class="simple">
 <li><p class="sd-card-text"><strong>Common Crawl</strong>, ein Internet-Corpus. Eigenbeschreibung: „The Common Crawl corpus contains petabytes of data, regularly collected since 2008…stored on Amazon Web Services’ Public Data Sets and on multiple academic cloud platforms across the world“ [<a class="reference external" href="https://commoncrawl.org/overview">Common Crawl</a>]</p></li>
 <li><p class="sd-card-text"><strong>WebText2</strong>, ein Datenset, das Inhalte enthält, die als Links in populären Reddit-Beiträgen (mindestens drei Upvotes) geteilt wurden; d. h. es sind Inhalte, die von Nutzenden als besonders relevant oder interessant bewertet wurden</p></li>
 <li><p class="sd-card-text"><strong>Internetbasierte Buchkorpora</strong> aus offen lizenzierten Sammlungen wie Project Gutenberg oder anderen Open-Access-Plattformen zu digitalisierten Büchern</p></li>
 <li><p class="sd-card-text"><strong>Wikipedia</strong></p></li>
 </ul>
-<p class="sd-card-text">Quelle: Dennis Layton, ChatGPT — Show me the Data Sources, 30.1.2023, Medium, <a class="reference external" href="https://medium.com/&#64;dlaytonj2/chatgpt-show-me-the-data-sources-11e9433d57e8">https://medium.com/&#64;dlaytonj2/chatgpt-show-me-the-data-sources-11e9433d57e8</a></p>
+<p class="sd-card-text">Quelle: <span id="id1">Brown <em>et al.</em> [<a class="reference internal" href="#id68" title="Tom B. Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared Kaplan, Prafulla Dhariwal, Arvind Neelakantan, Pranav Shyam, Girish Sastry, Amanda Askell, Sandhini Agarwal, Ariel Herbert-Voss, Gretchen Krueger, Tom Henighan, Rewon Child, Aditya Ramesh, Daniel M. Ziegler, Jeffrey Wu, Clemens Winter, Christopher Hesse, Mark Chen, Eric Sigler, Mateusz Litwin, Scott Gray, Benjamin Chess, Jack Clark, Christopher Berner, Sam McCandlish, Alec Radford, Ilya Sutskever, and Dario Amodei. Language Models are Few-Shot Learners. 2020. URL: https://arxiv.org/abs/2005.14165, doi:10.48550/arXiv.2005.14165.">BMR+20</a>]</span>, Tabelle 2.2; Dennis Layton, ChatGPT — Show me the Data Sources, 30.1.2023, Medium, <a class="reference external" href="https://medium.com/&#64;dlaytonj2/chatgpt-show-me-the-data-sources-11e9433d57e8">https://medium.com/&#64;dlaytonj2/chatgpt-show-me-the-data-sources-11e9433d57e8</a></p>
 <p class="sd-card-text">Über Partnerschaften mit Unternehmen wurden weitere, ansonsten kostenpflichtige Inhalte einbezogen, in Deutschland beispielsweise mit Axel Springer (<a class="reference external" href="https://openai.com/index/axel-springer-partnership/">Mitteilung von OpenAI zur Partnerschaft mit Axel Springer</a>).</p>
 </div>
 </details><p>Diese Daten sind somit nur ein Ausschnitt und können gesellschaftliche, kulturelle oder politische Verzerrungen enthalten, die sich auch in den Antworten widerspiegeln – unabhängig davon, wie der Prompt formuliert ist.
@@ -577,6 +584,17 @@ Diese sind: <strong>Kontext, Rolle, Erwartung</strong>.</p>
 <a class="reference external" href="https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-the-openai-api">https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-the-openai-api</a></p>
 <p>Introduction to ChatGPT Edu: Your AI-Powered Academic Companion
 <a class="reference external" href="https://academy.openai.com/public/collections/chatgpt-on-campus-2025-03-20">https://academy.openai.com/public/collections/chatgpt-on-campus-2025-03-20</a></p>
+</section>
+<section id="zitierte-literatur">
+<h2>Zitierte Literatur<a class="headerlink" href="#zitierte-literatur" title="Link to this heading">#</a></h2>
+<div class="docutils container" id="id2">
+<div role="list" class="citation-list">
+<div class="citation" id="id68" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id1">BMR+20</a><span class="fn-bracket">]</span></span>
+<p>Tom B. Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared Kaplan, Prafulla Dhariwal, Arvind Neelakantan, Pranav Shyam, Girish Sastry, Amanda Askell, Sandhini Agarwal, Ariel Herbert-Voss, Gretchen Krueger, Tom Henighan, Rewon Child, Aditya Ramesh, Daniel M. Ziegler, Jeffrey Wu, Clemens Winter, Christopher Hesse, Mark Chen, Eric Sigler, Mateusz Litwin, Scott Gray, Benjamin Chess, Jack Clark, Christopher Berner, Sam McCandlish, Alec Radford, Ilya Sutskever, and Dario Amodei. Language Models are Few-Shot Learners. 2020. URL: <a class="reference external" href="https://arxiv.org/abs/2005.14165">https://arxiv.org/abs/2005.14165</a>, <a class="reference external" href="https://doi.org/10.48550/arXiv.2005.14165">doi:10.48550/arXiv.2005.14165</a>.</p>
+</div>
+</div>
+</div>
 </section>
 </section>
 
@@ -611,20 +629,20 @@ Diese sind: <strong>Kontext, Rolle, Erwartung</strong>.</p>
                   
 <div class="prev-next-area">
     <a class="left-prev"
-       href="ki-texte-schreiben.html"
+       href="ki-fehler-beispiele.html"
        title="previous page">
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title">Texte schreiben mit KI</p>
+        <p class="prev-next-title">Fehler und falsche Informationen in KI-Chatbots</p>
       </div>
     </a>
     <a class="right-next"
-       href="ki-fehler-beispiele.html"
+       href="ki-texte-schreiben.html"
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Fehler und falsche Informationen in KI-Chatbots</p>
+        <p class="prev-next-title">Texte schreiben mit KI</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -657,6 +675,7 @@ Diese sind: <strong>Kontext, Rolle, Erwartung</strong>.</p>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#worauf-kann-prompt-engineering-keinen-einfluss-nehmen">Worauf kann Prompt Engineering keinen Einfluss nehmen?</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#literatur-und-hinweise">Literatur und Hinweise</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zitierte-literatur">Zitierte Literatur</a></li>
 </ul>
   </nav></div>
 

@@ -59,12 +59,14 @@
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script defer="defer" src="https://unpkg.com/@popperjs/core@2"></script>
+    <script defer="defer" src="https://unpkg.com/tippy.js@6"></script>
+    <script defer="defer" src="../_static/tippy/praxis/ki-fehler-beispiele.687e9203-96c3-4f94-bfa7-34297bd418fa.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'praxis/ki-fehler-beispiele';</script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="KI-Richtlinien an der Universität" href="ki-uni-richtlinien.html" />
-    <link rel="prev" title="Prompting und Prompt Engineering" href="prompting.html" />
+    <link rel="next" title="Prompting und Prompt Engineering" href="prompting.html" />
+    <link rel="prev" title="Grundlagen: KI und LLMs" href="ki-und-llms.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   </head>
@@ -207,11 +209,14 @@
 </details></li>
 <li class="toctree-l1 current active has-children"><a class="reference internal" href="kuenstliche-intelligenz.html">Künstliche Intelligenz</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="ki-und-llms.html">Grundlagen: KI und LLMs</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="prompting.html">Prompting und Prompt Engineering</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-in-geschichte.html">KI als Werkzeug und als Methode</a></li>
 <li class="toctree-l2"><a class="reference internal" href="llms-geschichtswissenschaft.html">LLMs in der Geschichtswissenschaft</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-erinnerungskultur.html">KI und Erinnerungskultur</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
-<li class="toctree-l2"><a class="reference internal" href="prompting.html">Prompting und Prompt Engineering</a></li>
-<li class="toctree-l2 current active"><a class="current reference internal" href="#">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-ethik.html">KI und ethische Fragen</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-modelle-betreiben.html">Offene, lokale und gehostete Modelle</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-uni-richtlinien.html">KI-Richtlinien an der Universität</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-werkzeugkritik.html">KI-Werkzeuge einordnen und bewerten</a></li>
 <li class="toctree-l2"><a class="reference internal" href="werkzeuge.html">Werkzeuge</a></li>
@@ -221,7 +226,7 @@
 <li class="toctree-l1"><a class="reference internal" href="geographische-daten.html">Geographische Daten und Karten</a></li>
 <li class="toctree-l1"><a class="reference internal" href="hinweise-werkzeuge-quellen-projekte.html">Weiterführende Ressourcen</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">Projekte</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Lehrprojekte</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="../projekte/scan-zu-html.html">Von der Quelle zur webbasierten Präsentation</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../projekte/letter-2.html">Brief 2: Ladung vor ein geistliches Gericht</a></li>
@@ -245,6 +250,7 @@
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Bibliografie</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../bibliography.html">Bibliografie</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../abkuerzungen.html">Abkürzungen</a></li>
 </ul>
 
     </div>
@@ -473,7 +479,7 @@ document.write(`
                   
   <section class="tex2jax_ignore mathjax_ignore" id="fehler-und-falsche-informationen-in-ki-chatbots">
 <h1>Fehler und falsche Informationen in KI-Chatbots<a class="headerlink" href="#fehler-und-falsche-informationen-in-ki-chatbots" title="Link to this heading">#</a></h1>
-<p>Es ist sehr wichtig, sich bewusst zu machen, dass KI-Chatbots trotz ihrer vielfältigen Einsatzmöglichkeiten und Potenziale nicht fehlerfrei sind.
+<p>Es ist sehr wichtig, sich bewusst zu machen, dass <a class="reference internal" href="../abkuerzungen.html#term-KI"><span class="xref std std-term">KI</span></a>-Chatbots trotz ihrer vielfältigen Einsatzmöglichkeiten und Potenziale nicht fehlerfrei sind.
 Zu den typischen Fehler- und Risikoquellen zählen u. a.</p>
 <ul class="simple">
 <li><p><em>Halluzinationen</em>: KI-Chatbots können auf überzeugende Weise faktisch falsche Informationen erzeugen. Sie haben weder Weltwissen noch ein Bewusstsein oder Meinungen, auch wenn ihre Antworten diesen Eindruck erwecken können.</p></li>
@@ -487,44 +493,44 @@ Zu den typischen Fehler- und Risikoquellen zählen u. a.</p>
 <figure class="align-left" id="jakob-viehausen">
 <a class="reference internal image-reference" href="../_images/chatgpt-fehler.drawio.png"><img alt="Chatverlauf: Auf die Frage Wer war Jakob Viehausen, Bürger von Erfurt? antwortet der Chatbot ausführlich, er sei ein Anführer der Bauern im Bauernkrieg gewesen, unter Thomas Müntzer gekämpft und hingerichtet worden. Die Person ist erfunden" src="../_images/chatgpt-fehler.drawio.png" style="width: 600px;" /></a>
 <figcaption>
-<p><span class="caption-number">Fig. 23 </span><span class="caption-text">Bei der Frage nach einem erfundenen Bürger Erfurts antwortet der KI-Chatbot überzeugend, aber faktisch falsch.</span><a class="headerlink" href="#jakob-viehausen" title="Link to this image">#</a></p>
+<p><span class="caption-number">Fig. 22 </span><span class="caption-text">Bei der Frage nach einem erfundenen Bürger Erfurts antwortet der KI-Chatbot überzeugend, aber faktisch falsch (ChatGPT, GPT-4o mini, Stand: Mai 2025).</span><a class="headerlink" href="#jakob-viehausen" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
 <br/>
-<p>In <a class="reference internal" href="#jakob-viehausen"><span class="std std-numref">Fig. 23</span></a> antwortet <em>ChatGPT</em> bei der Frage nach einem erfundenen Erfurter Bürger mit halluzinierten Informationen, die in ihrer Fülle und Darstellung überzeugend echt wirken.</p>
+<p>In <a class="reference internal" href="#jakob-viehausen"><span class="std std-numref">Fig. 22</span></a> antwortet <em>ChatGPT</em> bei der Frage nach einem erfundenen Erfurter Bürger mit halluzinierten Informationen, die in ihrer Fülle und Darstellung überzeugend echt wirken. Neuere Modelle erkennen diese Frage inzwischen teilweise als Falle. Das Beispiel zeigt aber, wie überzeugend Halluzinationen wirken können.</p>
 <figure class="align-left" id="europa">
 <a class="reference internal image-reference" href="../_images/europa.png"><img alt="KI-generierte Europakarte mit Ländernamen. Viele Beschriftungen sind falsch platziert oder verballhornt, so steht Poland auf Großbritannien und Czechia zweimal auf der Karte" src="../_images/europa.png" style="width: 500px;" /></a>
 <figcaption>
-<p><span class="caption-number">Fig. 24 </span><span class="caption-text">Soll eine Karte mit den Ländern Europas erzeugt werden, werden die Grenzen der KI schnell deutlich.</span><a class="headerlink" href="#europa" title="Link to this image">#</a></p>
+<p><span class="caption-number">Fig. 23 </span><span class="caption-text">Soll eine Karte mit den Ländern Europas erzeugt werden, werden die Grenzen der KI schnell deutlich (ChatGPT, Stand: Mai 2025).</span><a class="headerlink" href="#europa" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
 <br/>
 <figure class="align-left" id="capitals">
 <a class="reference internal image-reference" href="../_images/capitals.png"><img alt="KI-generierte Europakarte mit Hauptstädten. Fast alle Beschriftungen sind erfundene Wörter wie Omanly, Vorzoy oder Prugena, nur Algeria ist korrekt" src="../_images/capitals.png" style="width: 500px;" /></a>
 <figcaption>
-<p><span class="caption-number">Fig. 25 </span><span class="caption-text">Beim Generieren einer Karte mit europäischen Hauptstädten fallen noch stärkere Halluzinationen auf.</span><a class="headerlink" href="#capitals" title="Link to this image">#</a></p>
+<p><span class="caption-number">Fig. 24 </span><span class="caption-text">Beim Generieren einer Karte mit europäischen Hauptstädten fallen noch stärkere Halluzinationen auf (ChatGPT, Stand: Mai 2025).</span><a class="headerlink" href="#capitals" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
 <br/>
-<p>Gerade auch beim Generieren von Bildmaterial sind KI-Anwendungen oft fehlerbehaftet, wie anhand der erzeugten Karten der Länder Europas (<a class="reference internal" href="#europa"><span class="std std-numref">Fig. 24</span></a>) und ihrer Hauptstädte (<a class="reference internal" href="#capitals"><span class="std std-numref">Fig. 25</span></a>) schnell klar wird.</p>
+<p>Gerade auch beim Generieren von Bildmaterial sind KI-Anwendungen oft fehlerbehaftet, wie anhand der erzeugten Karten der Länder Europas (<a class="reference internal" href="#europa"><span class="std std-numref">Fig. 23</span></a>) und ihrer Hauptstädte (<a class="reference internal" href="#capitals"><span class="std std-numref">Fig. 24</span></a>) schnell klar wird.</p>
 <p>Halluzinationen in Text- und Bildausgaben wie in obigen Beispielen führen deutlich vor Augen, dass KI-Chatbots keine absolute <em>Wahrheit</em> liefern, sondern lediglich plausibel klingende Inhalte erzeugen. Für den wissenschaftlichen wie gesellschaftlichen Einsatz bedeutet das: KI-Chatbots können ein mächtiges Werkzeug sein, ihre Ausgaben müssen aber stets kritisch überprüft und kontextualisiert werden.</p>
 </section>
 <section id="arten-algorithmischer-biases">
 <h2>Arten algorithmischer Biases<a class="headerlink" href="#arten-algorithmischer-biases" title="Link to this heading">#</a></h2>
-<p>Es gibt verschiedene Arten algorithmischer Biases, die im Kontext von Machine-Learning-Pipelines auftreten können. Diese reichen vom <em>historical bias</em> bis zum <em>deployment bias</em>, wie <a class="reference internal" href="#algorithmic-bias"><span class="std std-numref">Fig. 26</span></a> (nach <span id="id1">[<a class="reference internal" href="#id16" title="Harini Suresh and John Guttag. A Framework for Understanding Sources of Harm throughout the Machine Learning Life Cycle. In Proceedings of the 1st ACM Conference on Equity and Access in Algorithms, Mechanisms, and Optimization, EAAMO '21, 1–9. New York, NY, USA, November 2021. Association for Computing Machinery. URL: https://dl.acm.org/doi/10.1145/3465416.3483305 (visited on 2025-06-17), doi:10.1145/3465416.3483305.">SG21</a>]</span>) illustriert.</p>
+<p>Es gibt verschiedene Arten algorithmischer Biases, die im Kontext von Machine-Learning-Pipelines auftreten können. Diese reichen vom <em>historical bias</em> bis zum <em>deployment bias</em>, wie <a class="reference internal" href="#algorithmic-bias"><span class="std std-numref">Fig. 25</span></a> (nach <span id="id1">[<a class="reference internal" href="#id86" title="Harini Suresh and John Guttag. A Framework for Understanding Sources of Harm throughout the Machine Learning Life Cycle. In Proceedings of the 1st ACM Conference on Equity and Access in Algorithms, Mechanisms, and Optimization, EAAMO '21, 1–9. New York, NY, USA, November 2021. Association for Computing Machinery. URL: https://dl.acm.org/doi/10.1145/3465416.3483305 (visited on 2025-06-17), doi:10.1145/3465416.3483305.">SG21</a>]</span>) illustriert.</p>
 <figure class="align-left" id="algorithmic-bias">
 <a class="reference internal image-reference" href="../_images/algorithmic-biases.drawio.png"><img alt="Sieben Bias-Arten mit Erklärung: historical bias entsteht bei der Datengenerierung aus der Welt; representation bias bei der Stichprobenziehung; measurement bias, wenn Metriken nicht messen, was gemessen werden soll; aggregation bias, wenn Teilmengen nicht gesondert behandelt werden; learning bias durch die Definition der Modelle; evaluation bias durch nicht repräsentative Testdaten; deployment bias, wenn das Modell anders verwendet wird als beabsichtigt" src="../_images/algorithmic-biases.drawio.png" style="width: 600px;" /></a>
 <figcaption>
-<p><span class="caption-number">Fig. 26 </span><span class="caption-text">Im Kontext von Machine-Learning-Pipelines entstehen verschiedene Arten algorithmischer Biases: <em>historical, representation, measurement, aggregation, learning, evaluation</em> und <em>deployment bias</em>.</span><a class="headerlink" href="#algorithmic-bias" title="Link to this image">#</a></p>
+<p><span class="caption-number">Fig. 25 </span><span class="caption-text">Im Kontext von Machine-Learning-Pipelines entstehen verschiedene Arten algorithmischer Biases: <em>historical, representation, measurement, aggregation, learning, evaluation</em> und <em>deployment bias</em>.</span><a class="headerlink" href="#algorithmic-bias" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
-<p>Viele dieser Biases liegen in der Verantwortung der Entwickler*innen, aber gerade der <em>historical Bias</em> als auch der <em>deployment bias</em> wirken über die Entwicklung hinaus und erfordern auch ein verantwortungsbewusstes Handeln seitens der Nutzer*innen.</p>
+<p>Viele dieser Biases liegen in der Verantwortung der Entwickler*innen, aber gerade der <em>historical bias</em> und der <em>deployment bias</em> wirken über die Entwicklung hinaus und erfordern auch ein verantwortungsbewusstes Handeln seitens der Nutzer*innen.</p>
 </section>
 <section id="zitierte-literatur">
 <h2>Zitierte Literatur<a class="headerlink" href="#zitierte-literatur" title="Link to this heading">#</a></h2>
 <div class="docutils container" id="id2">
 <div role="list" class="citation-list">
-<div class="citation" id="id16" role="doc-biblioentry">
+<div class="citation" id="id86" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id1">SG21</a><span class="fn-bracket">]</span></span>
 <p>Harini Suresh and John Guttag. A Framework for Understanding Sources of Harm throughout the Machine Learning Life Cycle. In <em>Proceedings of the 1st ACM Conference on Equity and Access in Algorithms, Mechanisms, and Optimization</em>, EAAMO '21, 1–9. New York, NY, USA, November 2021. Association for Computing Machinery. URL: <a class="reference external" href="https://dl.acm.org/doi/10.1145/3465416.3483305">https://dl.acm.org/doi/10.1145/3465416.3483305</a> (visited on 2025-06-17), <a class="reference external" href="https://doi.org/10.1145/3465416.3483305">doi:10.1145/3465416.3483305</a>.</p>
 </div>
@@ -564,20 +570,20 @@ Zu den typischen Fehler- und Risikoquellen zählen u. a.</p>
                   
 <div class="prev-next-area">
     <a class="left-prev"
-       href="prompting.html"
+       href="ki-und-llms.html"
        title="previous page">
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title">Prompting und Prompt Engineering</p>
+        <p class="prev-next-title">Grundlagen: KI und LLMs</p>
       </div>
     </a>
     <a class="right-next"
-       href="ki-uni-richtlinien.html"
+       href="prompting.html"
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">KI-Richtlinien an der Universität</p>
+        <p class="prev-next-title">Prompting und Prompt Engineering</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>

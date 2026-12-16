@@ -15,3 +15,7 @@ Nina Brolich, Anna Neovesky, Digital History. Open Educational Resource, 2026, [
 ## Lizenz
 
 Die Texte und eigenen Abbildungen dieser OER stehen unter der Lizenz [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), sofern nicht anders angegeben. Abbildungen Dritter sind in der jeweiligen Bildunterschrift mit ihrer eigenen Lizenz gekennzeichnet. Der Programmcode steht unter der [GNU General Public License v3.0](https://github.com/dh-erfurt/digital-history/blob/main/LICENSE).
+
+## Einsatz von KI
+
+Die Texte dieser OER beruhen auf Lehrmaterialien, die wir selbst für unsere Lehrveranstaltungen erarbeitet haben. Teile dieser Texte wurden in früheren Fassungen mit ChatGPT (OpenAI) sprachlich überarbeitet. Seit Dezember 2026 werden die Kapitel mit Claude Code (Claude Opus 5.5, Anthropic) auf Grundlage dieser Lehrmaterialien aktualisiert und ergänzt. Claude Code wurde außerdem für die Prüfung von Links und Literaturangaben sowie für Anpassungen an der technischen Umsetzung des Jupyter Books verwendet. Alle KI-gestützten Inhalte wurden von uns geprüft und überarbeitet.

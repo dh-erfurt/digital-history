@@ -59,8 +59,10 @@
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script defer="defer" src="https://unpkg.com/@popperjs/core@2"></script>
+    <script defer="defer" src="https://unpkg.com/tippy.js@6"></script>
+    <script defer="defer" src="../_static/tippy/dh/digital-humanities-history.27967ecf-bdaa-4f5b-aba5-a2f690a8245f.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'dh/digital-humanities-history';</script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="Digitale Quellenkritik" href="digitale-quellenkritik.html" />
@@ -207,11 +209,14 @@
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../praxis/kuenstliche-intelligenz.html">Künstliche Intelligenz</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/ki-und-llms.html">Grundlagen: KI und LLMs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/prompting.html">Prompting und Prompt Engineering</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-in-geschichte.html">KI als Werkzeug und als Methode</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/llms-geschichtswissenschaft.html">LLMs in der Geschichtswissenschaft</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/ki-erinnerungskultur.html">KI und Erinnerungskultur</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../praxis/prompting.html">Prompting und Prompt Engineering</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-ethik.html">KI und ethische Fragen</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-modelle-betreiben.html">Offene, lokale und gehostete Modelle</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/ki-uni-richtlinien.html">KI-Richtlinien an der Universität</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/ki-werkzeugkritik.html">KI-Werkzeuge einordnen und bewerten</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/werkzeuge.html">Werkzeuge</a></li>
@@ -221,7 +226,7 @@
 <li class="toctree-l1"><a class="reference internal" href="../praxis/geographische-daten.html">Geographische Daten und Karten</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../praxis/hinweise-werkzeuge-quellen-projekte.html">Weiterführende Ressourcen</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">Projekte</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Lehrprojekte</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="../projekte/scan-zu-html.html">Von der Quelle zur webbasierten Präsentation</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../projekte/letter-2.html">Brief 2: Ladung vor ein geistliches Gericht</a></li>
@@ -245,6 +250,7 @@
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Bibliografie</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../bibliography.html">Bibliografie</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../abkuerzungen.html">Abkürzungen</a></li>
 </ul>
 
     </div>
@@ -434,7 +440,9 @@ document.write(`
   </button>
 `);
 </script>
-
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
 </div></div>
       
     </div>
@@ -450,6 +458,18 @@ document.write(`
     <div id="print-main-content">
         <div id="jb-print-toc">
             
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#digital-history">Digital History</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#fachgeschichte">Fachgeschichte</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#institutionalisierung">Institutionalisierung</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zwischen-geisteswissenschaften-und-informatik">Zwischen Geisteswissenschaften und Informatik</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zitierte-literatur">Zitierte Literatur</a></li>
+</ul>
+            </nav>
         </div>
     </div>
 </div>
@@ -469,6 +489,59 @@ document.write(`
 <li><p>Etablierung neuer, computergestützter Methoden in der geisteswissenschaftlichen Forschung</p></li>
 </ul>
 <p>In diesem Kapitel wird ein Überblick zu zentralen Begriffen, Konzepten und der Entstehung und Etablierung der Disziplinen gegeben.</p>
+<section id="digital-history">
+<h2>Digital History<a class="headerlink" href="#digital-history" title="Link to this heading">#</a></h2>
+<p>Als disziplinspezifische Ausprägung der Digital Humanities beschäftigt sich die Digital History mit der Verwendung digitaler Medien und Methoden in der Geschichtswissenschaft <span id="id1">[<a class="reference internal" href="#id60" title="Melanie Althage, Martin Dröge, Torsten Hiltmann, and Claudia Prinz, editors. Digitale Methoden in der geschichtswissenschaftlichen Praxis: Fachliche Transformationen und ihre epistemologischen Konsequenzen. Proceedings der Digital History 2023, Berlin, 23.–26.5.2023. Zenodo, 2023. URL: https://doi.org/10.5281/zenodo.8319631, doi:10.5281/zenodo.8319631.">ADHP23</a>]</span>. Dazu gehört zum einen die Anwendung computergestützter Verfahren auf historische Quellen, zum anderen die Reflexion darüber, wie Digitalisierung die Überlieferung, den Zugang zu Quellen und die Praktiken des Fachs verändert. Einen Überblick über Konzepte, Methoden und Kritiken digitaler Geschichtswissenschaft bietet der Sammelband von <span id="id2">Döring <em>et al.</em> [<a class="reference internal" href="#id59" title="Karoline Dominika Döring, Stefan Haas, Mareike König, and Jörg Wettlaufer, editors. Digital History. Konzepte, Methoden und Kritiken Digitaler Geschichtswissenschaft. De Gruyter Oldenbourg, Berlin, Boston, 2022. doi:10.1515/9783110757101.">DHKW22</a>]</span>.</p>
+<p>Zentrale Themenfelder der Digital History sind:</p>
+<ul class="simple">
+<li><p>Digitalisierung, einschließlich ethischer Fragen etwa nach Nachhaltigkeit oder diskriminierungsfreien Daten</p></li>
+<li><p><a class="reference internal" href="digitale-quellenkritik.html"><span class="std std-doc">Digitale Hermeneutik und Quellenkritik</span></a></p></li>
+<li><p>Datenmodellierung, Annotation und Kodierung</p></li>
+<li><p>Datenverarbeitung mit Software und <a class="reference internal" href="../abkuerzungen.html#term-KI"><span class="xref std std-term">KI</span></a></p></li>
+<li><p>Webbasierte Präsentation und Kommunikation</p></li>
+<li><p><a class="reference internal" href="../praxis/digitale-editionen.html"><span class="std std-doc">Digitale Editionen</span></a> und digitale Sammlungen</p></li>
+<li><p><a class="reference internal" href="../praxis/forschungsdaten.html"><span class="std std-doc">Forschungsdaten</span></a> im Sinne von <a class="reference internal" href="../abkuerzungen.html#term-FAIR"><span class="xref std std-term">FAIR</span></a> Data und Open Science</p></li>
+<li><p>Einsatz und Auswirkungen von <a class="reference internal" href="../praxis/kuenstliche-intelligenz.html"><span class="std std-doc">Künstlicher Intelligenz</span></a></p></li>
+<li><p>Nicht-textuelle Quellen wie Bilder, Audio, Objekte oder 3D-Modelle</p></li>
+</ul>
+<p>Methodisch reicht das Spektrum von der digitalen Quellenarbeit mit Digitalisierung, <a class="reference internal" href="../abkuerzungen.html#term-OCR"><span class="xref std std-term">OCR</span></a>, Metadaten, Formaten wie <a class="reference internal" href="../abkuerzungen.html#term-XML"><span class="xref std std-term">XML</span></a> und <a class="reference internal" href="../abkuerzungen.html#term-TEI"><span class="xref std std-term">TEI</span></a>, Linked Open Data und Information Retrieval über quantitative Analysen wie Distant Reading, Data Mining, Stilometrie oder <a class="reference internal" href="../praxis/natural-language-processing.html"><span class="std std-doc">Natural Language Processing</span></a> bis zu Informationsvisualisierung, Geoinformationssystemen und <a class="reference internal" href="../praxis/historische-netzwerkanalyse.html"><span class="std std-doc">Netzwerkanalyse</span></a>. Schnittmengen bestehen zudem zur Citizen Science, zur Public History und zur Oral History.</p>
+</section>
+<section id="fachgeschichte">
+<h2>Fachgeschichte<a class="headerlink" href="#fachgeschichte" title="Link to this heading">#</a></h2>
+<p>Die Geschichte der Digital Humanities wird häufig mit dem Jesuiten Roberto Busa begonnen, der 1949 gemeinsam mit IBM den <em>Index Thomisticus</em> in Angriff nahm, eine computergestützte Konkordanz zu den Werken des Thomas von Aquin <span id="id3">[<a class="reference internal" href="../theorie/modellierung.html#id84" title="Fotis Jannidis, Hubertus Kohle, and Malte Rehbein. Digital Humanities. Eine Einführung. J.B. Metzler Stuttgart, 2017. ISBN 978-3-476-02622-4. URL: https://doi.org/10.1007/978-3-476-05446-3, doi:10.1007/978-3-476-05446-3.">JKR17</a>]</span>. In den folgenden Jahrzehnten etablierte sich unter dem Begriff <em>Humanities Computing</em> der Einsatz des Computers als Hilfsmittel für Konkordanzen, Wörterbücher und Editionen. In der Geschichtswissenschaft spielte zu dieser Zeit vor allem die quantifizierende historische Sozialforschung eine Rolle.</p>
+<p>Mit der Gründung der <a class="reference external" href="https://tei-c.org/about/history/">Text Encoding Initiative</a> (TEI) im Jahr 1987 entstand ein bis heute maßgeblicher Standard für die Auszeichnung von Texten (vgl. <a class="reference internal" href="../theorie/xml.html"><span class="std std-doc">XML und TEI</span></a>). Das World Wide Web eröffnete in den 1990er Jahren neue Möglichkeiten, Bestände zu digitalisieren und digitale Editionen zu veröffentlichen. In den 2000er Jahren setzte sich der Begriff <em>Digital Humanities</em> durch, zu dessen Verbreitung nicht zuletzt der <em>Companion to Digital Humanities</em> beitrug <span id="id4">[<a class="reference internal" href="#id58" title="Susan Schreibman, Ray Siemens, and John Unsworth, editors. A Companion to Digital Humanities. Blackwell, Oxford, 2004. doi:10.1002/9780470999875.">SSU04</a>]</span>. Seit den 2010er Jahren prägen große Datenmengen, Distant Reading und maschinelles Lernen das Feld, seit 2022 zunehmend auch große Sprachmodelle.</p>
+</section>
+<section id="institutionalisierung">
+<h2>Institutionalisierung<a class="headerlink" href="#institutionalisierung" title="Link to this heading">#</a></h2>
+<p>Inzwischen sind die Digital Humanities in Lehre und Forschung fest verankert. Neben eigenen Studiengängen und Professuren tragen dazu Fachverbände wie der Verband <a class="reference external" href="https://dig-hum.de">Digital Humanities im deutschsprachigen Raum</a> (DHd), die internationale <a class="reference external" href="https://adho.org">Alliance of Digital Humanities Organizations</a> (ADHO) und die <a class="reference external" href="https://digigw.hypotheses.org">AG Digitale Geschichtswissenschaft</a> im Verband der Historiker und Historikerinnen Deutschlands bei. Infrastrukturen wie DARIAH, CLARIN und die Konsortien der Nationalen Forschungsdateninfrastruktur stellen Daten, Dienste und Beratung bereit. Wichtige Foren des fachlichen Austauschs sind die DHd-Jahrestagung, die internationale <a class="reference internal" href="../abkuerzungen.html#term-DH"><span class="xref std std-term">DH</span></a>-Konferenz der ADHO und Zeitschriften wie die <a class="reference external" href="https://zfdg.de">Zeitschrift für digitale Geisteswissenschaften</a>, das <a class="reference external" href="https://journalofdigitalhistory.org">Journal of Digital History</a> oder die <a class="reference external" href="https://dhq.digitalhumanities.org">Digital Humanities Quarterly</a>.</p>
+</section>
+<section id="zwischen-geisteswissenschaften-und-informatik">
+<h2>Zwischen Geisteswissenschaften und Informatik<a class="headerlink" href="#zwischen-geisteswissenschaften-und-informatik" title="Link to this heading">#</a></h2>
+<p>Die Digital Humanities leben von der Zusammenarbeit zwischen geisteswissenschaftlicher Fragestellung und technischer Umsetzung. Dabei hat sich die Entwicklung und Pflege von Forschungssoftware als eigene wissenschaftliche Tätigkeit etabliert (vgl. <a class="reference internal" href="../theorie/rse.html"><span class="std std-doc">Research Software Engineering</span></a>). Zugleich haben sich innerhalb einzelner Fächer digitale Fachwissenschaften herausgebildet, etwa die Digital History, die Computational Literary Studies, die digitale Kunstgeschichte oder die digitale Archäologie. Ob die Digital Humanities damit eine eigene Disziplin bilden oder eher ein methodisches Instrumentarium, das jedes Fach benötigt, ist bis heute Gegenstand der Diskussion.</p>
+</section>
+<section id="zitierte-literatur">
+<h2>Zitierte Literatur<a class="headerlink" href="#zitierte-literatur" title="Link to this heading">#</a></h2>
+<div class="docutils container" id="id5">
+<div role="list" class="citation-list">
+<div class="citation" id="id60" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id1">ADHP23</a><span class="fn-bracket">]</span></span>
+<p>Melanie Althage, Martin Dröge, Torsten Hiltmann, and Claudia Prinz, editors. <em>Digitale Methoden in der geschichtswissenschaftlichen Praxis: Fachliche Transformationen und ihre epistemologischen Konsequenzen. Proceedings der Digital History 2023, Berlin, 23.–26.5.2023</em>. Zenodo, 2023. URL: <a class="reference external" href="https://doi.org/10.5281/zenodo.8319631">https://doi.org/10.5281/zenodo.8319631</a>, <a class="reference external" href="https://doi.org/10.5281/zenodo.8319631">doi:10.5281/zenodo.8319631</a>.</p>
+</div>
+<div class="citation" id="id59" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id2">DHKW22</a><span class="fn-bracket">]</span></span>
+<p>Karoline Dominika Döring, Stefan Haas, Mareike König, and Jörg Wettlaufer, editors. <em>Digital History. Konzepte, Methoden und Kritiken Digitaler Geschichtswissenschaft</em>. De Gruyter Oldenbourg, Berlin, Boston, 2022. <a class="reference external" href="https://doi.org/10.1515/9783110757101">doi:10.1515/9783110757101</a>.</p>
+</div>
+<div class="citation" id="id86" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id3">JKR17</a><span class="fn-bracket">]</span></span>
+<p>Fotis Jannidis, Hubertus Kohle, and Malte Rehbein. <em>Digital Humanities. Eine Einführung.</em> J.B. Metzler Stuttgart, 2017. ISBN 978-3-476-02622-4. URL: <a class="reference external" href="https://doi.org/10.1007/978-3-476-05446-3">https://doi.org/10.1007/978-3-476-05446-3</a>, <a class="reference external" href="https://doi.org/10.1007/978-3-476-05446-3">doi:10.1007/978-3-476-05446-3</a>.</p>
+</div>
+<div class="citation" id="id58" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id4">SSU04</a><span class="fn-bracket">]</span></span>
+<p>Susan Schreibman, Ray Siemens, and John Unsworth, editors. <em>A Companion to Digital Humanities</em>. Blackwell, Oxford, 2004. <a class="reference external" href="https://doi.org/10.1002/9780470999875">doi:10.1002/9780470999875</a>.</p>
+</div>
+</div>
+</div>
+</section>
 </section>
 
     <script type="text/x-thebe-config">
@@ -525,6 +598,25 @@ document.write(`
             </div>
             
             
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#digital-history">Digital History</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#fachgeschichte">Fachgeschichte</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#institutionalisierung">Institutionalisierung</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zwischen-geisteswissenschaften-und-informatik">Zwischen Geisteswissenschaften und Informatik</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zitierte-literatur">Zitierte Literatur</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
               
             
           </div>

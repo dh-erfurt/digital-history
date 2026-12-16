@@ -59,10 +59,13 @@
     <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script defer="defer" src="https://unpkg.com/@popperjs/core@2"></script>
+    <script defer="defer" src="https://unpkg.com/tippy.js@6"></script>
+    <script defer="defer" src="_static/tippy/bibliography.df0621f4-aa9a-48da-a0f4-d12ff1520ccb.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'bibliography';</script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Abkürzungen" href="abkuerzungen.html" />
     <link rel="prev" title="Ergebnisse: Poster" href="projekte/martha-glass/poster.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
@@ -206,11 +209,14 @@
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="praxis/kuenstliche-intelligenz.html">Künstliche Intelligenz</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="praxis/ki-und-llms.html">Grundlagen: KI und LLMs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="praxis/ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="praxis/prompting.html">Prompting und Prompt Engineering</a></li>
+<li class="toctree-l2"><a class="reference internal" href="praxis/ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="praxis/ki-in-geschichte.html">KI als Werkzeug und als Methode</a></li>
 <li class="toctree-l2"><a class="reference internal" href="praxis/llms-geschichtswissenschaft.html">LLMs in der Geschichtswissenschaft</a></li>
 <li class="toctree-l2"><a class="reference internal" href="praxis/ki-erinnerungskultur.html">KI und Erinnerungskultur</a></li>
-<li class="toctree-l2"><a class="reference internal" href="praxis/ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
-<li class="toctree-l2"><a class="reference internal" href="praxis/prompting.html">Prompting und Prompt Engineering</a></li>
-<li class="toctree-l2"><a class="reference internal" href="praxis/ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="praxis/ki-ethik.html">KI und ethische Fragen</a></li>
+<li class="toctree-l2"><a class="reference internal" href="praxis/ki-modelle-betreiben.html">Offene, lokale und gehostete Modelle</a></li>
 <li class="toctree-l2"><a class="reference internal" href="praxis/ki-uni-richtlinien.html">KI-Richtlinien an der Universität</a></li>
 <li class="toctree-l2"><a class="reference internal" href="praxis/ki-werkzeugkritik.html">KI-Werkzeuge einordnen und bewerten</a></li>
 <li class="toctree-l2"><a class="reference internal" href="praxis/werkzeuge.html">Werkzeuge</a></li>
@@ -220,7 +226,7 @@
 <li class="toctree-l1"><a class="reference internal" href="praxis/geographische-daten.html">Geographische Daten und Karten</a></li>
 <li class="toctree-l1"><a class="reference internal" href="praxis/hinweise-werkzeuge-quellen-projekte.html">Weiterführende Ressourcen</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">Projekte</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Lehrprojekte</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="projekte/scan-zu-html.html">Von der Quelle zur webbasierten Präsentation</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="projekte/letter-2.html">Brief 2: Ladung vor ein geistliches Gericht</a></li>
@@ -244,6 +250,7 @@
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Bibliografie</span></p>
 <ul class="current nav bd-sidenav">
 <li class="toctree-l1 current active"><a class="current reference internal" href="#">Bibliografie</a></li>
+<li class="toctree-l1"><a class="reference internal" href="abkuerzungen.html">Abkürzungen</a></li>
 </ul>
 
     </div>
@@ -462,89 +469,369 @@ document.write(`
 <h1>Bibliografie<a class="headerlink" href="#bibliografie" title="Link to this heading">#</a></h1>
 <div class="docutils container" id="id1">
 <div role="list" class="citation-list">
-<div class="citation" id="id18" role="doc-biblioentry">
+<div class="citation" id="id56" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>ADHP23<span class="fn-bracket">]</span></span>
+<p>Melanie Althage, Martin Dröge, Torsten Hiltmann, and Claudia Prinz, editors. <em>Digitale Methoden in der geschichtswissenschaftlichen Praxis: Fachliche Transformationen und ihre epistemologischen Konsequenzen. Proceedings der Digital History 2023, Berlin, 23.–26.5.2023</em>. Zenodo, 2023. URL: <a class="reference external" href="https://doi.org/10.5281/zenodo.8319631">https://doi.org/10.5281/zenodo.8319631</a>, <a class="reference external" href="https://doi.org/10.5281/zenodo.8319631">doi:10.5281/zenodo.8319631</a>.</p>
+</div>
+<div class="citation" id="id22" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>ABD+21<span class="fn-bracket">]</span></span>
+<p>Hartwig Anzt, Felix Bach, Stephan Druskat, Frank Löffler, Axel Loewe, Bernhard Y. Renard, Gunnar Seemann, Alexander Struck, Elke Achhammer, Piush Aggarwal, Franziska Appel, Michael Bader, Lutz Brusch, Christian Busse, Gerasimos Chourdakis, Piotr Wojciech Dabrowski, Peter Ebert, Bernd Flemisch, Sven Friedl, Bernadette Fritzsch, Maximilian D. Funk, Volker Gast, Florian Goth, Jean-Noël Grad, Jan Hegewald, Sibylle Hermann, Florian Hohmann, Stephan Janosch, Dominik Kutra, Jan Linxweiler, Thilo Muth, Wolfgang Peters-Kottig, Fabian Rack, Fabian H.C. Raters, Stephan Rave, Guido Reina, Malte Reißig, Timo Ropinski, Joerg Schaarschmidt, Heidi Seibold, Jan P. Thiele, Benjamin Uekermann, Stefan Unger, and Rudolf Weeber. An environment for sustainable research software in Germany and beyond: current state, open challenges, and call for action. <em>F1000Research</em>, 9:295, January 2021. URL: <a class="reference external" href="http://dx.doi.org/10.12688/f1000research.23224.2">http://dx.doi.org/10.12688/f1000research.23224.2</a>, <a class="reference external" href="https://doi.org/10.12688/f1000research.23224.2">doi:10.12688/f1000research.23224.2</a>.</p>
+</div>
+<div class="citation" id="id70" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>BDG25<span class="fn-bracket">]</span></span>
+<p>Anja Ballis, Florian Duda, and Markus Gloe, editors. <em>Technology Meets Testimony: Digital Pathways to Holocaust Survivors’ Biographies</em>. Holocaust Education – Historisches Lernen – Menschenrechtsbildung. Springer VS, Wiesbaden, 2025. ISBN 978-3-658-45924-6. URL: <a class="reference external" href="https://doi.org/10.1007/978-3-658-45924-6">https://doi.org/10.1007/978-3-658-45924-6</a>, <a class="reference external" href="https://doi.org/10.1007/978-3-658-45924-6">doi:10.1007/978-3-658-45924-6</a>.</p>
+</div>
+<div class="citation" id="id24" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>BCHK+22<span class="fn-bracket">]</span></span>
+<p>Michelle Barker, Neil P. Chue Hong, Daniel S. Katz, Anna-Lena Lamprecht, Carlos Martinez-Ortiz, Fotis Psomopoulos, Jennifer Harrow, Leyla Jael Castro, Morane Gruenpeter, Paula Andrea Martinez, and Tom Honeyman. Introducing the FAIR Principles for research software. <em>Scientific Data</em>, October 2022. URL: <a class="reference external" href="http://dx.doi.org/10.1038/s41597-022-01710-x">http://dx.doi.org/10.1038/s41597-022-01710-x</a>, <a class="reference external" href="https://doi.org/10.1038/s41597-022-01710-x">doi:10.1038/s41597-022-01710-x</a>.</p>
+</div>
+<div class="citation" id="id5" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>BHJ09<span class="fn-bracket">]</span></span>
+<p>Mathieu Bastian, Sebastien Heymann, and Mathieu Jacomy. Gephi: An Open Source Software for Exploring and Manipulating Networks. In <em>Proceedings of the International AAAI Conference on Web and Social Media</em>, volume 3, 361–362. 2009. <a class="reference external" href="https://doi.org/10.1609/icwsm.v3i1.13937">doi:10.1609/icwsm.v3i1.13937</a>.</p>
+</div>
+<div class="citation" id="id53" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Bat89<span class="fn-bracket">]</span></span>
+<p>Marcia J. Bates. The Design of Browsing and Berrypicking Techniques for the Online Search Interface. <em>Online Review</em>, 13(5):407–424, 1989. <a class="reference external" href="https://doi.org/10.1108/eb024320">doi:10.1108/eb024320</a>.</p>
+</div>
+<div class="citation" id="id4" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>BGMMS21<span class="fn-bracket">]</span></span>
+<p>Emily M. Bender, Timnit Gebru, Angelina McMillan-Major, and Shmargaret Shmitchell. On the Dangers of Stochastic Parrots: Can Language Models Be Too Big? In <em>Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency</em>, 610–623. New York, 2021. ACM. <a class="reference external" href="https://doi.org/10.1145/3442188.3445922">doi:10.1145/3442188.3445922</a>.</p>
+</div>
+<div class="citation" id="id20" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>BLHL01<span class="fn-bracket">]</span></span>
+<p>Tim Berners-Lee, James Hendler, and Ora Lassila. The Semantic Web. <em>Scientific American</em>, 284(5):34–43, 2001. <a class="reference external" href="https://doi.org/10.1038/scientificamerican0501-34">doi:10.1038/scientificamerican0501-34</a>.</p>
+</div>
+<div class="citation" id="id9" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Bir26<span class="fn-bracket">]</span></span>
+<p>Abeba Birhane. Algorithmic Bias. In <em>Open Encyclopedia of Cognitive Science</em>. MIT Press, 2026. <a class="reference external" href="https://doi.org/10.21428/e2759450.50c7e139">doi:10.21428/e2759450.50c7e139</a>.</p>
+</div>
+<div class="citation" id="id88" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span>BD24<span class="fn-bracket">]</span></span>
 <p>Christiane Birr and Thomas Duve. Das digitale Nadelöhr: Die Arbeit an einer digitalen Edition im Projekt „Die Schule von Salamanca “. <em>Legal History Insights</em>, 2024.</p>
 </div>
-<div class="citation" id="id10" role="doc-biblioentry">
+<div class="citation" id="id66" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>BNJ03<span class="fn-bracket">]</span></span>
+<p>David M. Blei, Andrew Y. Ng, and Michael I. Jordan. Latent Dirichlet Allocation. <em>Journal of Machine Learning Research</em>, 3:993–1022, 2003. URL: <a class="reference external" href="https://www.jmlr.org/papers/v3/blei03a.html">https://www.jmlr.org/papers/v3/blei03a.html</a>.</p>
+</div>
+<div class="citation" id="id36" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>BCH10<span class="fn-bracket">]</span></span>
+<p>David J. Bodenhamer, John Corrigan, and Trevor M. Harris, editors. <em>The Spatial Humanities. GIS and the Future of Humanities Scholarship</em>. Indiana University Press, Bloomington, 2010.</p>
+</div>
+<div class="citation" id="id35" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>BCH15<span class="fn-bracket">]</span></span>
+<p>David J. Bodenhamer, John Corrigan, and Trevor M. Harris, editors. <em>Deep Maps and Spatial Narratives</em>. Indiana University Press, Bloomington, 2015.</p>
+</div>
+<div class="citation" id="id48" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>BP98<span class="fn-bracket">]</span></span>
+<p>Sergey Brin and Lawrence Page. The Anatomy of a Large-Scale Hypertextual Web Search Engine. <em>Computer Networks and ISDN Systems</em>, 30(1-7):107–117, 1998. <a class="reference external" href="https://doi.org/10.1016/S0169-7552(98)00110-X">doi:10.1016/S0169-7552(98)00110-X</a>.</p>
+</div>
+<div class="citation" id="id49" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Bro02<span class="fn-bracket">]</span></span>
+<p>Andrei Broder. A Taxonomy of Web Search. <em>ACM SIGIR Forum</em>, 36(2):3–10, 2002. <a class="reference external" href="https://doi.org/10.1145/792550.792552">doi:10.1145/792550.792552</a>.</p>
+</div>
+<div class="citation" id="id67" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>BMR+20<span class="fn-bracket">]</span></span>
+<p>Tom B. Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared Kaplan, Prafulla Dhariwal, Arvind Neelakantan, Pranav Shyam, Girish Sastry, Amanda Askell, Sandhini Agarwal, Ariel Herbert-Voss, Gretchen Krueger, Tom Henighan, Rewon Child, Aditya Ramesh, Daniel M. Ziegler, Jeffrey Wu, Clemens Winter, Christopher Hesse, Mark Chen, Eric Sigler, Mateusz Litwin, Scott Gray, Benjamin Chess, Jack Clark, Christopher Berner, Sam McCandlish, Alec Radford, Ilya Sutskever, and Dario Amodei. Language Models are Few-Shot Learners. 2020. URL: <a class="reference external" href="https://arxiv.org/abs/2005.14165">https://arxiv.org/abs/2005.14165</a>, <a class="reference external" href="https://doi.org/10.48550/arXiv.2005.14165">doi:10.48550/arXiv.2005.14165</a>.</p>
+</div>
+<div class="citation" id="id80" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span>Buc25<span class="fn-bracket">]</span></span>
 <p>Isabella Buck. <em>Wissenschaftliches Schreiben mit KI</em>. Studieren, aber richtig. UVK Verlag, Konstanz, 1 edition, March 2025. ISBN 978-3-8252-6365-2. <a class="reference external" href="https://doi.org/10.36198/9783838563657">doi:10.36198/9783838563657</a>.</p>
 </div>
-<div class="citation" id="id3" role="doc-biblioentry">
+<div class="citation" id="id65" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Bur02<span class="fn-bracket">]</span></span>
+<p>John Burrows. ‘Delta’: a Measure of Stylistic Difference and a Guide to Likely Authorship. <em>Literary and Linguistic Computing</em>, 17(3):267–287, 2002. <a class="reference external" href="https://doi.org/10.1093/llc/17.3.267">doi:10.1093/llc/17.3.267</a>.</p>
+</div>
+<div class="citation" id="id73" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span>BSS18<span class="fn-bracket">]</span></span>
 <p>Peter Bühler, Patrick Schlaich, and Dominik Sinner. <em>Webtechnologien : JavaScript – PHP – Datenbank</em>. Springer Vieweg, Berlin, 2018.</p>
 </div>
-<div class="citation" id="id4" role="doc-biblioentry">
+<div class="citation" id="id74" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span>BSS19<span class="fn-bracket">]</span></span>
 <p>Peter Bühler, Patrick Schlaich, and Dominik Sinner. <em>Datenmanagement: Daten – Datenbanken – Datensicherheit</em>. Bibliothek der Mediengestaltung. Springer Berlin Heidelberg, Berlin, Heidelberg, 1. aufl. 2019 edition, 2019. ISBN 978-3-662-55506-4 978-3-662-55507-1.</p>
 </div>
-<div class="citation" id="id13" role="doc-biblioentry">
+<div class="citation" id="id62" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>CGFR+20<span class="fn-bracket">]</span></span>
+<p>Stephanie Russo Carroll, Ibrahim Garba, Oscar L. Figueroa-Rodríguez, Jarita Holbrook, Raymond Lovett, Simeon Materechera, Mark Parsons, Kay Raseroka, Desi Rodriguez-Lonebear, Robyn Rowe, Rodrigo Sara, Jennifer D. Walker, Jane Anderson, and Maui Hudson. The CARE Principles for Indigenous Data Governance. <em>Data Science Journal</em>, 19(1):43, 2020. <a class="reference external" href="https://doi.org/10.5334/dsj-2020-043">doi:10.5334/dsj-2020-043</a>.</p>
+</div>
+<div class="citation" id="id83" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span>CWW+24<span class="fn-bracket">]</span></span>
 <p>Yupeng Chang, Xu Wang, Jindong Wang, Yuan Wu, Linyi Yang, Kaijie Zhu, Hao Chen, Xiaoyuan Yi, Cunxiang Wang, Yidong Wang, Wei Ye, Yue Zhang, Yi Chang, Philip S. Yu, Qiang Yang, and Xing Xie. A Survey on Evaluation of Large Language Models. <em>ACM Trans. Intell. Syst. Technol.</em>, March 2024. URL: <a class="reference external" href="https://doi.org/10.1145/3641289">https://doi.org/10.1145/3641289</a>, <a class="reference external" href="https://doi.org/10.1145/3641289">doi:10.1145/3641289</a>.</p>
 </div>
-<div class="citation" id="id2" role="doc-biblioentry">
+<div class="citation" id="id72" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span>Che76<span class="fn-bracket">]</span></span>
 <p>Peter Pin-Shan Chen. The entity-relationship model—toward a unified view of data. <em>ACM transactions on database systems (TODS)</em>, 1(1):9–36, 1976.</p>
 </div>
-<div class="citation" id="id5" role="doc-biblioentry">
+<div class="citation" id="id28" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>CMM13<span class="fn-bracket">]</span></span>
+<p>Jim Clifford, Josh MacFadyen, and Daniel Macfarlane. Georeferencing in QGIS 2.0. <em>Programming Historian</em>, 2013. <a class="reference external" href="https://doi.org/10.46430/phen0027">doi:10.46430/phen0027</a>.</p>
+</div>
+<div class="citation" id="id23" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>CKB+21<span class="fn-bracket">]</span></span>
+<p>Jeremy Cohen, Daniel S. Katz, Michelle Barker, Neil Chue Hong, Robert Haines, and Caroline Jay. The Four Pillars of Research Software Engineering. <em>IEEE Software</em>, 38(1):97–105, January 2021. URL: <a class="reference external" href="http://dx.doi.org/10.1109/MS.2020.2973362">http://dx.doi.org/10.1109/MS.2020.2973362</a>, <a class="reference external" href="https://doi.org/10.1109/ms.2020.2973362">doi:10.1109/ms.2020.2973362</a>.</p>
+</div>
+<div class="citation" id="id11" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Cra21<span class="fn-bracket">]</span></span>
+<p>Kate Crawford. <em>Atlas of AI. Power, Politics, and the Planetary Costs of Artificial Intelligence</em>. Yale University Press, New Haven, 2021. <a class="reference external" href="https://doi.org/10.12987/9780300252392">doi:10.12987/9780300252392</a>.</p>
+</div>
+<div class="citation" id="id75" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span>CG24<span class="fn-bracket">]</span></span>
 <p>Elisa Cugliana and Tessa Gengnagel. Diplomatische Transkription. In <em>KONDE Weißbuch</em>. 2024. URL: <a class="reference external" href="https://www.digitale-edition.at/o:konde.65">https://www.digitale-edition.at/o:konde.65</a> (visited on 2025-05-26).</p>
 </div>
-<div class="citation" id="id16" role="doc-biblioentry">
+<div class="citation" id="id86" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span>CDF+24<span class="fn-bracket">]</span></span>
 <p>Alexander Czmiel, Stefan Dumont, Franz Fischer, Christopher Pollin, Patrick Sahle, Torsten Schaßan, Martina Scholger, Georg Vogeler, Torsten Roeder, Christiane Fritze, and Ulrike Henny-Krahmer. Generative KI, LLMs und GPT bei digitalen Editionen. February 2024. URL: <a class="reference external" href="https://doi.org/10.5281/zenodo.10698210">https://doi.org/10.5281/zenodo.10698210</a>, <a class="reference external" href="https://doi.org/10.5281/zenodo.10698210">doi:10.5281/zenodo.10698210</a>.</p>
 </div>
-<div class="citation" id="id6" role="doc-biblioentry">
+<div class="citation" id="id57" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Dil00<span class="fn-bracket">]</span></span>
+<p>Wilhelm Dilthey. Die Entstehung der Hermeneutik. In <em>Philosophische Abhandlungen. Christoph Sigwart zu seinem siebzigsten Geburtstage 28. März 1900 gewidmet</em>, pages 185–202. Mohr, Tübingen, 1900.</p>
+</div>
+<div class="citation" id="id37" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>DT08<span class="fn-bracket">]</span></span>
+<p>Jörg Döring and Tristan Thielmann, editors. <em>Spatial Turn. Das Raumparadigma in den Kultur- und Sozialwissenschaften</em>. Sozialtheorie. transcript, Bielefeld, 2008. <a class="reference external" href="https://doi.org/10.14361/9783839406830">doi:10.14361/9783839406830</a>.</p>
+</div>
+<div class="citation" id="id55" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>DHKW22<span class="fn-bracket">]</span></span>
+<p>Karoline Dominika Döring, Stefan Haas, Mareike König, and Jörg Wettlaufer, editors. <em>Digital History. Konzepte, Methoden und Kritiken Digitaler Geschichtswissenschaft</em>. De Gruyter Oldenbourg, Berlin, Boston, 2022. <a class="reference external" href="https://doi.org/10.1515/9783110757101">doi:10.1515/9783110757101</a>.</p>
+</div>
+<div class="citation" id="id16" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>DESKR16<span class="fn-bracket">]</span></span>
+<p>Marten Düring, Ulrich Eumann, Martin Stark, and Linda von Keyserlingk-Rehbein, editors. <em>Handbuch Historische Netzwerkforschung. Grundlagen und Anwendungen</em>. LIT, Berlin, 2016.</p>
+</div>
+<div class="citation" id="id64" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>ERK16<span class="fn-bracket">]</span></span>
+<p>Maciej Eder, Jan Rybicki, and Mike Kestemont. Stylometry with R: A Package for Computational Text Analysis. <em>The R Journal</em>, 8(1):107–121, 2016. <a class="reference external" href="https://doi.org/10.32614/RJ-2016-007">doi:10.32614/RJ-2016-007</a>.</p>
+</div>
+<div class="citation" id="id32" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Eid21<span class="fn-bracket">]</span></span>
+<p>Øyvind Eide. Where is the map? In Ute Dieckmann, editor, <em>Mapping the Unmappable? Cartographic Explorations with Indigenous Peoples in Africa</em>, pages 47–68. transcript, Bielefeld, 2021. <a class="reference external" href="https://doi.org/10.14361/9783839452417-003">doi:10.14361/9783839452417-003</a>.</p>
+</div>
+<div class="citation" id="id18" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Fie00<span class="fn-bracket">]</span></span>
+<p>Roy Thomas Fielding. <em>Architectural Styles and the Design of Network-based Software Architectures</em>. Dissertation, University of California, Irvine, 2000. URL: <a class="reference external" href="https://ics.uci.edu/~fielding/pubs/dissertation/top.htm">https://ics.uci.edu/~fielding/pubs/dissertation/top.htm</a>.</p>
+</div>
+<div class="citation" id="id76" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span>Fri19<span class="fn-bracket">]</span></span>
 <p>Christiane Fritze. Wohin mit der digitalen Edition?: Ein Beitrag aus der Perspektive der österreichischen Nationalbibliothek. <em>Bibliothek Forschung und Praxis</em>, 43(3):432–440, December 2019. URL: <a class="reference external" href="https://www.degruyterbrill.com/document/doi/10.1515/bfp-2019-2068/html">https://www.degruyterbrill.com/document/doi/10.1515/bfp-2019-2068/html</a> (visited on 2025-05-26), <a class="reference external" href="https://doi.org/10.1515/bfp-2019-2068">doi:10.1515/bfp-2019-2068</a>.</p>
 </div>
-<div class="citation" id="id20" role="doc-biblioentry">
+<div class="citation" id="id43" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Gad60<span class="fn-bracket">]</span></span>
+<p>Hans-Georg Gadamer. <em>Wahrheit und Methode. Grundzüge einer philosophischen Hermeneutik</em>. Mohr, Tübingen, 1960.</p>
+</div>
+<div class="citation" id="id90" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span>Gal21<span class="fn-bracket">]</span></span>
 <p>Selina Galka. Normalisierung. In <em>KONDE Weißbuch</em>. 2021. URL: <a class="reference external" href="https://www.digitale-edition.at/o:konde.146">https://www.digitale-edition.at/o:konde.146</a> (visited on 2025-05-26).</p>
 </div>
-<div class="citation" id="id7" role="doc-biblioentry">
+<div class="citation" id="id13" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Gra73<span class="fn-bracket">]</span></span>
+<p>Mark S. Granovetter. The Strength of Weak Ties. <em>American Journal of Sociology</em>, 78(6):1360–1380, 1973. <a class="reference external" href="https://doi.org/10.1086/225469">doi:10.1086/225469</a>.</p>
+</div>
+<div class="citation" id="id30" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>GE07<span class="fn-bracket">]</span></span>
+<p>Ian N. Gregory and Paul S. Ell. <em>Historical GIS. Technologies, Methodologies, and Scholarship</em>. Cambridge University Press, Cambridge, 2007. <a class="reference external" href="https://doi.org/10.1017/CBO9780511493645">doi:10.1017/CBO9780511493645</a>.</p>
+</div>
+<div class="citation" id="id34" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Har89<span class="fn-bracket">]</span></span>
+<p>J. B. Harley. Deconstructing the Map. <em>Cartographica</em>, 26(2):1–20, 1989. <a class="reference external" href="https://doi.org/10.3138/E635-7827-1757-9T53">doi:10.3138/E635-7827-1757-9T53</a>.</p>
+</div>
+<div class="citation" id="id19" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>HB11<span class="fn-bracket">]</span></span>
+<p>Tom Heath and Christian Bizer. <em>Linked Data. Evolving the Web into a Global Data Space</em>. Synthesis Lectures on the Semantic Web: Theory and Technology. Morgan &amp; Claypool, San Rafael, 2011. <a class="reference external" href="https://doi.org/10.2200/S00334ED1V01Y201102WBE001">doi:10.2200/S00334ED1V01Y201102WBE001</a>.</p>
+</div>
+<div class="citation" id="id29" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Hil06<span class="fn-bracket">]</span></span>
+<p>Linda L. Hill. <em>Georeferencing. The Geographic Associations of Information</em>. MIT Press, Cambridge, MA, 2006. <a class="reference external" href="https://doi.org/10.7551/mitpress/3260.001.0001">doi:10.7551/mitpress/3260.001.0001</a>.</p>
+</div>
+<div class="citation" id="id61" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Hil22<span class="fn-bracket">]</span></span>
+<p>Torsten Hiltmann. Vom Medienwandel zum Methodenwandel. Die fortschreitende Digitalisierung und ihre Konsequenzen für die Geschichtswissenschaften in historischer Perspektive. In Karoline Dominika Döring, Stefan Haas, Mareike König, and Jörg Wettlaufer, editors, <em>Digital History. Konzepte, Methoden und Kritiken Digitaler Geschichtswissenschaft</em>, pages 13–44. De Gruyter Oldenbourg, Berlin, Boston, 2022. <a class="reference external" href="https://doi.org/10.1515/9783110757101-002">doi:10.1515/9783110757101-002</a>.</p>
+</div>
+<div class="citation" id="id60" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Hil24<span class="fn-bracket">]</span></span>
+<p>Torsten Hiltmann. Hermeneutik in Zeiten der KI. Large Language Models als hermeneutische Instrumente in den Geschichtswissenschaften. In Gerhard Schreiber and Lukas Ohly, editors, <em>KI:Text. Diskurse über KI-Textgeneratoren</em>, pages 201–232. De Gruyter, Berlin, Boston, 2024. <a class="reference external" href="https://doi.org/10.1515/9783111351490-014">doi:10.1515/9783111351490-014</a>.</p>
+</div>
+<div class="citation" id="id77" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span>JZH21<span class="fn-bracket">]</span></span>
 <p>Christian Janiesch, Patrick Zschech, and Kai Heinrich. Machine learning and deep learning. <em>Electronic Markets</em>, 31(3):685–695, September 2021. URL: <a class="reference external" href="https://doi.org/10.1007/s12525-021-00475-2">https://doi.org/10.1007/s12525-021-00475-2</a>, <a class="reference external" href="https://doi.org/10.1007/s12525-021-00475-2">doi:10.1007/s12525-021-00475-2</a>.</p>
 </div>
-<div class="citation" id="id12" role="doc-biblioentry">
+<div class="citation" id="id82" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span>JKR17<span class="fn-bracket">]</span></span>
 <p>Fotis Jannidis, Hubertus Kohle, and Malte Rehbein. <em>Digital Humanities. Eine Einführung.</em> J.B. Metzler Stuttgart, 2017. ISBN 978-3-476-02622-4. URL: <a class="reference external" href="https://doi.org/10.1007/978-3-476-05446-3">https://doi.org/10.1007/978-3-476-05446-3</a>, <a class="reference external" href="https://doi.org/10.1007/978-3-476-05446-3">doi:10.1007/978-3-476-05446-3</a>.</p>
 </div>
-<div class="citation" id="id21" role="doc-biblioentry">
+<div class="citation" id="id41" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>JGP+05<span class="fn-bracket">]</span></span>
+<p>Thorsten Joachims, Laura Granka, Bing Pan, Helene Hembrooke, and Geri Gay. Accurately Interpreting Clickthrough Data as Implicit Feedback. In <em>Proceedings of the 28th Annual International ACM SIGIR Conference on Research and Development in Information Retrieval</em>, 154–161. 2005. <a class="reference external" href="https://doi.org/10.1145/1076034.1076063">doi:10.1145/1076034.1076063</a>.</p>
+</div>
+<div class="citation" id="id50" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>JI04<span class="fn-bracket">]</span></span>
+<p>Kalervo Järvelin and Peter Ingwersen. Information Seeking Research Needs Extension Towards Tasks and Technology. <em>Information Research</em>, 10(1):212, 2004. URL: <a class="reference external" href="https://informationr.net/ir/10-1/paper212.html">https://informationr.net/ir/10-1/paper212.html</a>.</p>
+</div>
+<div class="citation" id="id91" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span>Klu21<span class="fn-bracket">]</span></span>
 <p>Helmut W. Klug. Transkription. In <em>KONDE Weißbuch</em>. 2021. URL: <a class="reference external" href="https://www.digitale-edition.at/o:konde.197">https://www.digitale-edition.at/o:konde.197</a> (visited on 2025-05-26).</p>
 </div>
-<div class="citation" id="id8" role="doc-biblioentry">
+<div class="citation" id="id71" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>KSS25<span class="fn-bracket">]</span></span>
+<p>Katalin Krasznahorkai, Johanna Schüller, and Björn Stockleben, editors. <em>Erinnern an den Holocaust / Remembering the Holocaust: »In Echt?« – Digitale Technologien für Vermittlung, Bildung und Praxis / »For real?« – Digital Technologies for Education, Outreach and Engagement</em>. Public History – Angewandte Geschichte. transcript Verlag, Bielefeld, 2025. ISBN 978-3-8394-4423-8. URL: <a class="reference external" href="https://doi.org/10.14361/9783839444238">https://doi.org/10.14361/9783839444238</a>, <a class="reference external" href="https://doi.org/10.14361/9783839444238">doi:10.14361/9783839444238</a>.</p>
+</div>
+<div class="citation" id="id52" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Kuh91<span class="fn-bracket">]</span></span>
+<p>Carol C. Kuhlthau. Inside the Search Process: Information Seeking from the User's Perspective. <em>Journal of the American Society for Information Science</em>, 42(5):361–371, 1991. <a class="reference external" href="https://doi.org/10.1002/(SICI)1097-4571(199106)42:5&lt;361::AID-ASI6&gt;3.0.CO;2-#">doi:10.1002/(SICI)1097-4571(199106)42:5&lt;361::AID-ASI6&gt;3.0.CO;2-#</a>.</p>
+</div>
+<div class="citation" id="id69" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>LEP+26<span class="fn-bracket">]</span></span>
+<p>Benjamin Charles Germain Lee, Robert M. Ehrenreich, Todd Presner, Michael Haley Goldman, Jana Keck, Victoria Grace Richardson-Walden, Abigail Potter, Alexis Lerner, Andrew Dean, Anna Bonazzi, Ulysses Pascal, Aileen Tang, Sophia Toubian, and Alex Wasdahl. AI and the Future of Holocaust Research and Memory. Technical Report, University of Washington, 2026. URL: <a class="reference external" href="https://hdl.handle.net/1773/55320">https://hdl.handle.net/1773/55320</a>, <a class="reference external" href="https://doi.org/10.6069/CX72-S697">doi:10.6069/CX72-S697</a>.</p>
+</div>
+<div class="citation" id="id15" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Lem12<span class="fn-bracket">]</span></span>
+<p>Claire Lemercier. Formale Methoden der Netzwerkanalyse in den Geschichtswissenschaften: Warum und Wie? <em>Österreichische Zeitschrift für Geschichtswissenschaften</em>, 23(1):16–41, 2012. <a class="reference external" href="https://doi.org/10.25365/oezg-2012-23-1-2">doi:10.25365/oezg-2012-23-1-2</a>.</p>
+</div>
+<div class="citation" id="id47" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Lew15<span class="fn-bracket">]</span></span>
+<p>Dirk Lewandowski. <em>Suchmaschinen verstehen</em>. Springer Vieweg, Berlin, Heidelberg, 2015. <a class="reference external" href="https://doi.org/10.1007/978-3-662-44014-8">doi:10.1007/978-3-662-44014-8</a>.</p>
+</div>
+<div class="citation" id="id78" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span>LSHL22<span class="fn-bracket">]</span></span>
 <p>Jing Li, Aixin Sun, Jianglei Han, and Chenliang Li. A Survey on Deep Learning for Named Entity Recognition. <em>IEEE Transactions on Knowledge and Data Engineering</em>, 34(1):50–70, 2022. <a class="reference external" href="https://doi.org/10.1109/TKDE.2020.2981314">doi:10.1109/TKDE.2020.2981314</a>.</p>
 </div>
-<div class="citation" id="id17" role="doc-biblioentry">
+<div class="citation" id="id3" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>LD24<span class="fn-bracket">]</span></span>
+<p>Andreas Liesenfeld and Mark Dingemanse. Rethinking open source generative AI: open-washing and the EU AI Act. In <em>Proceedings of the 2024 ACM Conference on Fairness, Accountability, and Transparency</em>, 1774–1787. New York, 2024. ACM. <a class="reference external" href="https://doi.org/10.1145/3630106.3659005">doi:10.1145/3630106.3659005</a>.</p>
+</div>
+<div class="citation" id="id7" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>LM20<span class="fn-bracket">]</span></span>
+<p>Duri Long and Brian Magerko. What is AI Literacy? Competencies and Design Considerations. In <em>Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems</em>, 1–16. 2020. <a class="reference external" href="https://doi.org/10.1145/3313831.3376727">doi:10.1145/3313831.3376727</a>.</p>
+</div>
+<div class="citation" id="id2" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>LJS24<span class="fn-bracket">]</span></span>
+<p>Sasha Luccioni, Yacine Jernite, and Emma Strubell. Power Hungry Processing: Watts Driving the Cost of AI Deployment? In <em>Proceedings of the 2024 ACM Conference on Fairness, Accountability, and Transparency</em>, 85–99. New York, 2024. ACM. <a class="reference external" href="https://doi.org/10.1145/3630106.3658542">doi:10.1145/3630106.3658542</a>.</p>
+</div>
+<div class="citation" id="id68" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>MS26<span class="fn-bracket">]</span></span>
+<p>Mykola Makhortykh and Maryna Sydorova. In Search of the North Star for AI and Holocaust Memory. January 2026. URL: <a class="reference external" href="https://digitalmemorydialogues.com/editions/dialogue-2-artificial-intelligence/articles/in-search-of-the-north-star-for-ai-and-holocaust-memory">https://digitalmemorydialogues.com/editions/dialogue-2-artificial-intelligence/articles/in-search-of-the-north-star-for-ai-and-holocaust-memory</a>.</p>
+</div>
+<div class="citation" id="id46" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>MRS08<span class="fn-bracket">]</span></span>
+<p>Christopher D. Manning, Prabhakar Raghavan, and Hinrich Schütze. <em>Introduction to Information Retrieval</em>. Cambridge University Press, Cambridge, 2008. <a class="reference external" href="https://doi.org/10.1017/CBO9780511809071">doi:10.1017/CBO9780511809071</a>.</p>
+</div>
+<div class="citation" id="id87" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span>MNK+25<span class="fn-bracket">]</span></span>
 <p>Martin Mayr, Katharina Neumeier, Julian Krenz, Simon Bürcky, Florian Kordon, Mathias Seuret, Jochen Zöllner, Fei Wu, Andreas Maier, and Vincent Christlein. Data-efficient handwritten text recognition of diplomatic historical text. <em>Multimedia Tools and Applications</em>, January 2025. URL: <a class="reference external" href="https://doi.org/10.1007/s11042-024-20545-9">https://doi.org/10.1007/s11042-024-20545-9</a> (visited on 2025-06-06), <a class="reference external" href="https://doi.org/10.1007/s11042-024-20545-9">doi:10.1007/s11042-024-20545-9</a>.</p>
 </div>
-<div class="citation" id="id11" role="doc-biblioentry">
+<div class="citation" id="id17" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Mit18<span class="fn-bracket">]</span></span>
+<p>Ryan Mitchell. <em>Web Scraping with Python. Collecting More Data from the Modern Web</em>. O'Reilly, Sebastopol, 2 edition, 2018.</p>
+</div>
+<div class="citation" id="id33" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Mon96<span class="fn-bracket">]</span></span>
+<p>Mark Monmonier. <em>How to Lie with Maps</em>. University of Chicago Press, Chicago, 2 edition, 1996.</p>
+</div>
+<div class="citation" id="id59" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Mor13<span class="fn-bracket">]</span></span>
+<p>Franco Moretti. <em>Distant Reading</em>. Verso, London, New York, 2013.</p>
+</div>
+<div class="citation" id="id27" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>MS25<span class="fn-bracket">]</span></span>
+<p>Moritz Mähr and Noëlle Schnegg. <em>Handbuch zur Erstellung diskriminierungsfreier Metadaten für historische Quellen und Forschungsdaten</em>. Zenodo, 1.0.1 edition, 2025. <a class="reference external" href="https://doi.org/10.5281/zenodo.17073511">doi:10.5281/zenodo.17073511</a>.</p>
+</div>
+<div class="citation" id="id44" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Nie97<span class="fn-bracket">]</span></span>
+<p>Jakob Nielsen. How Users Read on the Web. October 1997. URL: <a class="reference external" href="https://www.nngroup.com/articles/how-users-read-on-the-web/">https://www.nngroup.com/articles/how-users-read-on-the-web/</a>.</p>
+</div>
+<div class="citation" id="id10" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Nob18<span class="fn-bracket">]</span></span>
+<p>Safiya Umoja Noble. <em>Algorithms of Oppression. How Search Engines Reinforce Racism</em>. New York University Press, New York, 2018. <a class="reference external" href="https://doi.org/10.2307/j.ctt1pwt9w5">doi:10.2307/j.ctt1pwt9w5</a>.</p>
+</div>
+<div class="citation" id="id81" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span>OP25<span class="fn-bracket">]</span></span>
 <p>Sarah Oberbichler and Cindarella Petz. Working Paper: Implementing Generative AI in the Historical Studies. February 2025. URL: <a class="reference external" href="https://doi.org/10.5281/zenodo.14924737">https://doi.org/10.5281/zenodo.14924737</a>, <a class="reference external" href="https://doi.org/10.5281/zenodo.14924737">doi:10.5281/zenodo.14924737</a>.</p>
 </div>
-<div class="citation" id="id22" role="doc-biblioentry">
+<div class="citation" id="id6" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>OS16<span class="fn-bracket">]</span></span>
+<p>Jenny Oltersdorf and Stefan Schmunk. Von Forschungsdaten und wissenschaftlichen Sammlungen Zur Arbeit des Stakeholdergremiums „Wissenschaftliche Sammlungen“ in DARIAH-DE. <em>Bibliothek Forschung und Praxis</em>, 40(2):179–185, 2016. <a class="reference external" href="https://doi.org/10.1515/bfp-2016-0036">doi:10.1515/bfp-2016-0036</a>.</p>
+</div>
+<div class="citation" id="id31" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Osw19<span class="fn-bracket">]</span></span>
+<p>Vadim Oswalt. <em>Karten als Quelle und Darstellung. Historische Karten und Geschichtskarten im Unterricht</em>. Forum Historisches Lernen. Wochenschau, Frankfurt am Main, 2019.</p>
+</div>
+<div class="citation" id="id12" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>PA93<span class="fn-bracket">]</span></span>
+<p>John F. Padgett and Christopher K. Ansell. Robust Action and the Rise of the Medici, 1400-1434. <em>American Journal of Sociology</em>, 98(6):1259–1319, 1993. <a class="reference external" href="https://doi.org/10.1086/230190">doi:10.1086/230190</a>.</p>
+</div>
+<div class="citation" id="id39" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>PAF+19<span class="fn-bracket">]</span></span>
+<p>Thomas Padilla, Laurie Allen, Hannah Frost, Sarah Potvin, Elizabeth Russey Roke, and Stewart Varner. Final Report. Always Already Computational: Collections as Data. Technical Report, Zenodo, 2019. URL: <a class="reference external" href="https://doi.org/10.5281/zenodo.3152935">https://doi.org/10.5281/zenodo.3152935</a>, <a class="reference external" href="https://doi.org/10.5281/zenodo.3152935">doi:10.5281/zenodo.3152935</a>.</p>
+</div>
+<div class="citation" id="id92" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span>Sah16<span class="fn-bracket">]</span></span>
 <p>Patrick Sahle. What is a Scholarly Digital Edition? In Matthew James Driscoll and Elena Pierazzo, editors, <em>Digital Scholarly Editing : Theories and Practices</em>, Digital Humanities Series, pages 19–39. Open Book Publishers, Cambridge, 2016. URL: <a class="reference external" href="https://books.openedition.org/obp/3397">https://books.openedition.org/obp/3397</a> (visited on 2025-05-23).</p>
 </div>
-<div class="citation" id="id19" role="doc-biblioentry">
+<div class="citation" id="id89" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span>Sah17<span class="fn-bracket">]</span></span>
 <p>Patrick Sahle. Digitale Editionen. In Fotis Jannidis, Hubertus Kohle, and Malte Rehbein, editors, <em>Digital Humanities. Eine Einführung.</em> J.B. Metzler Stuttgart, 2017. URL: <a class="reference external" href="https://doi.org/10.1007/978-3-476-05446-3">https://doi.org/10.1007/978-3-476-05446-3</a>, <a class="reference external" href="https://doi.org/10.1007/978-3-476-05446-3">doi:10.1007/978-3-476-05446-3</a>.</p>
 </div>
-<div class="citation" id="id9" role="doc-biblioentry">
+<div class="citation" id="id45" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Sar75<span class="fn-bracket">]</span></span>
+<p>Tefko Saracevic. Relevance: A Review of and a Framework for the Thinking on the Notion in Information Science. <em>Journal of the American Society for Information Science</em>, 26(6):321–343, 1975. <a class="reference external" href="https://doi.org/10.1002/asi.4630260604">doi:10.1002/asi.4630260604</a>.</p>
+</div>
+<div class="citation" id="id79" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span>SBS18<span class="fn-bracket">]</span></span>
 <p>Dipanjan Sarkar, Raghav Bali, and Tushar Sharma. <em>Practical Machine Learning with Python</em>. Apress, 2018. ISBN 978-1-4842-3207-1. <a class="reference external" href="https://doi.org/10.1007/978-1-4842-3207-1">doi:10.1007/978-1-4842-3207-1</a>.</p>
 </div>
-<div class="citation" id="id14" role="doc-biblioentry">
+<div class="citation" id="id54" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>SSU04<span class="fn-bracket">]</span></span>
+<p>Susan Schreibman, Ray Siemens, and John Unsworth, editors. <em>A Companion to Digital Humanities</em>. Blackwell, Oxford, 2004. <a class="reference external" href="https://doi.org/10.1002/9780470999875">doi:10.1002/9780470999875</a>.</p>
+</div>
+<div class="citation" id="id84" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span>Sch23<span class="fn-bracket">]</span></span>
 <p>Mareike Schumacher. „word2vec“. In <em>forTEXT. Literatur digital erforschen.</em> 2023. URL: <a class="reference external" href="https://fortext.net/routinen/methoden/word2vec-1">https://fortext.net/routinen/methoden/word2vec-1</a> (visited on 2025-08-11).</p>
 </div>
-<div class="citation" id="id15" role="doc-biblioentry">
+<div class="citation" id="id40" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>SB22<span class="fn-bracket">]</span></span>
+<p>Chirag Shah and Emily M. Bender. Situating Search. In <em>Proceedings of the 2022 Conference on Human Information Interaction and Retrieval (CHIIR '22)</em>, 221–232. 2022. <a class="reference external" href="https://doi.org/10.1145/3498366.3505816">doi:10.1145/3498366.3505816</a>.</p>
+</div>
+<div class="citation" id="id42" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Sha48<span class="fn-bracket">]</span></span>
+<p>Claude E. Shannon. A Mathematical Theory of Communication. <em>Bell System Technical Journal</em>, 27(3):379–423, 1948. <a class="reference external" href="https://doi.org/10.1002/j.1538-7305.1948.tb01338.x">doi:10.1002/j.1538-7305.1948.tb01338.x</a>.</p>
+</div>
+<div class="citation" id="id21" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>SKN16<span class="fn-bracket">]</span></span>
+<p>Arfon M. Smith, Daniel S. Katz, and Kyle E. Niemeyer. Software citation principles. <em>PeerJ Computer Science</em>, 2:e86, September 2016. URL: <a class="reference external" href="http://dx.doi.org/10.7717/peerj-cs.86">http://dx.doi.org/10.7717/peerj-cs.86</a>, <a class="reference external" href="https://doi.org/10.7717/peerj-cs.86">doi:10.7717/peerj-cs.86</a>.</p>
+</div>
+<div class="citation" id="id85" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span>SG21<span class="fn-bracket">]</span></span>
 <p>Harini Suresh and John Guttag. A Framework for Understanding Sources of Harm throughout the Machine Learning Life Cycle. In <em>Proceedings of the 1st ACM Conference on Equity and Access in Algorithms, Mechanisms, and Optimization</em>, EAAMO '21, 1–9. New York, NY, USA, November 2021. Association for Computing Machinery. URL: <a class="reference external" href="https://dl.acm.org/doi/10.1145/3465416.3483305">https://dl.acm.org/doi/10.1145/3465416.3483305</a> (visited on 2025-06-17), <a class="reference external" href="https://doi.org/10.1145/3465416.3483305">doi:10.1145/3465416.3483305</a>.</p>
+</div>
+<div class="citation" id="id8" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Tro95<span class="fn-bracket">]</span></span>
+<p>Michel-Rolph Trouillot. <em>Silencing the Past. Power and the Production of History</em>. Beacon Press, Boston, 1995.</p>
+</div>
+<div class="citation" id="id14" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>WF94<span class="fn-bracket">]</span></span>
+<p>Stanley Wasserman and Katherine Faust. <em>Social Network Analysis. Methods and Applications</em>. Cambridge University Press, Cambridge, 1994. <a class="reference external" href="https://doi.org/10.1017/CBO9780511815478">doi:10.1017/CBO9780511815478</a>.</p>
+</div>
+<div class="citation" id="id58" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Wei17<span class="fn-bracket">]</span></span>
+<p>Thomas Weitin. Scalable Reading. <em>Zeitschrift für Literaturwissenschaft und Linguistik</em>, 47(1):1–6, 2017. <a class="reference external" href="https://doi.org/10.1007/s41244-017-0048-4">doi:10.1007/s41244-017-0048-4</a>.</p>
+</div>
+<div class="citation" id="id63" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>WDA+16<span class="fn-bracket">]</span></span>
+<p>Mark D. Wilkinson, Michel Dumontier, IJsbrand Jan Aalbersberg, Gabrielle Appleton, Myles Axton, Arie Baak, Niklas Blomberg, Jan-Willem Boiten, Luiz Bonino da Silva Santos, Philip E. Bourne, Jildau Bouwman, Anthony J. Brookes, Tim Clark, Mercè Crosas, Ingrid Dillo, Olivier Dumon, Scott Edmunds, Chris T. Evelo, and Richard Finkers. The FAIR Guiding Principles for scientific data management and stewardship. <em>Scientific Data</em>, 3:160018, 2016. <a class="reference external" href="https://doi.org/10.1038/sdata.2016.18">doi:10.1038/sdata.2016.18</a>.</p>
+</div>
+<div class="citation" id="id51" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Wil97<span class="fn-bracket">]</span></span>
+<p>Thomas D. Wilson. Information Behaviour: An Interdisciplinary Perspective. <em>Information Processing &amp; Management</em>, 33(4):551–572, 1997. <a class="reference external" href="https://doi.org/10.1016/S0306-4573(97)00028-9">doi:10.1016/S0306-4573(97)00028-9</a>.</p>
+</div>
+<div class="citation" id="id26" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>WHW+24<span class="fn-bracket">]</span></span>
+<p>Rosie Wood, Kasra Hosseini, Kalle Westerling, Andrew Smith, Kaspar Beelen, Daniel C. S. Wilson, and Katherine McDonough. MapReader: Open software for the visual analysis of maps. <em>Journal of Open Source Software</em>, 9(101):6434, 2024. <a class="reference external" href="https://doi.org/10.21105/joss.06434">doi:10.21105/joss.06434</a>.</p>
+</div>
+<div class="citation" id="id38" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>DeutscheForschungsgemeinschaft19<span class="fn-bracket">]</span></span>
+<p>Deutsche Forschungsgemeinschaft. Leitlinien zur Sicherung guter wissenschaftlicher Praxis. Kodex. Technical Report, Deutsche Forschungsgemeinschaft, 2019. URL: <a class="reference external" href="https://doi.org/10.5281/zenodo.3923601">https://doi.org/10.5281/zenodo.3923601</a>, <a class="reference external" href="https://doi.org/10.5281/zenodo.3923601">doi:10.5281/zenodo.3923601</a>.</p>
+</div>
+<div class="citation" id="id25" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>DigiTRiPRedaktion23<span class="fn-bracket">]</span></span>
+<p>DigiTRiP-Redaktion. Interaktive Karten in der Geschichtswissenschaft: Welche Tools eignen sich für Studierende und Forschende? November 2023. <a class="reference external" href="https://doi.org/10.58079/nn91">doi:10.58079/nn91</a>.</p>
 </div>
 </div>
 </div>
@@ -588,6 +875,15 @@ document.write(`
         <p class="prev-next-subtitle">previous</p>
         <p class="prev-next-title">Ergebnisse: Poster</p>
       </div>
+    </a>
+    <a class="right-next"
+       href="abkuerzungen.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Abkürzungen</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
     </a>
 </div>
                 </footer>

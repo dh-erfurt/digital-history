@@ -59,11 +59,13 @@
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script defer="defer" src="https://unpkg.com/@popperjs/core@2"></script>
+    <script defer="defer" src="https://unpkg.com/tippy.js@6"></script>
+    <script defer="defer" src="../_static/tippy/praxis/ki-erinnerungskultur.68a123e6-15ad-42bb-a77f-1de275dc4005.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'praxis/ki-erinnerungskultur';</script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Texte schreiben mit KI" href="ki-texte-schreiben.html" />
+    <link rel="next" title="KI und ethische Fragen" href="ki-ethik.html" />
     <link rel="prev" title="LLMs in der Geschichtswissenschaft" href="llms-geschichtswissenschaft.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
@@ -207,11 +209,14 @@
 </details></li>
 <li class="toctree-l1 current active has-children"><a class="reference internal" href="kuenstliche-intelligenz.html">Künstliche Intelligenz</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="ki-und-llms.html">Grundlagen: KI und LLMs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="prompting.html">Prompting und Prompt Engineering</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-in-geschichte.html">KI als Werkzeug und als Methode</a></li>
 <li class="toctree-l2"><a class="reference internal" href="llms-geschichtswissenschaft.html">LLMs in der Geschichtswissenschaft</a></li>
 <li class="toctree-l2 current active"><a class="current reference internal" href="#">KI und Erinnerungskultur</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
-<li class="toctree-l2"><a class="reference internal" href="prompting.html">Prompting und Prompt Engineering</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-ethik.html">KI und ethische Fragen</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-modelle-betreiben.html">Offene, lokale und gehostete Modelle</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-uni-richtlinien.html">KI-Richtlinien an der Universität</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-werkzeugkritik.html">KI-Werkzeuge einordnen und bewerten</a></li>
 <li class="toctree-l2"><a class="reference internal" href="werkzeuge.html">Werkzeuge</a></li>
@@ -221,7 +226,7 @@
 <li class="toctree-l1"><a class="reference internal" href="geographische-daten.html">Geographische Daten und Karten</a></li>
 <li class="toctree-l1"><a class="reference internal" href="hinweise-werkzeuge-quellen-projekte.html">Weiterführende Ressourcen</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">Projekte</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Lehrprojekte</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="../projekte/scan-zu-html.html">Von der Quelle zur webbasierten Präsentation</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../projekte/letter-2.html">Brief 2: Ladung vor ein geistliches Gericht</a></li>
@@ -245,6 +250,7 @@
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Bibliografie</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../bibliography.html">Bibliografie</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../abkuerzungen.html">Abkürzungen</a></li>
 </ul>
 
     </div>
@@ -434,7 +440,9 @@ document.write(`
   </button>
 `);
 </script>
-
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
 </div></div>
       
     </div>
@@ -450,6 +458,20 @@ document.write(`
     <div id="print-main-content">
         <div id="jb-print-toc">
             
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#erschlieszen-oder-erzeugen">Erschließen oder erzeugen?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ki-in-der-erschlieszung">KI in der Erschließung</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ki-in-der-vermittlung">KI in der Vermittlung</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#virtual-reality">Virtual Reality</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#generierte-bilder-und-holocaust-distortion">Generierte Bilder und Holocaust Distortion</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pruffragen-fur-ki-gestutzte-angebote">Prüffragen für KI-gestützte Angebote</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zitierte-literatur">Zitierte Literatur</a></li>
+</ul>
+            </nav>
         </div>
     </div>
 </div>
@@ -461,9 +483,95 @@ document.write(`
                   
   <section class="tex2jax_ignore mathjax_ignore" id="ki-und-erinnerungskultur">
 <h1>KI und Erinnerungskultur<a class="headerlink" href="#ki-und-erinnerungskultur" title="Link to this heading">#</a></h1>
-<p>Auch in Gedenkstätten und im Kontext der Erinnerungskultur wird der Einsatz von KI diskutiert und erprobt. Vor allem geht es dabei um Überlegungen, wie Zeitzeugnisse digital bewahrt, erschlossen und für kommende Generationen erfahrbar gemacht werden können. KI-gestützte Spracherkennung, automatische Transkription und inhaltliche Analyse ermöglichen neue Zugänge zu umfangreichen Interviewarchiven. In Kombination mit Virtual Reality entstehen immersive Formate – z. B. <a class="reference external" href="https://sfi.usc.edu/dit">Dimensions in Testimony</a> und <a class="reference external" href="https://gesellschaft-kultur-geschichte.de/in-echt-virtuelle-begegnung-mit-ns-zeitzeuginnen">In Echt? – Virtuelle Begegnung mit NS-Zeitzeug:innen</a> – die ausgehend von aufgezeichneten Interviews von NS-Zeitzeug*innen neue Formate der Geschichtsvermittlung erproben.
-Diese Entwicklungen werfen zugleich Fragen nach Authentizität, Verantwortung und ethische Fragestellungen im Umgang mit biografischen Quellen auf.</p>
-<p>Diese Seite befindet sich im Aufbau.</p>
+<p>Auch in Gedenkstätten und im Kontext der Erinnerungskultur wird der Einsatz von <a class="reference internal" href="../abkuerzungen.html#term-KI"><span class="xref std std-term">KI</span></a> diskutiert und erprobt. Vor allem geht es dabei um Überlegungen, wie Zeitzeugnisse digital bewahrt, erschlossen und für kommende Generationen erfahrbar gemacht werden können. KI-gestützte Spracherkennung, automatische Transkription und inhaltliche Analyse ermöglichen neue Zugänge zu umfangreichen Interviewarchiven. In Kombination mit Virtual Reality entstehen immersive Formate wie <a class="reference external" href="https://sfi.usc.edu/dit">Dimensions in Testimony</a> und <a class="reference external" href="https://gesellschaft-kultur-geschichte.de/in-echt-virtuelle-begegnung-mit-ns-zeitzeuginnen">In Echt? – Virtuelle Begegnung mit NS-Zeitzeug:innen</a>, die ausgehend von aufgezeichneten Interviews von NS-Zeitzeug*innen neue Formate der Geschichtsvermittlung erproben.
+Diese Entwicklungen werfen zugleich Fragen nach Authentizität und Verantwortung sowie ethische Fragen im Umgang mit biografischen Quellen auf.</p>
+<section id="erschlieszen-oder-erzeugen">
+<h2>Erschließen oder erzeugen?<a class="headerlink" href="#erschlieszen-oder-erzeugen" title="Link to this heading">#</a></h2>
+<p>Der Begriff KI fasst in der Erinnerungsarbeit Technologien zusammen, die sich in ihrer Funktionsweise und in ihren Folgen erheblich unterscheiden. Dazu zählen automatische Spracherkennung (<em>Automatic Speech Recognition</em>, ASR) und Handschriftenerkennung (<em>Handwritten Text Recognition</em>, <a class="reference internal" href="../abkuerzungen.html#term-HTR"><span class="xref std std-term">HTR</span></a>), maschinelle Übersetzung, die Erkennung von Personen und Orten (<em>Named Entity Recognition</em>) und die Suche nach semantisch ähnlichem Material, aber auch generative Systeme, die Texte, Bilder, Stimmen oder Videos hervorbringen. Für die Einordnung eines konkreten Angebots erweist sich daher die Unterscheidung als zentral, ob KI vorhandenes Material <strong>erschließt</strong> oder ob sie neue Inhalte <strong>erzeugt</strong>.</p>
+</section>
+<section id="ki-in-der-erschlieszung">
+<h2>KI in der Erschließung<a class="headerlink" href="#ki-in-der-erschlieszung" title="Link to this heading">#</a></h2>
+<p>Für umfangreiche Interviewarchive eröffnet KI die Möglichkeit, Bestände in einem Umfang zu transkribieren, zu übersetzen und zu verschlagworten, der mit manueller Arbeit kaum zu bewältigen wäre. Der Gewinn liegt vor allem in der Auffindbarkeit der Zeugnisse. Das Forschungsprojekt <a class="reference external" href="https://voices.uni.lu">VOICES</a> der Universität Luxemburg geht darüber hinaus: Es untersucht ein mehrsprachiges Korpus von rund 8.000 Interviews mit Überlebenden von Auschwitz in multimodaler Perspektive und bezieht neben dem Gesagten auch Stimme, Gestik und Schweigen in die Analyse ein.</p>
+<p>Obwohl der Einsatz von KI in der Erschließung als weitgehend unstrittig gilt, wirft er methodische Fragen nach Fehlerquoten, Bias und Reproduzierbarkeit auf. Da sich Fehler der automatischen Verarbeitung mit der Menge des Materials vervielfachen, bedürfen die Ergebnisse einer systematischen Prüfung. Hinzu tritt eine ethische Dimension: Die Einwilligung von Interviewten der 1990er Jahre bezog sich auf einen Nutzungskontext, in dem weder eine Veröffentlichung im Internet noch die Verwendung als Trainingsdaten für KI-Modelle absehbar war. Besonders deutlich zeigt sich diese Problematik bei der Gesichtserkennung in historischen Fotobeständen, wie sie etwa <a class="reference external" href="https://numberstonames.org">Numbers to Names</a> für die Suche nach Angehörigen anbietet. Neben dem Risiko von Fehlzuordnungen berührt sie hier unmittelbar die Persönlichkeitsrechte der abgebildeten Personen.</p>
+</section>
+<section id="ki-in-der-vermittlung">
+<h2>KI in der Vermittlung<a class="headerlink" href="#ki-in-der-vermittlung" title="Link to this heading">#</a></h2>
+<p>Interaktive Zeitzeug*inneninterviews wie <a class="reference external" href="https://sfi.usc.edu/dit">Dimensions in Testimony</a> der USC Shoah Foundation ermöglichen es Besucher*innen, Fragen an eine Videoaufzeichnung zu richten. Grundlage sind Antworten auf mehrere Hundert Fragen, die vorab aufgezeichnet wurden. Die KI übernimmt dabei lediglich die Zuordnung der gestellten Frage zu einer passenden Antwort, ohne selbst neue Aussagen zu generieren. Nach demselben Prinzip arbeiten deutschsprachige Angebote wie <a class="reference external" href="https://www.holo-voices.de">HOLO-VOICES</a> oder das Projekt <em>In Echt?</em> <span id="id1">[<a class="reference internal" href="#id74" title="Katalin Krasznahorkai, Johanna Schüller, and Björn Stockleben, editors. Erinnern an den Holocaust / Remembering the Holocaust: »In Echt?« – Digitale Technologien für Vermittlung, Bildung und Praxis / »For real?« – Digital Technologies for Education, Outreach and Engagement. Public History – Angewandte Geschichte. transcript Verlag, Bielefeld, 2025. ISBN 978-3-8394-4423-8. URL: https://doi.org/10.14361/9783839444238, doi:10.14361/9783839444238.">KSS25</a>]</span>. Einen Überblick über digitale Zugänge zu den Biografien Überlebender gibt der Sammelband von <span id="id2">Ballis <em>et al.</em> [<a class="reference internal" href="#id73" title="Anja Ballis, Florian Duda, and Markus Gloe, editors. Technology Meets Testimony: Digital Pathways to Holocaust Survivors’ Biographies. Holocaust Education – Historisches Lernen – Menschenrechtsbildung. Springer VS, Wiesbaden, 2025. ISBN 978-3-658-45924-6. URL: https://doi.org/10.1007/978-3-658-45924-6, doi:10.1007/978-3-658-45924-6.">BDG25</a>]</span>.</p>
+<p>Grundlegend anders verhält es sich bei Avatar- und Chatbot-Anwendungen, deren Antworten generativ erzeugt werden. Für ihre Bewertung ist entscheidend, ob sie eine dokumentierte Person auf Grundlage überlieferter Aussagen darstellen oder ob sie eine historische Figur weitgehend frei konstruieren, wie es Dienste tun, die ein Gespräch mit beliebigen Personen der Vergangenheit in Aussicht stellen. Darüber hinaus greift auch die visuelle Gestaltung in die Überlieferung ein. So präsentiert das Projekt <a class="reference external" href="https://youngagainneveragain.org">Young Again/Never Again</a> Überlebende, die mithilfe von KI verjüngt wurden, und begründet dies mit der Annahme, junge Menschen hörten eher Gleichaltrigen zu. Eine solche Begründung gibt Aufschluss über das zugrunde liegende Verständnis von Vermittlung.</p>
+<p>Die Simulation von Zeitzeug*innen ist ethisch umstritten. Aus der Perspektive der Pietät erscheint eine künstliche Nachahmung von Überlebenden als unangemessen gegenüber den Personen und ihrem Zeugnis. Andere Positionen argumentieren mit der Gefahr eines Dammbruchs: Wird die Rekonstruktion von Zeitzeugenerzählungen durch KI akzeptiert, könnte dies den Weg für erfundene, täuschend echt wirkende historische Narrative bereiten.</p>
+</section>
+<section id="virtual-reality">
+<h2>Virtual Reality<a class="headerlink" href="#virtual-reality" title="Link to this heading">#</a></h2>
+<p>KI-gestützte Vermittlungsformate werden häufig mit Virtual Reality verbunden. Für die Analyse ist eine begriffliche Differenzierung hilfreich:</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Begriff</p></th>
+<th class="head"><p>Kern</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>360°-Video</p></td>
+<td><p>aufgenommene Realität, Blickrichtung wählbar</p></td>
+</tr>
+<tr class="row-odd"><td><p>Virtual Reality (<a class="reference internal" href="../abkuerzungen.html#term-VR"><span class="xref std std-term">VR</span></a>)</p></td>
+<td><p>vollständig computergenerierte Umgebung</p></td>
+</tr>
+<tr class="row-even"><td><p>Augmented Reality (AR)</p></td>
+<td><p>Überlagerung der realen Umgebung</p></td>
+</tr>
+<tr class="row-odd"><td><p>Mixed Reality (MR)</p></td>
+<td><p>Verzahnung von realem und virtuellem Raum</p></td>
+</tr>
+<tr class="row-even"><td><p>XR</p></td>
+<td><p>Sammelbegriff für alle Varianten</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Ein virtueller Rundgang durch einen erhaltenen Ort ist demnach grundsätzlich von einer rekonstruierten Szene zu unterscheiden. Rekonstruktionen dienen vor allem dazu, zerstörte Bauten wieder räumlich erfahrbar zu machen. Die Plattform <a class="reference external" href="https://www.virtuelle-synagogen.de">virtuelle-synagogen.de</a> der TU Darmstadt versammelt über 40 virtuell rekonstruierte Synagogen, von denen die meisten 1938 zerstört wurden. In Erfurt haben die Geschichtsmuseen gemeinsam mit der Universität Erfurt, der Fachhochschule Erfurt, der Jüdischen Landesgemeinde und weiteren Partnern eine <a class="reference external" href="https://www.uni-erfurt.de/en/university/current/news/news-detail/virtuelle-rekonstruktion-der-grossen-synagoge-bietet-spannende-einblicke-in-die-geschichte">VR-Rekonstruktion der Großen Synagoge</a> entwickelt.</p>
+<p>Verbreitet ist die Vorstellung von VR als »Empathie-Maschine«. Diesem Versprechen steht entgegen, dass Empathie nicht mit historischem Verstehen gleichzusetzen ist. Die Übernahme der Opferperspektive in einer inszenierten Szene suggeriert einen Zugang zu einer Erfahrung, die sich der Nachvollziehbarkeit grundsätzlich entzieht. Zudem neigen Rekonstruktionen dazu, Unsicherheiten und Lücken der Überlieferung zu glätten, indem sie auch darstellen, was nicht überliefert ist. Während historische Erkenntnis auf Widerspruch und Fragment angewiesen ist, zielt VR auf Geschlossenheit. Für die Bewertung von VR-Angeboten ist daher maßgeblich, ob sie zwischen Quelle und Rekonstruktion unterscheiden und Unsicherheit sichtbar machen.</p>
+</section>
+<section id="generierte-bilder-und-holocaust-distortion">
+<h2>Generierte Bilder und Holocaust Distortion<a class="headerlink" href="#generierte-bilder-und-holocaust-distortion" title="Link to this heading">#</a></h2>
+<p>Auf Social-Media-Plattformen verbreiten sich zunehmend KI-generierte Bilder, die vermeintlich Szenen aus Lagern, Ghettos oder Deportationen zeigen. Sie imitieren die Ästhetik historischer Archivfotografien, verfügen jedoch über keine Provenienz und sind häufig nicht als generiert gekennzeichnet. Vor diesem Hintergrund haben Gedenkstätten im Januar 2026 in einem <a class="reference external" href="https://www.gedenkstaetten-hamburg.de/de/aktuelles/news/offener-brief-konsequentes-vorgehen-gegen-ki-generierte-holocaust-verfaelschungen-auf-socia-media-plattformen">offenen Brief</a> die Plattformbetreiber aufgefordert, solche Inhalte zu kennzeichnen und zu moderieren.</p>
+<p>Die International Holocaust Remembrance Alliance (IHRA) fasst derartige Phänomene unter den Begriff <em>Holocaust Distortion</em>. Gemeint ist nicht die Leugnung des Holocaust, sondern seine Verzerrung, Relativierung oder Instrumentalisierung. Generative KI verstärkt diese Entwicklung, da sie plausibel wirkende Darstellungen ohne historische Grundlage in großer Zahl hervorbringen kann.</p>
+</section>
+<section id="pruffragen-fur-ki-gestutzte-angebote">
+<h2>Prüffragen für KI-gestützte Angebote<a class="headerlink" href="#pruffragen-fur-ki-gestutzte-angebote" title="Link to this heading">#</a></h2>
+<p>Welche Zielvorstellungen den Einsatz von KI in der Erinnerung an den Holocaust leiten sollten, wird in der Forschung derzeit intensiv diskutiert <span id="id3">[<a class="reference internal" href="#id72" title="Benjamin Charles Germain Lee, Robert M. Ehrenreich, Todd Presner, Michael Haley Goldman, Jana Keck, Victoria Grace Richardson-Walden, Abigail Potter, Alexis Lerner, Andrew Dean, Anna Bonazzi, Ulysses Pascal, Aileen Tang, Sophia Toubian, and Alex Wasdahl. AI and the Future of Holocaust Research and Memory. Technical Report, University of Washington, 2026. URL: https://hdl.handle.net/1773/55320, doi:10.6069/CX72-S697.">LEP+26</a>, <a class="reference internal" href="#id71" title="Mykola Makhortykh and Maryna Sydorova. In Search of the North Star for AI and Holocaust Memory. January 2026. URL: https://digitalmemorydialogues.com/editions/dialogue-2-artificial-intelligence/articles/in-search-of-the-north-star-for-ai-and-holocaust-memory.">MS26</a>]</span>. Für eine kritische Bewertung von KI-Anwendungen in der Erinnerungsarbeit bieten sich die folgenden Leitfragen an:</p>
+<ol class="arabic simple">
+<li><p>Wird vorhandenes Material erschlossen oder werden neue Inhalte erzeugt?</p></li>
+<li><p>Auf welchen Quellen beruht das Angebot, welche Einwilligung liegt vor und in welcher Form wurden die Familien beteiligt?</p></li>
+<li><p>Wird Unsicherheit kommuniziert oder überspielt?</p></li>
+<li><p>Haben Nutzer*innen die Möglichkeit, Aussagen nachzuprüfen und ihnen zu widersprechen?</p></li>
+<li><p>Welche Kosten verursachen Betrieb und Pflege und wer trägt sie nach Ende der Projektförderung?</p></li>
+<li><p>Welche Abhängigkeiten von einzelnen Anbietern entstehen?</p></li>
+</ol>
+<p>Weitere Kriterien für die Bewertung von KI-Werkzeugen finden sich im Kapitel <a class="reference internal" href="ki-werkzeugkritik.html"><span class="std std-doc">KI-Werkzeuge einordnen und bewerten</span></a>.</p>
+</section>
+<section id="zitierte-literatur">
+<h2>Zitierte Literatur<a class="headerlink" href="#zitierte-literatur" title="Link to this heading">#</a></h2>
+<div class="docutils container" id="id4">
+<div role="list" class="citation-list">
+<div class="citation" id="id73" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id2">BDG25</a><span class="fn-bracket">]</span></span>
+<p>Anja Ballis, Florian Duda, and Markus Gloe, editors. <em>Technology Meets Testimony: Digital Pathways to Holocaust Survivors’ Biographies</em>. Holocaust Education – Historisches Lernen – Menschenrechtsbildung. Springer VS, Wiesbaden, 2025. ISBN 978-3-658-45924-6. URL: <a class="reference external" href="https://doi.org/10.1007/978-3-658-45924-6">https://doi.org/10.1007/978-3-658-45924-6</a>, <a class="reference external" href="https://doi.org/10.1007/978-3-658-45924-6">doi:10.1007/978-3-658-45924-6</a>.</p>
+</div>
+<div class="citation" id="id74" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id1">KSS25</a><span class="fn-bracket">]</span></span>
+<p>Katalin Krasznahorkai, Johanna Schüller, and Björn Stockleben, editors. <em>Erinnern an den Holocaust / Remembering the Holocaust: »In Echt?« – Digitale Technologien für Vermittlung, Bildung und Praxis / »For real?« – Digital Technologies for Education, Outreach and Engagement</em>. Public History – Angewandte Geschichte. transcript Verlag, Bielefeld, 2025. ISBN 978-3-8394-4423-8. URL: <a class="reference external" href="https://doi.org/10.14361/9783839444238">https://doi.org/10.14361/9783839444238</a>, <a class="reference external" href="https://doi.org/10.14361/9783839444238">doi:10.14361/9783839444238</a>.</p>
+</div>
+<div class="citation" id="id72" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id3">LEP+26</a><span class="fn-bracket">]</span></span>
+<p>Benjamin Charles Germain Lee, Robert M. Ehrenreich, Todd Presner, Michael Haley Goldman, Jana Keck, Victoria Grace Richardson-Walden, Abigail Potter, Alexis Lerner, Andrew Dean, Anna Bonazzi, Ulysses Pascal, Aileen Tang, Sophia Toubian, and Alex Wasdahl. AI and the Future of Holocaust Research and Memory. Technical Report, University of Washington, 2026. URL: <a class="reference external" href="https://hdl.handle.net/1773/55320">https://hdl.handle.net/1773/55320</a>, <a class="reference external" href="https://doi.org/10.6069/CX72-S697">doi:10.6069/CX72-S697</a>.</p>
+</div>
+<div class="citation" id="id71" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id3">MS26</a><span class="fn-bracket">]</span></span>
+<p>Mykola Makhortykh and Maryna Sydorova. In Search of the North Star for AI and Holocaust Memory. January 2026. URL: <a class="reference external" href="https://digitalmemorydialogues.com/editions/dialogue-2-artificial-intelligence/articles/in-search-of-the-north-star-for-ai-and-holocaust-memory">https://digitalmemorydialogues.com/editions/dialogue-2-artificial-intelligence/articles/in-search-of-the-north-star-for-ai-and-holocaust-memory</a>.</p>
+</div>
+</div>
+</div>
+</section>
 </section>
 
     <script type="text/x-thebe-config">
@@ -506,11 +614,11 @@ Diese Entwicklungen werfen zugleich Fragen nach Authentizität, Verantwortung un
       </div>
     </a>
     <a class="right-next"
-       href="ki-texte-schreiben.html"
+       href="ki-ethik.html"
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Texte schreiben mit KI</p>
+        <p class="prev-next-title">KI und ethische Fragen</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -520,6 +628,27 @@ Diese Entwicklungen werfen zugleich Fragen nach Authentizität, Verantwortung un
             </div>
             
             
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#erschlieszen-oder-erzeugen">Erschließen oder erzeugen?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ki-in-der-erschlieszung">KI in der Erschließung</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ki-in-der-vermittlung">KI in der Vermittlung</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#virtual-reality">Virtual Reality</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#generierte-bilder-und-holocaust-distortion">Generierte Bilder und Holocaust Distortion</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pruffragen-fur-ki-gestutzte-angebote">Prüffragen für KI-gestützte Angebote</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zitierte-literatur">Zitierte Literatur</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
               
             
           </div>

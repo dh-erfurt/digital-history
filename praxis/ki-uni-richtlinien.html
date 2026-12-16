@@ -59,12 +59,14 @@
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script defer="defer" src="https://unpkg.com/@popperjs/core@2"></script>
+    <script defer="defer" src="https://unpkg.com/tippy.js@6"></script>
+    <script defer="defer" src="../_static/tippy/praxis/ki-uni-richtlinien.e41f99ec-d9d6-4d2f-a061-7e4fbdd1cf85.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'praxis/ki-uni-richtlinien';</script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="KI-Werkzeuge einordnen und bewerten" href="ki-werkzeugkritik.html" />
-    <link rel="prev" title="Fehler und falsche Informationen in KI-Chatbots" href="ki-fehler-beispiele.html" />
+    <link rel="prev" title="Offene, lokale und gehostete Modelle" href="ki-modelle-betreiben.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   </head>
@@ -207,11 +209,14 @@
 </details></li>
 <li class="toctree-l1 current active has-children"><a class="reference internal" href="kuenstliche-intelligenz.html">Künstliche Intelligenz</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="ki-und-llms.html">Grundlagen: KI und LLMs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="prompting.html">Prompting und Prompt Engineering</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-in-geschichte.html">KI als Werkzeug und als Methode</a></li>
 <li class="toctree-l2"><a class="reference internal" href="llms-geschichtswissenschaft.html">LLMs in der Geschichtswissenschaft</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-erinnerungskultur.html">KI und Erinnerungskultur</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
-<li class="toctree-l2"><a class="reference internal" href="prompting.html">Prompting und Prompt Engineering</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-ethik.html">KI und ethische Fragen</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-modelle-betreiben.html">Offene, lokale und gehostete Modelle</a></li>
 <li class="toctree-l2 current active"><a class="current reference internal" href="#">KI-Richtlinien an der Universität</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-werkzeugkritik.html">KI-Werkzeuge einordnen und bewerten</a></li>
 <li class="toctree-l2"><a class="reference internal" href="werkzeuge.html">Werkzeuge</a></li>
@@ -221,7 +226,7 @@
 <li class="toctree-l1"><a class="reference internal" href="geographische-daten.html">Geographische Daten und Karten</a></li>
 <li class="toctree-l1"><a class="reference internal" href="hinweise-werkzeuge-quellen-projekte.html">Weiterführende Ressourcen</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">Projekte</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Lehrprojekte</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="../projekte/scan-zu-html.html">Von der Quelle zur webbasierten Präsentation</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../projekte/letter-2.html">Brief 2: Ladung vor ein geistliches Gericht</a></li>
@@ -245,6 +250,7 @@
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Bibliografie</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../bibliography.html">Bibliografie</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../abkuerzungen.html">Abkürzungen</a></li>
 </ul>
 
     </div>
@@ -472,15 +478,16 @@ document.write(`
                   
   <section class="tex2jax_ignore mathjax_ignore" id="ki-richtlinien-an-der-universitat">
 <h1>KI-Richtlinien an der Universität<a class="headerlink" href="#ki-richtlinien-an-der-universitat" title="Link to this heading">#</a></h1>
-<p>Um einen verantwortungsvollen und transparenten Umgang mit KI-Systemen sicherzustellen, werden an vielen Universitäten  KI-Richtlinien erarbeitet. Diese sollen Orientierung bieten und wissenschaftliche  Grundprinzipien – wie wissenschaftliche Integrität, Fairness und Datenschutz – sicherstellen.</p>
+<p>Um einen verantwortungsvollen und transparenten Umgang mit <a class="reference internal" href="../abkuerzungen.html#term-KI"><span class="xref std std-term">KI</span></a>-Systemen sicherzustellen, werden an vielen Universitäten  KI-Richtlinien erarbeitet. Diese sollen Orientierung bieten und wissenschaftliche  Grundprinzipien – wie wissenschaftliche Integrität, Fairness und Datenschutz – sicherstellen.</p>
 <p>Die Universität Erfurt hat 2025 sowohl für Studierende als auch für Lehrende Richtlinien verfasst:</p>
 <ul class="simple">
 <li><p>Für Student*innen: <a class="reference external" href="https://www.uni-erfurt.de/studium/studienservices/digitales-lernen-lehren/generative-ki-im-studium">Handreichung zum Umgang mit generativer KI im Studium an der Universität Erfurt</a> (Stand: 29. Januar 2025)</p></li>
 <li><p>Für Lehrende: <a class="reference external" href="https://www.uni-erfurt.de/studium/studienservices/digitales-lernen-lehren/generative-ki-in-lehre-und-pruefung">Handreichung zum Umgang mit Generativer KI in Lehre und Prüfung</a> (Stand: 5. Dezember 2024)</p></li>
 </ul>
+<p>Einen rechtlichen Rahmen setzt die KI-Verordnung der Europäischen Union (AI Act). Seit dem 2. Februar 2025 verpflichtet sie Anbieter und Betreiber von KI-Systemen, für die nötige KI-Kompetenz der beteiligten Personen zu sorgen (Art. 4). Für die Nutzung im Studium bietet die Universität Erfurt <a class="reference external" href="https://www.uni-erfurt.de/studium/studienservices/digitales-lernen-lehren/generative-ki-datenschutzkonforme-zugaenge">datenschutzkonforme Zugänge</a> an. Studierende und Mitarbeitende können sich mit ihrer Universitäts-E-Mail-Adresse bei Chat AI der AcademicCloud (GWDG) anmelden. Die Chatinhalte fließen dort nicht in das Training der Sprachmodelle ein.</p>
 <section id="freigabeerklarung">
 <h2>Freigabeerklärung<a class="headerlink" href="#freigabeerklarung" title="Link to this heading">#</a></h2>
-<p><a class="reference download internal" download="" href="../_downloads/ab8569073ef57cbb23865cb82c98d913/Freigabeerklaerung_Muster.pdf"><span class="xref download myst">Freigabeerklärung als PDF-Download</span></a></p>
+<p>Die Universität Erfurt stellt eine <a class="reference external" href="https://www.uni-erfurt.de/studium/studienservices/digitales-lernen-lehren/neue-ki-freigabeerklaerung-orientierungshilfen">Freigabeerklärung als anpassbare Vorlage</a> zur Verfügung. Darin legen Lehrende fest, in welchem Umfang und unter welchen Bedingungen KI-Tools in Lehrveranstaltungen und Prüfungen genutzt werden dürfen. Seit dem Wintersemester 2026/27 ist ausschließlich diese Fassung zu verwenden.</p>
 <p>Lesen Sie die Erklärung und überlegen Sie:</p>
 <ul class="simple">
 <li><p>Wie ist Ihr Eindruck von der Erklärung?</p></li>
@@ -490,7 +497,7 @@ document.write(`
 <section id="beispiele-fur-weitere-richtlinien">
 <h2>Beispiele für weitere Richtlinien<a class="headerlink" href="#beispiele-fur-weitere-richtlinien" title="Link to this heading">#</a></h2>
 <p><strong>Offene und eigenverantwortliche Tool-Nutzung im Rahmen von Lehrveranstaltungen:</strong>
-Christian Spannagel, „Rules for Tools“, Version 2.3,
+Christian Spannagel, „Rules for Tools“, Version 2.3 (3. Januar 2025),
 <a class="github reference external" href="https://github.com/dunkelmunkel/scientific-work/blob/main/rulesfortools/rulesfortools.pdf">dunkelmunkel/scientific-work</a></p>
 </section>
 </section>
@@ -526,12 +533,12 @@ Christian Spannagel, „Rules for Tools“, Version 2.3,
                   
 <div class="prev-next-area">
     <a class="left-prev"
-       href="ki-fehler-beispiele.html"
+       href="ki-modelle-betreiben.html"
        title="previous page">
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title">Fehler und falsche Informationen in KI-Chatbots</p>
+        <p class="prev-next-title">Offene, lokale und gehostete Modelle</p>
       </div>
     </a>
     <a class="right-next"

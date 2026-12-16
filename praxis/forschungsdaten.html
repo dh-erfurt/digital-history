@@ -59,8 +59,10 @@
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script defer="defer" src="https://unpkg.com/@popperjs/core@2"></script>
+    <script defer="defer" src="https://unpkg.com/tippy.js@6"></script>
+    <script defer="defer" src="../_static/tippy/praxis/forschungsdaten.7bed65cc-0aef-4bed-a37f-d143b84bcca7.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'praxis/forschungsdaten';</script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="Datenextraktion und Data Scraping" href="datenextraktion.html" />
@@ -207,11 +209,14 @@
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="kuenstliche-intelligenz.html">Künstliche Intelligenz</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="ki-und-llms.html">Grundlagen: KI und LLMs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="prompting.html">Prompting und Prompt Engineering</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-in-geschichte.html">KI als Werkzeug und als Methode</a></li>
 <li class="toctree-l2"><a class="reference internal" href="llms-geschichtswissenschaft.html">LLMs in der Geschichtswissenschaft</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-erinnerungskultur.html">KI und Erinnerungskultur</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
-<li class="toctree-l2"><a class="reference internal" href="prompting.html">Prompting und Prompt Engineering</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-ethik.html">KI und ethische Fragen</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-modelle-betreiben.html">Offene, lokale und gehostete Modelle</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-uni-richtlinien.html">KI-Richtlinien an der Universität</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-werkzeugkritik.html">KI-Werkzeuge einordnen und bewerten</a></li>
 <li class="toctree-l2"><a class="reference internal" href="werkzeuge.html">Werkzeuge</a></li>
@@ -221,7 +226,7 @@
 <li class="toctree-l1"><a class="reference internal" href="geographische-daten.html">Geographische Daten und Karten</a></li>
 <li class="toctree-l1"><a class="reference internal" href="hinweise-werkzeuge-quellen-projekte.html">Weiterführende Ressourcen</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">Projekte</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Lehrprojekte</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="../projekte/scan-zu-html.html">Von der Quelle zur webbasierten Präsentation</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../projekte/letter-2.html">Brief 2: Ladung vor ein geistliches Gericht</a></li>
@@ -245,6 +250,7 @@
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Bibliografie</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../bibliography.html">Bibliografie</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../abkuerzungen.html">Abkürzungen</a></li>
 </ul>
 
     </div>
@@ -457,7 +463,13 @@ document.write(`
             </div>
             <nav aria-label="Page">
                 <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#forschungsdaten-in-den-geisteswissenschaften">Forschungsdaten in den Geisteswissenschaften</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#die-fair-prinzipien">Die FAIR-Prinzipien</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#die-care-prinzipien">Die CARE-Prinzipien</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#forschungsdatenmanagement">Forschungsdatenmanagement</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#leitlinien-und-infrastrukturen">Leitlinien und Infrastrukturen</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#literaturhinweise">Literaturhinweise</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zitierte-literatur">Zitierte Literatur</a></li>
 </ul>
             </nav>
         </div>
@@ -471,12 +483,47 @@ document.write(`
                   
   <section class="tex2jax_ignore mathjax_ignore" id="forschungsdaten">
 <h1>Forschungsdaten<a class="headerlink" href="#forschungsdaten" title="Link to this heading">#</a></h1>
-<p>Forschungsdaten sind Daten, die im Verlauf oder als Ergebnis wissenschaftlicher Vorhaben entstehen. Dazu zählen Messdaten, Laborwerte, audiovisuelle Informationen, Texte, Surveydaten, Objekte aus Sammlungen oder Proben, aber auch Testverfahren, wie Fragebögen, Software und Simulationen – so die Deutsche Forschungsgemeinschaft (DFG) in ihren Leitlinien zum Umgang mit Forschungsdaten (<a class="reference external" href="https://www.dfg.de/resource/blob/172112/leitlinien-forschungsdaten.pdf">DFG-Leitlinien zum Umgang mit Forschungsdaten</a>).
+<p>Forschungsdaten sind Daten, die im Verlauf oder als Ergebnis wissenschaftlicher Vorhaben entstehen. Dazu zählen Messdaten, Laborwerte, audiovisuelle Informationen, Texte, Surveydaten, Objekte aus Sammlungen oder Proben, aber auch Testverfahren, wie Fragebögen, Software und Simulationen, wie die Deutsche Forschungsgemeinschaft (<a class="reference internal" href="../abkuerzungen.html#term-DFG"><span class="xref std std-term">DFG</span></a>) in ihren Leitlinien zum Umgang mit Forschungsdaten (<a class="reference external" href="https://www.dfg.de/resource/blob/172112/leitlinien-forschungsdaten.pdf">DFG-Leitlinien zum Umgang mit Forschungsdaten</a>) beschreibt.
 Forschungsdaten bilden die Grundlage für viele wissenschaftliche Analysen, Erkenntnisse und Veröffentlichungen.</p>
 <p>Ein Kernkriterium für die Nachnutzbarkeit von Forschungsdaten ist, dass sie der Forschungscommunity offen, frei lizenziert und dokumentiert verfügbar gemacht werden – als <em>Open Data</em>. Zur Bereitstellung und Speicherung dieser Daten sind leistungsfähige Infrastrukturen (Forschungsdateninfrastrukturen) erforderlich.</p>
-<p>Dieses Kapitel gibt einen Überblick zu Forschungsdaten, den verschiedenen Stadien im Verlauf des Forschungsprozesses (<em>Datenlebenszyklus</em> oder <em>data life cycle</em>), Open Data, Open Access, sowie zu Datenpublikationen und Rezensionswesen zu Forschungsdaten.</p>
-<p>Diese Seite befindet sich im Aufbau.</p>
-<!-- hier auch FAIR Prinzipien -->
+<p>Dieses Kapitel gibt einen Überblick zu Forschungsdaten in den Geisteswissenschaften, zu den Prinzipien guter Datenpraxis (<a class="reference internal" href="../abkuerzungen.html#term-FAIR"><span class="xref std std-term">FAIR</span></a> und CARE), zum Forschungsdatenmanagement sowie zu Leitlinien und Infrastrukturen.</p>
+<section id="forschungsdaten-in-den-geisteswissenschaften">
+<h2>Forschungsdaten in den Geisteswissenschaften<a class="headerlink" href="#forschungsdaten-in-den-geisteswissenschaften" title="Link to this heading">#</a></h2>
+<p>Was in den Geisteswissenschaften als Forschungsdaten gilt, ist weniger eindeutig als in den Natur- oder Sozialwissenschaften. Eine verbreitete Bestimmung stellt deshalb nicht die Art der Daten, sondern ihren Entstehungs- und Verwendungszusammenhang in den Mittelpunkt: Daten werden zu Forschungsdaten, sobald sie im Kontext einer Forschungsfrage gesammelt, beschrieben, ausgewertet oder erzeugt und maschinenlesbar aufbewahrt werden <span id="id1">[<a class="reference internal" href="#id11" title="Jenny Oltersdorf and Stefan Schmunk. Von Forschungsdaten und wissenschaftlichen Sammlungen Zur Arbeit des Stakeholdergremiums „Wissenschaftliche Sammlungen“ in DARIAH-DE. Bibliothek Forschung und Praxis, 40(2):179–185, 2016. doi:10.1515/bfp-2016-0036.">OS16</a>]</span>. Für die Geschichtswissenschaft sind das etwa Transkriptionen und digitale Editionen, Datenbanken zu Personen oder Orten, annotierte Korpora oder Metadaten zu Quellenbeständen.</p>
+<p>Eng damit verbunden ist der Ansatz <em>Collections as Data</em>. Er versteht digitale Sammlungen von Archiven, Bibliotheken und Museen nicht nur als Bestände, die man einzeln betrachtet, sondern als strukturierte und offen zugängliche Daten. Erst in dieser Form lassen sie sich quantitativ auswerten, visualisieren, mit anderen Beständen vernetzen oder als Trainingsdaten für Verfahren des maschinellen Lernens nutzen <span id="id2">[<a class="reference internal" href="#id44" title="Thomas Padilla, Laurie Allen, Hannah Frost, Sarah Potvin, Elizabeth Russey Roke, and Stewart Varner. Final Report. Always Already Computational: Collections as Data. Technical Report, Zenodo, 2019. URL: https://doi.org/10.5281/zenodo.3152935, doi:10.5281/zenodo.3152935.">PAF+19</a>]</span>.</p>
+</section>
+<section id="die-fair-prinzipien">
+<h2>Die FAIR-Prinzipien<a class="headerlink" href="#die-fair-prinzipien" title="Link to this heading">#</a></h2>
+<p>Damit Forschungsdaten von anderen nachgenutzt werden können, sollen sie nach den FAIR-Prinzipien bereitgestellt werden <span id="id3">[<a class="reference internal" href="../theorie/rse.html#id68" title="Mark D. Wilkinson, Michel Dumontier, IJsbrand Jan Aalbersberg, Gabrielle Appleton, Myles Axton, Arie Baak, Niklas Blomberg, Jan-Willem Boiten, Luiz Bonino da Silva Santos, Philip E. Bourne, Jildau Bouwman, Anthony J. Brookes, Tim Clark, Mercè Crosas, Ingrid Dillo, Olivier Dumon, Scott Edmunds, Chris T. Evelo, and Richard Finkers. The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data, 3:160018, 2016. doi:10.1038/sdata.2016.18.">WDA+16</a>]</span>. Diese richten sich ausdrücklich an Menschen und Maschinen gleichermaßen:</p>
+<ul class="simple">
+<li><p><strong>Findable</strong> (auffindbar): Die Daten haben einen dauerhaften Identifikator wie einen <a class="reference internal" href="../abkuerzungen.html#term-DOI"><span class="xref std std-term">DOI</span></a>, sind mit aussagekräftigen Metadaten beschrieben und in Suchsystemen auffindbar.</p></li>
+<li><p><strong>Accessible</strong> (zugänglich): Die Daten sind über offene, standardisierte Wege abrufbar. Die Metadaten bleiben auch dann erhalten, wenn die Daten selbst nicht mehr zugänglich sind.</p></li>
+<li><p><strong>Interoperable</strong> (interoperabel): Die Daten liegen in offenen Formaten vor, folgen etablierten Standards wie <a class="reference internal" href="../abkuerzungen.html#term-TEI"><span class="xref std std-term">TEI</span></a> und verwenden kontrollierte Vokabulare und Normdaten wie die <a class="reference internal" href="../abkuerzungen.html#term-GND"><span class="xref std std-term">GND</span></a>.</p></li>
+<li><p><strong>Reusable</strong> (nachnutzbar): Die Daten haben eine klare Lizenz, ihre Herkunft (Provenienz) ist dokumentiert und sie entsprechen den Standards des jeweiligen Fachs.</p></li>
+</ul>
+<p>FAIR ist dabei nicht gleichbedeutend mit offen. Auch Daten, deren Zugang etwa aus rechtlichen oder ethischen Gründen beschränkt ist, können FAIR sein, sofern ihre Metadaten auffindbar sind und die Bedingungen des Zugangs transparent geregelt werden.</p>
+<p>Ein Beispiel sind die <a class="reference external" href="https://doi.org/10.5281/zenodo.17193587">TEI-Dateien der hybriden Edition der Nürnberger Briefbücher</a> auf Zenodo. Sie sind über einen DOI dauerhaft adressierbar, liegen in einem offenen Standardformat vor und stehen unter der Lizenz CC BY 4.0. Es lohnt sich, an einem solchen Datensatz zu prüfen, welche der vier Prinzipien erfüllt sind und wo Lücken bleiben.</p>
+</section>
+<section id="die-care-prinzipien">
+<h2>Die CARE-Prinzipien<a class="headerlink" href="#die-care-prinzipien" title="Link to this heading">#</a></h2>
+<p>Die FAIR-Prinzipien beschreiben vor allem technische und organisatorische Anforderungen. Die CARE-Prinzipien ergänzen sie um die Perspektive derjenigen, über die Daten erhoben werden <span id="id4">[<a class="reference internal" href="#id67" title="Stephanie Russo Carroll, Ibrahim Garba, Oscar L. Figueroa-Rodríguez, Jarita Holbrook, Raymond Lovett, Simeon Materechera, Mark Parsons, Kay Raseroka, Desi Rodriguez-Lonebear, Robyn Rowe, Rodrigo Sara, Jennifer D. Walker, Jane Anderson, and Maui Hudson. The CARE Principles for Indigenous Data Governance. Data Science Journal, 19(1):43, 2020. doi:10.5334/dsj-2020-043.">CGFR+20</a>]</span>. Sie wurden im Kontext indigener Datensouveränität entwickelt und stehen für <em>Collective Benefit</em> (gemeinschaftlicher Nutzen), <em>Authority to Control</em> (Kontrollrecht), <em>Responsibility</em> (Verantwortung) und <em>Ethics</em> (Ethik). Für die Geschichtswissenschaft sind sie überall dort relevant, wo Daten Personen oder Gemeinschaften betreffen, deren Interessen bei der Bereitstellung berücksichtigt werden müssen, etwa bei Zeitzeug*inneninterviews oder bei Quellen zur Verfolgung im Nationalsozialismus (vgl. <a class="reference internal" href="ki-erinnerungskultur.html"><span class="std std-doc">KI und Erinnerungskultur</span></a>).</p>
+</section>
+<section id="forschungsdatenmanagement">
+<h2>Forschungsdatenmanagement<a class="headerlink" href="#forschungsdatenmanagement" title="Link to this heading">#</a></h2>
+<p>Unter Forschungsdatenmanagement versteht man alle Maßnahmen, die dafür sorgen, dass Forschungsdaten während und nach einem Projekt nutzbar bleiben. Dazu gehören insbesondere:</p>
+<ul class="simple">
+<li><p><strong>Dokumentation:</strong> Datenmodell, Erfassungsrichtlinien und Versionen werden so beschrieben, dass andere die Daten verstehen und einordnen können.</p></li>
+<li><p><strong>Datenqualität:</strong> Vollständigkeit und Konsistenz der Daten werden geprüft, Personen, Orte und Körperschaften werden nach Möglichkeit mit Normdaten verknüpft.</p></li>
+<li><p><strong>Nachhaltigkeit:</strong> Die Daten werden in offenen Formaten gespeichert und in Repositorien wie <a class="reference external" href="https://zenodo.org">Zenodo</a> veröffentlicht, die persistente Identifikatoren (DOI, URN) vergeben.</p></li>
+<li><p><strong>Lizenzen:</strong> Eine offene Lizenz wie CC0 oder CC BY legt fest, unter welchen Bedingungen die Daten nachgenutzt werden dürfen.</p></li>
+<li><p><strong>Datenmanagementpläne:</strong> Viele Förderer erwarten bereits bei der Antragstellung einen Plan, wie mit den Daten im Projekt umgegangen wird.</p></li>
+</ul>
+</section>
+<section id="leitlinien-und-infrastrukturen">
+<h2>Leitlinien und Infrastrukturen<a class="headerlink" href="#leitlinien-und-infrastrukturen" title="Link to this heading">#</a></h2>
+<p>Den Rahmen für den Umgang mit Forschungsdaten setzen Leitlinien auf verschiedenen Ebenen. Der Kodex der Deutschen Forschungsgemeinschaft zur guten wissenschaftlichen Praxis <span id="id5">[<a class="reference internal" href="#id43" title="Deutsche Forschungsgemeinschaft. Leitlinien zur Sicherung guter wissenschaftlicher Praxis. Kodex. Technical Report, Deutsche Forschungsgemeinschaft, 2019. URL: https://doi.org/10.5281/zenodo.3923601, doi:10.5281/zenodo.3923601.">DeutscheForschungsgemeinschaft19</a>]</span> behandelt Forschungsdaten unter anderem in den Leitlinien zu rechtlichen und ethischen Rahmenbedingungen (Leitlinie 10), zur Herstellung von öffentlichem Zugang zu Forschungsergebnissen (Leitlinie 13) und zur Archivierung (Leitlinie 17). Hinzu kommen die eingangs genannten Leitlinien der DFG zum Umgang mit Forschungsdaten sowie die Handlungsempfehlungen einzelner Hochschulen, an denen sich Forschende vor Ort orientieren können.</p>
+<p>Für den Aufbau gemeinsamer Infrastrukturen hat sich in Deutschland die Nationale Forschungsdateninfrastruktur (<a class="reference internal" href="../abkuerzungen.html#term-NFDI"><span class="xref std std-term">NFDI</span></a>) etabliert. Für die Geschichtswissenschaft sind vor allem die Konsortien <a class="reference external" href="https://4memory.de">NFDI4Memory</a> für die historisch arbeitenden Wissenschaften, <a class="reference external" href="https://www.nfdi4objects.net">NFDI4Objects</a> für die Forschung zu materiellen Hinterlassenschaften und <a class="reference external" href="https://text-plus.org">Text+</a> für text- und sprachbasierte Forschungsdaten relevant. Einen allgemeinen Einstieg in Fragen des Forschungsdatenmanagements bietet die Plattform <a class="reference external" href="https://forschungsdaten.info">forschungsdaten.info</a>.</p>
+</section>
 <section id="literaturhinweise">
 <h2>Literaturhinweise<a class="headerlink" href="#literaturhinweise" title="Link to this heading">#</a></h2>
 <p>Fabian Cremer, Marina Lemaire, Katrin Moeller, Clio-Guide: Forschungsdaten, in: Clio Guide – Ein Handbuch zu digitalen Ressourcen für die Geschichtswissenschaften, hrsg. von Silvia Daniel, Wilfried Enderle, Rüdiger Hohls, Thomas Meyer, Jens Prellwitz, Claudia Prinz, Annette Schuhmann, Silke Schwandt, 3. erw. und aktualisierte Aufl., Berlin 2023–2024, <a class="reference external" href="https://doi.org/10.60693/hqgv-qz86">https://doi.org/10.60693/hqgv-qz86</a></p>
@@ -484,6 +531,33 @@ Forschungsdaten bilden die Grundlage für viele wissenschaftliche Analysen, Erke
 <p>Heike Neuroth, B 17 Forschungsdaten. Grundlagen der Informationswissenschaft, edited by Rainer Kuhlen, Dirk Lewandowski, Wolfgang Semar and Christa Womser-Hacker, Berlin, Boston: De Gruyter Saur, 2023, pp. 339-350. <a class="reference external" href="https://doi.org/10.1515/9783110769043-029">https://doi.org/10.1515/9783110769043-029</a>.</p>
 <p>Tobias Siebenlist, E 11 Open Data. Grundlagen der Informationswissenschaft, edited by Rainer Kuhlen, Dirk Lewandowski, Wolfgang Semar and Christa Womser-Hacker, Berlin, Boston: De Gruyter Saur, 2023, pp. 727-734. <a class="reference external" href="https://doi.org/10.1515/9783110769043-062">https://doi.org/10.1515/9783110769043-062</a></p>
 <p>Informationsplattform zu Forschungsdaten, hrsg. von der Universität Konstanz, <a class="reference external" href="https://forschungsdaten.info">https://forschungsdaten.info</a></p>
+</section>
+<section id="zitierte-literatur">
+<h2>Zitierte Literatur<a class="headerlink" href="#zitierte-literatur" title="Link to this heading">#</a></h2>
+<div class="docutils container" id="id6">
+<div role="list" class="citation-list">
+<div class="citation" id="id67" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id4">CGFR+20</a><span class="fn-bracket">]</span></span>
+<p>Stephanie Russo Carroll, Ibrahim Garba, Oscar L. Figueroa-Rodríguez, Jarita Holbrook, Raymond Lovett, Simeon Materechera, Mark Parsons, Kay Raseroka, Desi Rodriguez-Lonebear, Robyn Rowe, Rodrigo Sara, Jennifer D. Walker, Jane Anderson, and Maui Hudson. The CARE Principles for Indigenous Data Governance. <em>Data Science Journal</em>, 19(1):43, 2020. <a class="reference external" href="https://doi.org/10.5334/dsj-2020-043">doi:10.5334/dsj-2020-043</a>.</p>
+</div>
+<div class="citation" id="id11" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id1">OS16</a><span class="fn-bracket">]</span></span>
+<p>Jenny Oltersdorf and Stefan Schmunk. Von Forschungsdaten und wissenschaftlichen Sammlungen Zur Arbeit des Stakeholdergremiums „Wissenschaftliche Sammlungen“ in DARIAH-DE. <em>Bibliothek Forschung und Praxis</em>, 40(2):179–185, 2016. <a class="reference external" href="https://doi.org/10.1515/bfp-2016-0036">doi:10.1515/bfp-2016-0036</a>.</p>
+</div>
+<div class="citation" id="id44" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id2">PAF+19</a><span class="fn-bracket">]</span></span>
+<p>Thomas Padilla, Laurie Allen, Hannah Frost, Sarah Potvin, Elizabeth Russey Roke, and Stewart Varner. Final Report. Always Already Computational: Collections as Data. Technical Report, Zenodo, 2019. URL: <a class="reference external" href="https://doi.org/10.5281/zenodo.3152935">https://doi.org/10.5281/zenodo.3152935</a>, <a class="reference external" href="https://doi.org/10.5281/zenodo.3152935">doi:10.5281/zenodo.3152935</a>.</p>
+</div>
+<div class="citation" id="id68" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id3">WDA+16</a><span class="fn-bracket">]</span></span>
+<p>Mark D. Wilkinson, Michel Dumontier, IJsbrand Jan Aalbersberg, Gabrielle Appleton, Myles Axton, Arie Baak, Niklas Blomberg, Jan-Willem Boiten, Luiz Bonino da Silva Santos, Philip E. Bourne, Jildau Bouwman, Anthony J. Brookes, Tim Clark, Mercè Crosas, Ingrid Dillo, Olivier Dumon, Scott Edmunds, Chris T. Evelo, and Richard Finkers. The FAIR Guiding Principles for scientific data management and stewardship. <em>Scientific Data</em>, 3:160018, 2016. <a class="reference external" href="https://doi.org/10.1038/sdata.2016.18">doi:10.1038/sdata.2016.18</a>.</p>
+</div>
+<div class="citation" id="id43" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id5">DeutscheForschungsgemeinschaft19</a><span class="fn-bracket">]</span></span>
+<p>Deutsche Forschungsgemeinschaft. Leitlinien zur Sicherung guter wissenschaftlicher Praxis. Kodex. Technical Report, Deutsche Forschungsgemeinschaft, 2019. URL: <a class="reference external" href="https://doi.org/10.5281/zenodo.3923601">https://doi.org/10.5281/zenodo.3923601</a>, <a class="reference external" href="https://doi.org/10.5281/zenodo.3923601">doi:10.5281/zenodo.3923601</a>.</p>
+</div>
+</div>
+</div>
 </section>
 </section>
 
@@ -551,7 +625,13 @@ Forschungsdaten bilden die Grundlage für viele wissenschaftliche Analysen, Erke
   </div>
   <nav class="bd-toc-nav page-toc">
     <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#forschungsdaten-in-den-geisteswissenschaften">Forschungsdaten in den Geisteswissenschaften</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#die-fair-prinzipien">Die FAIR-Prinzipien</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#die-care-prinzipien">Die CARE-Prinzipien</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#forschungsdatenmanagement">Forschungsdatenmanagement</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#leitlinien-und-infrastrukturen">Leitlinien und Infrastrukturen</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#literaturhinweise">Literaturhinweise</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zitierte-literatur">Zitierte Literatur</a></li>
 </ul>
   </nav></div>
 

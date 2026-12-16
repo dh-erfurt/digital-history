@@ -59,8 +59,10 @@
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script defer="defer" src="https://unpkg.com/@popperjs/core@2"></script>
+    <script defer="defer" src="https://unpkg.com/tippy.js@6"></script>
+    <script defer="defer" src="../_static/tippy/praxis/apis.bb4f8d6c-e7f6-4ae2-9962-de53ce436592.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'praxis/apis';</script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="Konzepte und Formate" href="formate.html" />
@@ -207,11 +209,14 @@
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="kuenstliche-intelligenz.html">Künstliche Intelligenz</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="ki-und-llms.html">Grundlagen: KI und LLMs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="prompting.html">Prompting und Prompt Engineering</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-in-geschichte.html">KI als Werkzeug und als Methode</a></li>
 <li class="toctree-l2"><a class="reference internal" href="llms-geschichtswissenschaft.html">LLMs in der Geschichtswissenschaft</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-erinnerungskultur.html">KI und Erinnerungskultur</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
-<li class="toctree-l2"><a class="reference internal" href="prompting.html">Prompting und Prompt Engineering</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-ethik.html">KI und ethische Fragen</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-modelle-betreiben.html">Offene, lokale und gehostete Modelle</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-uni-richtlinien.html">KI-Richtlinien an der Universität</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-werkzeugkritik.html">KI-Werkzeuge einordnen und bewerten</a></li>
 <li class="toctree-l2"><a class="reference internal" href="werkzeuge.html">Werkzeuge</a></li>
@@ -221,7 +226,7 @@
 <li class="toctree-l1"><a class="reference internal" href="geographische-daten.html">Geographische Daten und Karten</a></li>
 <li class="toctree-l1"><a class="reference internal" href="hinweise-werkzeuge-quellen-projekte.html">Weiterführende Ressourcen</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">Projekte</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Lehrprojekte</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="../projekte/scan-zu-html.html">Von der Quelle zur webbasierten Präsentation</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../projekte/letter-2.html">Brief 2: Ladung vor ein geistliches Gericht</a></li>
@@ -245,6 +250,7 @@
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Bibliografie</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../bibliography.html">Bibliografie</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../abkuerzungen.html">Abkürzungen</a></li>
 </ul>
 
     </div>
@@ -434,7 +440,9 @@ document.write(`
   </button>
 `);
 </script>
-
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
 </div></div>
       
     </div>
@@ -450,6 +458,15 @@ document.write(`
     <div id="print-main-content">
         <div id="jb-print-toc">
             
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#funktionsweise-von-web-apis">Funktionsweise von Web-APIs</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#schnittstellen-fur-historische-daten">Schnittstellen für historische Daten</a></li>
+</ul>
+            </nav>
         </div>
     </div>
 </div>
@@ -461,8 +478,17 @@ document.write(`
                   
   <section class="tex2jax_ignore mathjax_ignore" id="apis">
 <h1>APIs<a class="headerlink" href="#apis" title="Link to this heading">#</a></h1>
-<p>APIs (Application Programming Interfaces) sind Programmierschnittstellen, die es ermöglichen, dass verschiedene Anwendungen miteinander kommunizieren. Eine API kann auch Zugang zu großen Datenmengen einer digitalen Sammlung geben. So können z. B. Forschungsdaten aus wissenschaftlichen Datenbanken automatisiert abgerufen und in eine eigene Anwendung integriert oder weiterverarbeitet werden.</p>
-<p>Diese Seite befindet sich im Aufbau.</p>
+<p><a class="reference internal" href="../abkuerzungen.html#term-API"><span class="xref std std-term">APIs</span></a> (Application Programming Interfaces) sind Programmierschnittstellen, die es ermöglichen, dass verschiedene Anwendungen miteinander kommunizieren. Eine API kann auch Zugang zu großen Datenmengen einer digitalen Sammlung geben. So können z. B. Forschungsdaten aus wissenschaftlichen Datenbanken automatisiert abgerufen und in eine eigene Anwendung integriert oder weiterverarbeitet werden.</p>
+<section id="funktionsweise-von-web-apis">
+<h2>Funktionsweise von Web-APIs<a class="headerlink" href="#funktionsweise-von-web-apis" title="Link to this heading">#</a></h2>
+<p>Die meisten Schnittstellen, die in der Digital History genutzt werden, sind Web-APIs. Sie werden über das <em>Hypertext Transfer Protocol</em> (<a class="reference internal" href="../abkuerzungen.html#term-HTTP"><span class="xref std std-term">HTTP</span></a>) angesprochen, das auch der Browser beim Aufruf einer Webseite verwendet. Ein Programm, der <em>Client</em>, sendet eine Anfrage (<em>Request</em>) an eine <a class="reference internal" href="../abkuerzungen.html#term-URL"><span class="xref std std-term">URL</span></a>, den sogenannten <em>Endpoint</em>, und erhält vom Server eine Antwort (<em>Response</em>). Die Anfrage enthält eine HTTP-Methode, meist <code class="docutils literal notranslate"><span class="pre">GET</span></code> zum Abrufen von Daten, sowie gegebenenfalls Parameter, etwa einen Suchbegriff. Die Antwort enthält einen Statuscode, etwa <code class="docutils literal notranslate"><span class="pre">200</span></code> für eine erfolgreiche Anfrage oder <code class="docutils literal notranslate"><span class="pre">404</span></code>, wenn die angefragte Ressource nicht existiert, und die angeforderten Daten, häufig im Format <a class="reference internal" href="../abkuerzungen.html#term-JSON"><span class="xref std std-term">JSON</span></a> (vgl. <a class="reference internal" href="formate.html"><span class="std std-doc">Formate</span></a>).</p>
+<p>Welche Endpoints und Parameter eine API anbietet, ist in ihrer Dokumentation beschrieben. Viele Anbieter verlangen einen <em><a class="reference internal" href="../abkuerzungen.html#term-API"><span class="xref std std-term">API</span></a>-Key</em>, der bei jeder Anfrage mitgeschickt wird und es ihnen erlaubt, den Zugang zu kontrollieren und die Zahl der Anfragen zu begrenzen. Solche Schlüssel sollten nicht in veröffentlichtem Code stehen. Abfragen lassen sich direkt im Browser ausprobieren und in einem zweiten Schritt etwa mit <a class="reference internal" href="../theorie/python.html"><span class="std std-doc">Python</span></a> automatisieren.</p>
+</section>
+<section id="schnittstellen-fur-historische-daten">
+<h2>Schnittstellen für historische Daten<a class="headerlink" href="#schnittstellen-fur-historische-daten" title="Link to this heading">#</a></h2>
+<p>Bibliotheken, Archive und Museen stellen ihre Bestände zunehmend über Schnittstellen bereit. Ein Beispiel ist die <a class="reference external" href="https://lobid.org/gnd/api">lobid-gnd-API</a>, über die sich Einträge der Gemeinsamen Normdatei als JSON abfragen lassen. Die <a class="reference external" href="https://api.deutsche-digitale-bibliothek.de">Deutsche Digitale Bibliothek</a> und Europeana bieten APIs für die Metadaten ihrer Bestände an. Daneben haben sich im Kulturerbebereich spezialisierte Protokolle etabliert. Über <a class="reference external" href="https://www.openarchives.org/pmh/">OAI-PMH</a> können Metadaten ganzer Bestände regelmäßig eingesammelt (<em>geharvestet</em>) werden, meist im Format Dublin Core. Das <a class="reference external" href="https://iiif.io">International Image Interoperability Framework (IIIF)</a> legt fest, wie Digitalisate und ihre Beschreibungen ausgeliefert werden, sodass sie in unterschiedlichen Viewern angezeigt und über Bestandsgrenzen hinweg verglichen werden können. Wissensdatenbanken wie Wikidata lassen sich schließlich über einen <a class="reference external" href="https://query.wikidata.org">SPARQL-Endpoint</a> abfragen, der auf den Prinzipien von Linked Data beruht (vgl. <a class="reference internal" href="formate.html"><span class="std std-doc">Formate</span></a>).</p>
+<p>Auch bei der Arbeit mit APIs gilt, dass die gelieferten Daten nicht neutral sind. Welche Felder eine Schnittstelle anbietet, wie Datensätze strukturiert sind und welche Bestände überhaupt digital erschlossen wurden, prägt die Fragen, die sich mit ihnen beantworten lassen.</p>
+</section>
 </section>
 
     <script type="text/x-thebe-config">
@@ -519,6 +545,22 @@ document.write(`
             </div>
             
             
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#funktionsweise-von-web-apis">Funktionsweise von Web-APIs</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#schnittstellen-fur-historische-daten">Schnittstellen für historische Daten</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
               
             
           </div>

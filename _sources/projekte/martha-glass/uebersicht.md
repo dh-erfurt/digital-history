@@ -1,10 +1,15 @@
 # Sentiment- und Emotionsanalyse von Selbstzeugnissen zum Holocaust
 
+```{note}
+Dieses Projekt ist noch im Aufbau. Die Inhalte der einzelnen Blöcke werden im Laufe des Wintersemesters 2026/27 ergänzt.
+```
+
 ## Über das Seminar
 
 Universität Erfurt, Professur für Digital Humanities\
 Seminar „Sentiment- und Emotionsanalyse von Selbstzeugnissen zum Holocaust“\
-Wintersemester 2026/27
+Wintersemester 2026/27\
+Leitung: Anna Neovesky und Nina Brolich
 
 Selbstzeugnisse wie Tagebücher oder Briefe sind zentrale Quellen für die Erforschung des Holocaust und seiner Nachgeschichte. Sie dokumentieren individuelle Erfahrungen und Deutungen, die in Täterdokumenten oder offiziellen Quellen kaum oder nur verzerrt greifbar werden. Mit dem „Ende der Zeitzeugenschaft“ gewinnen sie für die historische Forschung und für die Erinnerungskultur weiter an Bedeutung.
 
@@ -22,7 +27,3 @@ Die Materialien zum Seminar sind in vier Blöcke gegliedert, die aufeinander auf
 4. [Maschinelles Lernen und LLMs](ml-llm.md): trainierte Modelle und große Sprachmodelle im Vergleich
 
 Unter [Ergebnisse: Poster](poster.md) stellen die Studierenden eigene Selbstzeugnisse vor, die sie im Laufe des Seminars recherchiert und mit dem Tagebuch von Martha Glass verglichen haben.
-
-```{note}
-Dieses Projekt ist noch im Aufbau. Die Inhalte der einzelnen Blöcke werden im Laufe des Wintersemesters 2026/27 ergänzt.
-```

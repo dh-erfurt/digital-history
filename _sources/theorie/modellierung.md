@@ -28,7 +28,7 @@ Simples ERM, das den Prozess der Briefkorrespondenz modelliert
 ```
 <br/>
 
-{numref}`simples-erm` zeigt ein simples ERM, in dem der Prozess des Verschickens und Empfangens von Briefkorrespondenz modelliert ist. Jede Entität hat genau einen **Primärschlüssel**, der sie eindeutig identifiziert (`PersonID`, `BriefID`).
+{numref}`simples-erm` zeigt ein simples {term}`ERM`, in dem der Prozess des Verschickens und Empfangens von Briefkorrespondenz modelliert ist. Jede Entität hat genau einen **Primärschlüssel**, der sie eindeutig identifiziert (`PersonID`, `BriefID`).
 
 In einem komplexeren Szenario kann es auch **Fremdschlüssel** geben, welche auf den Primärschlüssel einer anderen Entität verweisen. **Kardinalitäten** beschreiben, wie viele Entitäten eines Typs an einer Beziehung beteiligt sein können: *z. B.: Jeder Brief wird von einer Person gesendet, eine Person kann n Briefe senden.*
 

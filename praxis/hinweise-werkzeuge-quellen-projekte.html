@@ -59,8 +59,10 @@
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script defer="defer" src="https://unpkg.com/@popperjs/core@2"></script>
+    <script defer="defer" src="https://unpkg.com/tippy.js@6"></script>
+    <script defer="defer" src="../_static/tippy/praxis/hinweise-werkzeuge-quellen-projekte.c0b1a2f2-1526-499b-a52c-b540385ce4bb.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'praxis/hinweise-werkzeuge-quellen-projekte';</script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="Von der Quelle zur webbasierten Präsentation" href="../projekte/scan-zu-html.html" />
@@ -207,11 +209,14 @@
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="kuenstliche-intelligenz.html">Künstliche Intelligenz</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="ki-und-llms.html">Grundlagen: KI und LLMs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="prompting.html">Prompting und Prompt Engineering</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-in-geschichte.html">KI als Werkzeug und als Methode</a></li>
 <li class="toctree-l2"><a class="reference internal" href="llms-geschichtswissenschaft.html">LLMs in der Geschichtswissenschaft</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-erinnerungskultur.html">KI und Erinnerungskultur</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
-<li class="toctree-l2"><a class="reference internal" href="prompting.html">Prompting und Prompt Engineering</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-ethik.html">KI und ethische Fragen</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-modelle-betreiben.html">Offene, lokale und gehostete Modelle</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-uni-richtlinien.html">KI-Richtlinien an der Universität</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-werkzeugkritik.html">KI-Werkzeuge einordnen und bewerten</a></li>
 <li class="toctree-l2"><a class="reference internal" href="werkzeuge.html">Werkzeuge</a></li>
@@ -221,7 +226,7 @@
 <li class="toctree-l1"><a class="reference internal" href="geographische-daten.html">Geographische Daten und Karten</a></li>
 <li class="toctree-l1 current active"><a class="current reference internal" href="#">Weiterführende Ressourcen</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">Projekte</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Lehrprojekte</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="../projekte/scan-zu-html.html">Von der Quelle zur webbasierten Präsentation</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../projekte/letter-2.html">Brief 2: Ladung vor ein geistliches Gericht</a></li>
@@ -245,6 +250,7 @@
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Bibliografie</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../bibliography.html">Bibliografie</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../abkuerzungen.html">Abkürzungen</a></li>
 </ul>
 
     </div>
@@ -492,7 +498,7 @@ document.write(`
 <li><p><a class="reference external" href="https://www.dariah.eu/">DARIAH-EU</a> – Europäisches Netzwerk für Digital Humanities</p></li>
 <li><p><a class="reference external" href="https://dhnet.uni-jena.de">DHnet Jena</a> – Community für Digital Humanities in Thüringen an der Universität Jena (unter Beteiligung weiterer Akteur*innen)</p></li>
 <li><p><a class="reference external" href="https://www.historikerverband.de/ueber-uns/arbeitsgruppen/ag-digitale-geschichtswissenschaft">AG Digitale Geschichtswissenschaft</a> – Arbeitsgruppe zu Digitaler Geschichtswissenschaft im Verband der Historikerinnen und Historiker Deutschlands (VHD)</p></li>
-<li><p><a class="reference external" href="https://4memory.de">NFDI4Memory</a> – eines von 27 Konsortien in Deutschland zum Aufbau einer langfristigen und nachhaltigen Forschungsdateninfrastruktur (Nationale Forschungsdateninfrastruktur (NFDI))</p></li>
+<li><p><a class="reference external" href="https://4memory.de">NFDI4Memory</a> – eines von 27 Konsortien in Deutschland zum Aufbau einer langfristigen und nachhaltigen Forschungsdateninfrastruktur (Nationale Forschungsdateninfrastruktur (<a class="reference internal" href="../abkuerzungen.html#term-NFDI"><span class="xref std std-term">NFDI</span></a>))</p></li>
 </ul>
 </section>
 <section id="ressourcen-fur-das-selbststudium">
@@ -537,9 +543,9 @@ document.write(`
 <li><p><a class="reference external" href="https://fud.uni-trier.de/">FuD</a> - virtuelle Forschungsumgebung des Servicezentrum eSciences Trier</p></li>
 <li><p><a class="reference external" href="https://www.ediarum.org/">Ediarum</a> – Digitale Editionen erstellen und publizieren</p></li>
 <li><p><a class="reference external" href="https://elaborate.huygens.knaw.nl">eLaborate</a> – Plattform für digitale Editionen</p></li>
-<li><p><a class="reference external" href="https://tei-publisher.org/">TEI Publisher</a> – Open-Source-Programm zur Veröffentlichung von TEI-kodierten Texten</p></li>
+<li><p><a class="reference external" href="https://tei-publisher.org/">TEI Publisher</a> – Open-Source-Programm zur Veröffentlichung von <a class="reference internal" href="../abkuerzungen.html#term-TEI"><span class="xref std std-term">TEI</span></a>-kodierten Texten</p></li>
 </ul>
-<p><strong>Listen mit DH-Tools</strong></p>
+<p><strong>Listen mit <a class="reference internal" href="../abkuerzungen.html#term-DH"><span class="xref std std-term">DH</span></a>-Tools</strong></p>
 <ul class="simple">
 <li><p>Awesome Digital Humanities: Tools, resources, and services supporting the Digital Humanities, <a class="reference external" href="https://dh-tech.adho.org/awesome-digital-humanities/">https://dh-tech.adho.org/awesome-digital-humanities/</a></p></li>
 <li><p>DARIAH, Tools and Services  – <a class="reference external" href="https://de.dariah.eu/daten-und-dienste/dienste-und-werkzeuge/">https://de.dariah.eu/daten-und-dienste/dienste-und-werkzeuge/</a></p></li>

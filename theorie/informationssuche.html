@@ -59,8 +59,10 @@
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script defer="defer" src="https://unpkg.com/@popperjs/core@2"></script>
+    <script defer="defer" src="https://unpkg.com/tippy.js@6"></script>
+    <script defer="defer" src="../_static/tippy/theorie/informationssuche.3513f63e-5fea-4d88-a671-78b85295f181.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'theorie/informationssuche';</script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="XML" href="xml.html" />
@@ -207,11 +209,14 @@
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../praxis/kuenstliche-intelligenz.html">Künstliche Intelligenz</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/ki-und-llms.html">Grundlagen: KI und LLMs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/prompting.html">Prompting und Prompt Engineering</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-in-geschichte.html">KI als Werkzeug und als Methode</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/llms-geschichtswissenschaft.html">LLMs in der Geschichtswissenschaft</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/ki-erinnerungskultur.html">KI und Erinnerungskultur</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../praxis/prompting.html">Prompting und Prompt Engineering</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-ethik.html">KI und ethische Fragen</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-modelle-betreiben.html">Offene, lokale und gehostete Modelle</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/ki-uni-richtlinien.html">KI-Richtlinien an der Universität</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/ki-werkzeugkritik.html">KI-Werkzeuge einordnen und bewerten</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/werkzeuge.html">Werkzeuge</a></li>
@@ -221,7 +226,7 @@
 <li class="toctree-l1"><a class="reference internal" href="../praxis/geographische-daten.html">Geographische Daten und Karten</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../praxis/hinweise-werkzeuge-quellen-projekte.html">Weiterführende Ressourcen</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">Projekte</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Lehrprojekte</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="../projekte/scan-zu-html.html">Von der Quelle zur webbasierten Präsentation</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../projekte/letter-2.html">Brief 2: Ladung vor ein geistliches Gericht</a></li>
@@ -245,6 +250,7 @@
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Bibliografie</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../bibliography.html">Bibliografie</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../abkuerzungen.html">Abkürzungen</a></li>
 </ul>
 
     </div>
@@ -434,7 +440,9 @@ document.write(`
   </button>
 `);
 </script>
-
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
 </div></div>
       
     </div>
@@ -450,6 +458,20 @@ document.write(`
     <div id="print-main-content">
         <div id="jb-print-toc">
             
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#information-retrieval">Information Retrieval</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#modelle-der-informationssuche">Modelle der Informationssuche</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#wie-web-suchmaschinen-funktionieren">Wie Web-Suchmaschinen funktionieren</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#suchanfragen">Suchanfragen</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ranking-und-relevanz">Ranking und Relevanz</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#informationssuche-mit-ki">Informationssuche mit KI</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zitierte-literatur">Zitierte Literatur</a></li>
+</ul>
+            </nav>
         </div>
     </div>
 </div>
@@ -462,8 +484,98 @@ document.write(`
   <section class="tex2jax_ignore mathjax_ignore" id="informationssuche">
 <h1>Informationssuche<a class="headerlink" href="#informationssuche" title="Link to this heading">#</a></h1>
 <p>Das Internet ist eine zentrale Anlaufstelle für die Informationssuche. Während zu Beginn vor allem kuratierte Zugänge zu Webinhalten dominierten, setzten sich mit dem Aufstieg von Google Suchmaschinen durch, die Inhalte anhand ihrer zumeist linkbasierten Relevanz präsentieren. Mit der Veröffentlichung von ChatGPT stehen nicht mehr Informationen und die Webseiten, auf denen sie präsentiert werden, im Vordergrund, sondern Ergebnisse, die aus umfangreichen Datenbeständen generiert werden. In der Suche tritt, neben der Suche über <em>keywords</em> in Web-Suchmaschinen, das Stellen von natürlichsprachigen Anfragen in den Vordergrund.</p>
-<p>Dieses Kapitel gibt einen Überblick zu wesentlichen Themen und Begriffen des Information Retrieval (dem Fachgebiet, das sich mit der computergestütztem Suchen nach komplexen Inhalten beschäftigt), zu zentralen Modellen der Informationssuche, des Rankings und der Relevanz von Suchergebnissen und zur Verortung der Informationssuche im wissenschaftlichen Arbeiten und Bewerten von Informationen, der Quellenkritik.</p>
-<p>Diese Seite befindet sich im Aufbau.</p>
+<p>Dieses Kapitel gibt einen Überblick zu wesentlichen Themen und Begriffen des Information Retrieval (dem Fachgebiet, das sich mit dem computergestützten Suchen nach komplexen Inhalten beschäftigt), zu zentralen Modellen der Informationssuche, des Rankings und der Relevanz von Suchergebnissen und zur Verortung der Informationssuche im wissenschaftlichen Arbeiten und Bewerten von Informationen, der Quellenkritik.</p>
+<section id="information-retrieval">
+<h2>Information Retrieval<a class="headerlink" href="#information-retrieval" title="Link to this heading">#</a></h2>
+<p>Mit der Informationssuche befassen sich zahlreiche Disziplinen aus jeweils eigener Perspektive. Die Informatik entwickelt Informationssysteme, Suchmaschinen und Algorithmen, die Informationswissenschaft untersucht die Strukturierung und Organisation von Information, die Bibliothekswissenschaft deren Klassifikation und Katalogisierung. Psychologie, Linguistik, Kommunikationswissenschaft und die Forschung zur Mensch-Computer-Interaktion fragen nach Entscheidungsverhalten, nach der Sprache von Suchanfragen, nach der Rolle von Medien beim Zugang zu Information und nach der Gestaltung von Suchoberflächen.</p>
+<p>Das <em>Information Retrieval</em> (IR) bezeichnet die computergestützte Suche nach komplexen Inhalten in großen, meist unstrukturierten Datenbeständen wie Textdokumenten. Klassische Anwendungsfälle sind die Suche in Bibliothekskatalogen oder im Web. Zentral ist dabei die Frage, welche Dokumente am besten zu einer Anfrage passen. Das IR beschäftigt sich deshalb mit der Repräsentation von Dokumenten und Anfragen, mit Verfahren für deren Abgleich (<em>Matching</em>), mit der Effizienz solcher Verfahren und mit der Evaluierung von Suchsystemen <span id="id1">[<a class="reference internal" href="#id61" title="Christopher D. Manning, Prabhakar Raghavan, and Hinrich Schütze. Introduction to Information Retrieval. Cambridge University Press, Cambridge, 2008. doi:10.1017/CBO9780511809071.">MRS08</a>]</span>.</p>
+</section>
+<section id="modelle-der-informationssuche">
+<h2>Modelle der Informationssuche<a class="headerlink" href="#modelle-der-informationssuche" title="Link to this heading">#</a></h2>
+<p>Viele grundlegende Modelle der Informationssuche entstanden in den 1980er und 1990er Jahren im Kontext der Literatursuche und damit auf Grundlage deutlich begrenzterer Suchsysteme als heute. Sie stützen sich teils auf theoretische Annahmen, vor allem aus der Psychologie, teils auf qualitative Untersuchungen, Befragungen und Beobachtungen von Nutzer*innen.</p>
+<p>Marcia J. Bates beschreibt die Suche mit dem Bild des <em>Berrypicking</em> als einen nicht linearen Prozess, der sich im Verlauf der Suche unter dem Eindruck gefundener Informationen und neuer Gedanken fortlaufend verändert <span id="id2">[<a class="reference internal" href="#id68" title="Marcia J. Bates. The Design of Browsing and Berrypicking Techniques for the Online Search Interface. Online Review, 13(5):407–424, 1989. doi:10.1108/eb024320.">Bat89</a>]</span>. Das Modell hat die Vorstellung der Suche im Internet wesentlich geprägt. Carol C. Kuhlthau nimmt die Perspektive der Suchenden ein und gliedert den Suchprozess in Phasen, denen jeweils eigene Aufgaben, Handlungen und Emotionen zugeordnet sind <span id="id3">[<a class="reference internal" href="#id67" title="Carol C. Kuhlthau. Inside the Search Process: Information Seeking from the User's Perspective. Journal of the American Society for Information Science, 42(5):361–371, 1991. doi:10.1002/(SICI)1097-4571(199106)42:5&lt;361::AID-ASI6&gt;3.0.CO;2-#.">Kuh91</a>]</span>. Thomas D. Wilson plädiert für eine interdisziplinäre Betrachtung des Informationsverhaltens und rückt die Mechanismen, die eine Suche auslösen, sowie Kontextfaktoren und intervenierende Variablen in den Blick <span id="id4">[<a class="reference internal" href="#id66" title="Thomas D. Wilson. Information Behaviour: An Interdisciplinary Perspective. Information Processing &amp; Management, 33(4):551–572, 1997. doi:10.1016/S0306-4573(97)00028-9.">Wil97</a>]</span>. Kalervo Järvelin und Peter Ingwersen fordern schließlich, die Informationssuche stärker im Zusammenhang mit den übergeordneten Arbeitsaufgaben und den eingesetzten Technologien zu untersuchen <span id="id5">[<a class="reference internal" href="#id65" title="Kalervo Järvelin and Peter Ingwersen. Information Seeking Research Needs Extension Towards Tasks and Technology. Information Research, 10(1):212, 2004. URL: https://informationr.net/ir/10-1/paper212.html.">JI04</a>]</span>.</p>
+<p>Gemeinsam ist diesen Modellen, dass sie die Suche nicht als isolierte Anfrage an ein System verstehen. Sie berücksichtigen das Informationsbedürfnis und den kognitiven Zustand der Suchenden mit ihrem Vorwissen, ihren Erwartungen und Unsicherheiten, den sozialen, beruflichen oder situativen Kontext der Suche, die gewählten Suchstrategien sowie die Veränderung von Informationsbedarf und Suchverhalten im Verlauf der Zeit.</p>
+</section>
+<section id="wie-web-suchmaschinen-funktionieren">
+<h2>Wie Web-Suchmaschinen funktionieren<a class="headerlink" href="#wie-web-suchmaschinen-funktionieren" title="Link to this heading">#</a></h2>
+<p>Web-Suchmaschinen sind Computersysteme, die Inhalte aus dem World Wide Web erfassen, aufbereiten und über eine Benutzeroberfläche durchsuchbar machen <span id="id6">[<a class="reference internal" href="#id62" title="Dirk Lewandowski. Suchmaschinen verstehen. Springer Vieweg, Berlin, Heidelberg, 2015. doi:10.1007/978-3-662-44014-8.">Lew15</a>]</span>. Ein <em>Crawler</em> sammelt dazu Inhalte, indem er Links von Seite zu Seite folgt, und legt sie in einem Datenspeicher ab. Ein <em>Indexer</em> bereitet diese Inhalte so auf, dass sie schnell durchsucht werden können. Eine weitere Komponente liefert zu einer Anfrage die passenden Ergebnisse aus dem Index. Eine Suchanfrage durchsucht also nie das Web selbst, sondern stets einen zuvor erstellten Index. Nur so lassen sich Ergebnisse in kurzer Zeit liefern und vorab nach Relevanz ordnen.</p>
+<p>Daraus ergeben sich Grenzen: Inhalte, auf die keine Links verweisen, werden kaum erfasst, die Größe des Webs ist unbekannt und Inhalte ändern sich laufend, sodass kein Index vollständig und aktuell sein kann. Von Web-Suchmaschinen zu unterscheiden sind Plattformen wie YouTube oder Online-Shops, deren Suche sich auf Inhalte beschränkt, die auf die Plattform selbst hochgeladen wurden.</p>
+<p>Nur wenige Anbieter betreiben einen eigenen umfassenden Webindex, allen voran Google und Microsoft mit Bing. Viele andere Suchmaschinen greifen auf diese Indizes zurück. Mit dem <a class="reference external" href="https://www.eu-searchperspective.com">European Search Perspective</a> arbeiten europäische Suchmaschinen an einem eigenen Index. Daneben gibt es spezialisierte Suchsysteme für bestimmte Inhalte, für die Wissenschaft etwa BASE oder Semantic Scholar.</p>
+</section>
+<section id="suchanfragen">
+<h2>Suchanfragen<a class="headerlink" href="#suchanfragen" title="Link to this heading">#</a></h2>
+<p>Suchanfragen an Web-Suchmaschinen sind in der Regel kurz und unspezifisch und bestehen meist nur aus wenigen Wörtern. Je mehr Vorwissen Suchende zu einem Thema mitbringen, desto spezifischer formulieren sie ihre Anfragen <span id="id7">[<a class="reference internal" href="#id62" title="Dirk Lewandowski. Suchmaschinen verstehen. Springer Vieweg, Berlin, Heidelberg, 2015. doi:10.1007/978-3-662-44014-8.">Lew15</a>]</span>. Nach Andrei Broder lassen sich drei Typen von Anfragen unterscheiden <span id="id8">[<a class="reference internal" href="#id64" title="Andrei Broder. A Taxonomy of Web Search. ACM SIGIR Forum, 36(2):3–10, 2002. doi:10.1145/792550.792552.">Bro02</a>]</span>. Bei <em>informationsorientierten</em> Anfragen möchten sich Nutzer*innen zu einem Thema informieren und suchen meist mehrere Dokumente. Bei <em>navigationsorientierten</em> Anfragen soll eine bereits bekannte Website gefunden werden. <em>Transaktionsorientierte</em> Anfragen zielen auf eine Seite, auf der eine Handlung ausgeführt werden soll, etwa ein Kauf oder ein Download.</p>
+<p>Welche Treffer ausgewählt werden, hängt stark von ihrer Position ab. Die ersten Treffer im sichtbaren Bereich erhalten die meisten Klicks <span id="id9">[<a class="reference internal" href="#id56" title="Thorsten Joachims, Laura Granka, Bing Pan, Helene Hembrooke, and Geri Gay. Accurately Interpreting Clickthrough Data as Implicit Feedback. In Proceedings of the 28th Annual International ACM SIGIR Conference on Research and Development in Information Retrieval, 154–161. 2005. doi:10.1145/1076034.1076063.">JGP+05</a>]</span>, zumal Nutzer*innen Texte im Web eher überfliegen als lesen <span id="id10">[<a class="reference internal" href="#id59" title="Jakob Nielsen. How Users Read on the Web. October 1997. URL: https://www.nngroup.com/articles/how-users-read-on-the-web/.">Nie97</a>]</span>. Damit wird das Ranking zum zentralen Element jeder Suchmaschine.</p>
+</section>
+<section id="ranking-und-relevanz">
+<h2>Ranking und Relevanz<a class="headerlink" href="#ranking-und-relevanz" title="Link to this heading">#</a></h2>
+<p>Das Ranking von Suchergebnissen ist keine objektive Reihung. Es beruht auf von Menschen getroffenen Annahmen darüber, was relevant ist. <span id="id11">Lewandowski [<a class="reference internal" href="#id62" title="Dirk Lewandowski. Suchmaschinen verstehen. Springer Vieweg, Berlin, Heidelberg, 2015. doi:10.1007/978-3-662-44014-8.">Lew15</a>]</span> unterscheidet sechs Gruppen von Rankingfaktoren: die Textstatistik, also den Abgleich von Anfrage und Dokument, die Popularität eines Dokuments, gemessen etwa an Verlinkungen oder Klicks, die Aktualität, die Lokalität mit Bezug auf Standort und Sprache, die Personalisierung anhand des bisherigen Suchverhaltens sowie technische Faktoren wie Ladezeit oder Verschlüsselung.</p>
+<p>Einflussreich war der <em>PageRank</em>, den die Google-Gründer Sergey Brin und Lawrence Page Ende der 1990er Jahre entwickelten <span id="id12">[<a class="reference internal" href="#id63" title="Sergey Brin and Lawrence Page. The Anatomy of a Large-Scale Hypertextual Web Search Engine. Computer Networks and ISDN Systems, 30(1-7):107–117, 1998. doi:10.1016/S0169-7552(98)00110-X.">BP98</a>]</span>. Er bewertet die Bedeutung einer Webseite anhand der Linkstruktur des Webs: Jeder Link auf eine Seite gilt als eine Art Empfehlung, wobei Links von selbst als wichtig bewerteten Seiten stärker gewichtet werden. Das Verfahren bevorzugt ältere, etablierte Seiten und lässt sich durch künstlich erzeugte Verlinkungen manipulieren. Heute ist es nur noch ein Faktor unter vielen.</p>
+<p>Was Relevanz ist, wird in der Informationswissenschaft seit Langem diskutiert <span id="id13">[<a class="reference internal" href="#id60" title="Tefko Saracevic. Relevance: A Review of and a Framework for the Thinking on the Notion in Information Science. Journal of the American Society for Information Science, 26(6):321–343, 1975. doi:10.1002/asi.4630260604.">Sar75</a>]</span>. Grundsätzlich lassen sich zwei Relevanzbegriffe unterscheiden. Die <em>Nutzerrelevanz</em> bezeichnet die subjektive Einschätzung einzelner Suchender. Sie ist schwer messbar, kann sich im Verlauf einer Suche verändern und wird in der Praxis über das Nutzungsverhalten angenähert. Die <em>Systemrelevanz</em> ist die vom Algorithmus berechnete Einschätzung, die von einzelnen Nutzer*innen weitgehend unabhängig ist. Suchsysteme zielen darauf, beide einander möglichst anzunähern. Wie gut ihnen das gelingt, wird mit unterschiedlichen Verfahren evaluiert: mit festen Dokumentsammlungen und Anfragen, deren Relevanz Expert*innen bewertet haben, mit Nutzerstudien, mit der Auswertung von Klickverhalten und Verweildauer oder mit Blickverlaufsanalysen <span id="id14">[<a class="reference internal" href="#id56" title="Thorsten Joachims, Laura Granka, Bing Pan, Helene Hembrooke, and Geri Gay. Accurately Interpreting Clickthrough Data as Implicit Feedback. In Proceedings of the 28th Annual International ACM SIGIR Conference on Research and Development in Information Retrieval, 154–161. 2005. doi:10.1145/1076034.1076063.">JGP+05</a>, <a class="reference internal" href="#id61" title="Christopher D. Manning, Prabhakar Raghavan, and Hinrich Schütze. Introduction to Information Retrieval. Cambridge University Press, Cambridge, 2008. doi:10.1017/CBO9780511809071.">MRS08</a>]</span>.</p>
+</section>
+<section id="informationssuche-mit-ki">
+<h2>Informationssuche mit KI<a class="headerlink" href="#informationssuche-mit-ki" title="Link to this heading">#</a></h2>
+<p>Mit <a class="reference internal" href="../abkuerzungen.html#term-KI"><span class="xref std std-term">KI</span></a>-Chatbots ist eine neue Form der Suchoberfläche hinzugekommen. Statt Schlüsselwörter einzugeben, formulieren Nutzer*innen ihre Anfragen in natürlicher Sprache. Statt einer Liste von Links erhalten sie einen generierten Text. Die Suche verläuft dialogisch, lässt sich über weitere Anfragen verfeinern und kann sich auf vorangegangene Fragen beziehen. Dem stehen Herausforderungen gegenüber, die sich aus der Funktionsweise der Sprachmodelle ergeben: Antworten können falsch oder verzerrt sein und lassen häufig nicht erkennen, auf welchen Quellen sie beruhen. Kritisch wird zudem diskutiert, dass die dialogische Form die Suchenden dazu verleitet, eine einzelne generierte Antwort als abschließend zu betrachten, statt verschiedene Quellen zu sichten und gegeneinander abzuwägen <span id="id15">[<a class="reference internal" href="#id55" title="Chirag Shah and Emily M. Bender. Situating Search. In Proceedings of the 2022 Conference on Human Information Interaction and Retrieval (CHIIR '22), 221–232. 2022. doi:10.1145/3498366.3505816.">SB22</a>]</span> (vgl. <a class="reference internal" href="../praxis/ki-fehler-beispiele.html"><span class="std std-doc">Fehler und falsche Informationen in KI-Chatbots</span></a>).</p>
+<p>In der Praxis verschwimmt die Grenze zwischen Websuche und KI zunehmend. Suchmaschinen stellen ihren Ergebnislisten generierte Zusammenfassungen voran, umgekehrt greifen KI-Chatbots für ihre Antworten auf die Websuche zurück. Für viele Nutzer*innen werden solche Dialogsysteme zur ersten Anlaufstelle, weil sie direkte Antworten statt einer Sammlung von Links erwarten. Damit verschieben sich auch die Anforderungen an die Suchenden: Die Bewertung der gefundenen Informationen, die bei einer Trefferliste noch beim Öffnen und Vergleichen einzelner Seiten erfolgt, muss bei einer generierten Antwort bewusst nachgeholt werden (vgl. <a class="reference internal" href="../dh/digitale-quellenkritik.html"><span class="std std-doc">Digitale Quellenkritik</span></a>).</p>
+</section>
+<section id="zitierte-literatur">
+<h2>Zitierte Literatur<a class="headerlink" href="#zitierte-literatur" title="Link to this heading">#</a></h2>
+<div class="docutils container" id="id16">
+<div role="list" class="citation-list">
+<div class="citation" id="id68" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id2">Bat89</a><span class="fn-bracket">]</span></span>
+<p>Marcia J. Bates. The Design of Browsing and Berrypicking Techniques for the Online Search Interface. <em>Online Review</em>, 13(5):407–424, 1989. <a class="reference external" href="https://doi.org/10.1108/eb024320">doi:10.1108/eb024320</a>.</p>
+</div>
+<div class="citation" id="id63" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id12">BP98</a><span class="fn-bracket">]</span></span>
+<p>Sergey Brin and Lawrence Page. The Anatomy of a Large-Scale Hypertextual Web Search Engine. <em>Computer Networks and ISDN Systems</em>, 30(1-7):107–117, 1998. <a class="reference external" href="https://doi.org/10.1016/S0169-7552(98)00110-X">doi:10.1016/S0169-7552(98)00110-X</a>.</p>
+</div>
+<div class="citation" id="id64" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id8">Bro02</a><span class="fn-bracket">]</span></span>
+<p>Andrei Broder. A Taxonomy of Web Search. <em>ACM SIGIR Forum</em>, 36(2):3–10, 2002. <a class="reference external" href="https://doi.org/10.1145/792550.792552">doi:10.1145/792550.792552</a>.</p>
+</div>
+<div class="citation" id="id56" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>JGP+05<span class="fn-bracket">]</span></span>
+<span class="backrefs">(<a role="doc-backlink" href="#id9">1</a>,<a role="doc-backlink" href="#id14">2</a>)</span>
+<p>Thorsten Joachims, Laura Granka, Bing Pan, Helene Hembrooke, and Geri Gay. Accurately Interpreting Clickthrough Data as Implicit Feedback. In <em>Proceedings of the 28th Annual International ACM SIGIR Conference on Research and Development in Information Retrieval</em>, 154–161. 2005. <a class="reference external" href="https://doi.org/10.1145/1076034.1076063">doi:10.1145/1076034.1076063</a>.</p>
+</div>
+<div class="citation" id="id65" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id5">JI04</a><span class="fn-bracket">]</span></span>
+<p>Kalervo Järvelin and Peter Ingwersen. Information Seeking Research Needs Extension Towards Tasks and Technology. <em>Information Research</em>, 10(1):212, 2004. URL: <a class="reference external" href="https://informationr.net/ir/10-1/paper212.html">https://informationr.net/ir/10-1/paper212.html</a>.</p>
+</div>
+<div class="citation" id="id67" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id3">Kuh91</a><span class="fn-bracket">]</span></span>
+<p>Carol C. Kuhlthau. Inside the Search Process: Information Seeking from the User's Perspective. <em>Journal of the American Society for Information Science</em>, 42(5):361–371, 1991. <a class="reference external" href="https://doi.org/10.1002/(SICI)1097-4571(199106)42:5&lt;361::AID-ASI6&gt;3.0.CO;2-#">doi:10.1002/(SICI)1097-4571(199106)42:5&lt;361::AID-ASI6&gt;3.0.CO;2-#</a>.</p>
+</div>
+<div class="citation" id="id62" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Lew15<span class="fn-bracket">]</span></span>
+<span class="backrefs">(<a role="doc-backlink" href="#id6">1</a>,<a role="doc-backlink" href="#id7">2</a>,<a role="doc-backlink" href="#id11">3</a>)</span>
+<p>Dirk Lewandowski. <em>Suchmaschinen verstehen</em>. Springer Vieweg, Berlin, Heidelberg, 2015. <a class="reference external" href="https://doi.org/10.1007/978-3-662-44014-8">doi:10.1007/978-3-662-44014-8</a>.</p>
+</div>
+<div class="citation" id="id61" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>MRS08<span class="fn-bracket">]</span></span>
+<span class="backrefs">(<a role="doc-backlink" href="#id1">1</a>,<a role="doc-backlink" href="#id14">2</a>)</span>
+<p>Christopher D. Manning, Prabhakar Raghavan, and Hinrich Schütze. <em>Introduction to Information Retrieval</em>. Cambridge University Press, Cambridge, 2008. <a class="reference external" href="https://doi.org/10.1017/CBO9780511809071">doi:10.1017/CBO9780511809071</a>.</p>
+</div>
+<div class="citation" id="id59" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id10">Nie97</a><span class="fn-bracket">]</span></span>
+<p>Jakob Nielsen. How Users Read on the Web. October 1997. URL: <a class="reference external" href="https://www.nngroup.com/articles/how-users-read-on-the-web/">https://www.nngroup.com/articles/how-users-read-on-the-web/</a>.</p>
+</div>
+<div class="citation" id="id60" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id13">Sar75</a><span class="fn-bracket">]</span></span>
+<p>Tefko Saracevic. Relevance: A Review of and a Framework for the Thinking on the Notion in Information Science. <em>Journal of the American Society for Information Science</em>, 26(6):321–343, 1975. <a class="reference external" href="https://doi.org/10.1002/asi.4630260604">doi:10.1002/asi.4630260604</a>.</p>
+</div>
+<div class="citation" id="id55" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id15">SB22</a><span class="fn-bracket">]</span></span>
+<p>Chirag Shah and Emily M. Bender. Situating Search. In <em>Proceedings of the 2022 Conference on Human Information Interaction and Retrieval (CHIIR '22)</em>, 221–232. 2022. <a class="reference external" href="https://doi.org/10.1145/3498366.3505816">doi:10.1145/3498366.3505816</a>.</p>
+</div>
+<div class="citation" id="id66" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id4">Wil97</a><span class="fn-bracket">]</span></span>
+<p>Thomas D. Wilson. Information Behaviour: An Interdisciplinary Perspective. <em>Information Processing &amp; Management</em>, 33(4):551–572, 1997. <a class="reference external" href="https://doi.org/10.1016/S0306-4573(97)00028-9">doi:10.1016/S0306-4573(97)00028-9</a>.</p>
+</div>
+</div>
+</div>
+</section>
 </section>
 
     <script type="text/x-thebe-config">
@@ -520,6 +632,27 @@ document.write(`
             </div>
             
             
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#information-retrieval">Information Retrieval</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#modelle-der-informationssuche">Modelle der Informationssuche</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#wie-web-suchmaschinen-funktionieren">Wie Web-Suchmaschinen funktionieren</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#suchanfragen">Suchanfragen</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ranking-und-relevanz">Ranking und Relevanz</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#informationssuche-mit-ki">Informationssuche mit KI</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zitierte-literatur">Zitierte Literatur</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
               
             
           </div>

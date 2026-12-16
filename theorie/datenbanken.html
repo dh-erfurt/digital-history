@@ -59,8 +59,10 @@
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script defer="defer" src="https://unpkg.com/@popperjs/core@2"></script>
+    <script defer="defer" src="https://unpkg.com/tippy.js@6"></script>
+    <script defer="defer" src="../_static/tippy/theorie/datenbanken.85be11b4-b45c-4d59-a9ca-e14b8cf25065.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'theorie/datenbanken';</script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="Informationssuche" href="informationssuche.html" />
@@ -207,11 +209,14 @@
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../praxis/kuenstliche-intelligenz.html">Künstliche Intelligenz</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/ki-und-llms.html">Grundlagen: KI und LLMs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/prompting.html">Prompting und Prompt Engineering</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-in-geschichte.html">KI als Werkzeug und als Methode</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/llms-geschichtswissenschaft.html">LLMs in der Geschichtswissenschaft</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/ki-erinnerungskultur.html">KI und Erinnerungskultur</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../praxis/prompting.html">Prompting und Prompt Engineering</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-ethik.html">KI und ethische Fragen</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-modelle-betreiben.html">Offene, lokale und gehostete Modelle</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/ki-uni-richtlinien.html">KI-Richtlinien an der Universität</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/ki-werkzeugkritik.html">KI-Werkzeuge einordnen und bewerten</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/werkzeuge.html">Werkzeuge</a></li>
@@ -221,7 +226,7 @@
 <li class="toctree-l1"><a class="reference internal" href="../praxis/geographische-daten.html">Geographische Daten und Karten</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../praxis/hinweise-werkzeuge-quellen-projekte.html">Weiterführende Ressourcen</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">Projekte</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Lehrprojekte</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="../projekte/scan-zu-html.html">Von der Quelle zur webbasierten Präsentation</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../projekte/letter-2.html">Brief 2: Ladung vor ein geistliches Gericht</a></li>
@@ -245,6 +250,7 @@
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Bibliografie</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../bibliography.html">Bibliografie</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../abkuerzungen.html">Abkürzungen</a></li>
 </ul>
 
     </div>
@@ -484,7 +490,7 @@ document.write(`
 <p>Dieses Kapitel widmet sich einführend zentralen Konzepten im Bereich <em>Datenbanken</em>.</p>
 <section id="einfuhrung">
 <h2>Einführung<a class="headerlink" href="#einfuhrung" title="Link to this heading">#</a></h2>
-<p><em>“Eine Datenbank hat die Aufgabe, große Datenmengen in einer strukturierten Form widerspruchsfrei zu speichern und vor Verlust und unbefugtem Zugriff zu schützen.”</em> <span id="id1">[<a class="reference internal" href="#id5" title="Peter Bühler, Patrick Schlaich, and Dominik Sinner. Webtechnologien : JavaScript – PHP – Datenbank. Springer Vieweg, Berlin, 2018.">BSS18</a>]</span></p>
+<p><em>“Eine Datenbank hat die Aufgabe, große Datenmengen in einer strukturierten Form widerspruchsfrei zu speichern und vor Verlust und unbefugtem Zugriff zu schützen.”</em> <span id="id1">[<a class="reference internal" href="#id75" title="Peter Bühler, Patrick Schlaich, and Dominik Sinner. Webtechnologien : JavaScript – PHP – Datenbank. Springer Vieweg, Berlin, 2018.">BSS18</a>]</span></p>
 <p>Es gibt verschiedene Arten von Datenbanksystemen.
 <strong>Relationale Datenbanken</strong> speichern die Daten in Tabellen mit verschiedenen Beziehungen untereinander und sind seit Jahrzehnten weit verbreitet. Sie bestehen aus folgenden Elementen:</p>
 <ul class="simple">
@@ -496,14 +502,14 @@ document.write(`
 <figure class="align-left" id="grundbegriffe-rel-db">
 <img alt="Tabelle Briefe mit den Spalten BriefID, Datum, AbsenderID, EmpfängerID und VerfasserID und zwei Zeilen. Beschriftet sind die Tabelle als Relation, die Spaltenköpfe als Attribute, eine Zeile als Datensatz oder Tupel, eine einzelne Zelle als Datenfeld und die BriefID als Primärschlüssel" src="../_images/grundbegriffe-db.png" />
 <figcaption>
-<p><span class="caption-number">Fig. 3 </span><span class="caption-text">Veranschaulichung der Bestandteile einer relationalen Datenbank, nach <span id="id2">Bühler <em>et al.</em> [<a class="reference internal" href="#id6" title="Peter Bühler, Patrick Schlaich, and Dominik Sinner. Datenmanagement: Daten – Datenbanken – Datensicherheit. Bibliothek der Mediengestaltung. Springer Berlin Heidelberg, Berlin, Heidelberg, 1. aufl. 2019 edition, 2019. ISBN 978-3-662-55506-4 978-3-662-55507-1.">BSS19</a>]</span></span><a class="headerlink" href="#grundbegriffe-rel-db" title="Link to this image">#</a></p>
+<p><span class="caption-number">Fig. 3 </span><span class="caption-text">Veranschaulichung der Bestandteile einer relationalen Datenbank, nach <span id="id2">Bühler <em>et al.</em> [<a class="reference internal" href="#id76" title="Peter Bühler, Patrick Schlaich, and Dominik Sinner. Datenmanagement: Daten – Datenbanken – Datensicherheit. Bibliothek der Mediengestaltung. Springer Berlin Heidelberg, Berlin, Heidelberg, 1. aufl. 2019 edition, 2019. ISBN 978-3-662-55506-4 978-3-662-55507-1.">BSS19</a>]</span></span><a class="headerlink" href="#grundbegriffe-rel-db" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
 <br/>
 </section>
 <section id="sql-als-datenbankabfragesprache">
 <h2>SQL als Datenbankabfragesprache<a class="headerlink" href="#sql-als-datenbankabfragesprache" title="Link to this heading">#</a></h2>
-<p><strong>SQL (Structured Query Language)</strong> ist eine Abfragesprache für programmunabhängigen Zugriff auf Datenbanken. Sie ermöglicht u. a. das</p>
+<p><strong><a class="reference internal" href="../abkuerzungen.html#term-SQL"><span class="xref std std-term">SQL</span></a> (Structured Query Language)</strong> ist eine Abfragesprache für programmunabhängigen Zugriff auf Datenbanken. Sie ermöglicht u. a. das</p>
 <ul class="simple">
 <li><p>Erstellen von Datenbanken und Tabellen</p></li>
 <li><p>Eingeben, Ändern und Löschen von Datensätzen</p></li>
@@ -520,7 +526,7 @@ document.write(`
 <section id="weitere-datenbankkonzepte">
 <h2>Weitere Datenbankkonzepte<a class="headerlink" href="#weitere-datenbankkonzepte" title="Link to this heading">#</a></h2>
 <p><strong>Graphdatenbanken</strong> verwenden Graphen (bestehend aus Knoten und Kanten) zur Darstellung und Speicherung von Daten. Damit eignen sie sich besonders für die Abbildung komplexer Netzwerke, etwa sozialer Beziehungen oder intertextueller Bezüge – ein Ansatz, der in den Digital Humanities häufig eingesetzt wird. Ein verbreitetes System ist Neo4j, das sich z. B. für Netzwerkanalysen eignet.</p>
-<p><strong>NoSQL-Datenbanken</strong> umfassen verschiedene Systeme, die nicht dem klassischen relationalen Modell folgen und für besonders flexible oder skalierbare Anwendungen entwickelt wurden. Beispiele sind MongoDB, das häufig für die Speicherung unstrukturierter oder halbstrukturierter Daten (z. B. Texte, JSON-Dokumente) genutzt wird, sowie eXist-db, eine XML-basierte Datenbank, die speziell in den Geisteswissenschaften Verwendung findet, etwa zur Verwaltung und Edition digitaler Texte.</p>
+<p><strong>NoSQL-Datenbanken</strong> umfassen verschiedene Systeme, die nicht dem klassischen relationalen Modell folgen und für besonders flexible oder skalierbare Anwendungen entwickelt wurden. Beispiele sind MongoDB, das häufig für die Speicherung unstrukturierter oder halbstrukturierter Daten (z. B. Texte, <a class="reference internal" href="../abkuerzungen.html#term-JSON"><span class="xref std std-term">JSON</span></a>-Dokumente) genutzt wird, sowie eXist-db, eine <a class="reference internal" href="../abkuerzungen.html#term-XML"><span class="xref std std-term">XML</span></a>-basierte Datenbank, die speziell in den Geisteswissenschaften Verwendung findet, etwa zur Verwaltung und Edition digitaler Texte.</p>
 </section>
 <section id="datenbanken-in-der-praxis">
 <h2>Datenbanken in der Praxis<a class="headerlink" href="#datenbanken-in-der-praxis" title="Link to this heading">#</a></h2>
@@ -534,7 +540,7 @@ document.write(`
 <li><p>SQLite etc.</p></li>
 </ul>
 </li>
-<li><p>Entwickeln eines Datenmodells (z. B. mithilfe von ERM)</p></li>
+<li><p>Entwickeln eines Datenmodells (z. B. mithilfe von <a class="reference internal" href="../abkuerzungen.html#term-ERM"><span class="xref std std-term">ERM</span></a>)</p></li>
 <li><p>Anlegen der Tabellen</p></li>
 <li><p>Einpflegen der Daten</p></li>
 <li><p>Abfragen und Auswertungen</p></li>
@@ -581,7 +587,7 @@ document.write(`
 <tr class="row-odd"><td><p><strong>Personendatenbanken</strong></p></td>
 <td><p>Register historischer Personen (z. B. Gelehrtennetzwerke, Biographien)</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>Orts- und Kartenbezug (GIS)</strong></p></td>
+<tr class="row-even"><td><p><strong>Orts- und Kartenbezug (<a class="reference internal" href="../abkuerzungen.html#term-GIS"><span class="xref std std-term">GIS</span></a>)</strong></p></td>
 <td><p>Verknüpfung historischer Orte mit Karten oder Koordinaten (z. B. mittelalterliche Städte)</p></td>
 </tr>
 <tr class="row-odd"><td><p><strong>Textanalyse / Korpusdatenbanken</strong></p></td>
@@ -613,11 +619,11 @@ document.write(`
 <h2>Zitierte Literatur<a class="headerlink" href="#zitierte-literatur" title="Link to this heading">#</a></h2>
 <div class="docutils container" id="id3">
 <div role="list" class="citation-list">
-<div class="citation" id="id5" role="doc-biblioentry">
+<div class="citation" id="id75" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id1">BSS18</a><span class="fn-bracket">]</span></span>
 <p>Peter Bühler, Patrick Schlaich, and Dominik Sinner. <em>Webtechnologien : JavaScript – PHP – Datenbank</em>. Springer Vieweg, Berlin, 2018.</p>
 </div>
-<div class="citation" id="id6" role="doc-biblioentry">
+<div class="citation" id="id76" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id2">BSS19</a><span class="fn-bracket">]</span></span>
 <p>Peter Bühler, Patrick Schlaich, and Dominik Sinner. <em>Datenmanagement: Daten – Datenbanken – Datensicherheit</em>. Bibliothek der Mediengestaltung. Springer Berlin Heidelberg, Berlin, Heidelberg, 1. aufl. 2019 edition, 2019. ISBN 978-3-662-55506-4 978-3-662-55507-1.</p>
 </div>

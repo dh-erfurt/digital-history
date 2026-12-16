@@ -59,8 +59,10 @@
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script defer="defer" src="https://unpkg.com/@popperjs/core@2"></script>
+    <script defer="defer" src="https://unpkg.com/tippy.js@6"></script>
+    <script defer="defer" src="../_static/tippy/theorie/rse.5e6be6d2-b8bb-4f17-8287-c53ece810700.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'theorie/rse';</script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="Digitale Editionen" href="../praxis/digitale-editionen.html" />
@@ -207,11 +209,14 @@
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../praxis/kuenstliche-intelligenz.html">Künstliche Intelligenz</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/ki-und-llms.html">Grundlagen: KI und LLMs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/prompting.html">Prompting und Prompt Engineering</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-in-geschichte.html">KI als Werkzeug und als Methode</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/llms-geschichtswissenschaft.html">LLMs in der Geschichtswissenschaft</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/ki-erinnerungskultur.html">KI und Erinnerungskultur</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../praxis/prompting.html">Prompting und Prompt Engineering</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-ethik.html">KI und ethische Fragen</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-modelle-betreiben.html">Offene, lokale und gehostete Modelle</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/ki-uni-richtlinien.html">KI-Richtlinien an der Universität</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/ki-werkzeugkritik.html">KI-Werkzeuge einordnen und bewerten</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/werkzeuge.html">Werkzeuge</a></li>
@@ -221,7 +226,7 @@
 <li class="toctree-l1"><a class="reference internal" href="../praxis/geographische-daten.html">Geographische Daten und Karten</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../praxis/hinweise-werkzeuge-quellen-projekte.html">Weiterführende Ressourcen</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">Projekte</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Lehrprojekte</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="../projekte/scan-zu-html.html">Von der Quelle zur webbasierten Präsentation</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../projekte/letter-2.html">Brief 2: Ladung vor ein geistliches Gericht</a></li>
@@ -245,6 +250,7 @@
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Bibliografie</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../bibliography.html">Bibliografie</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../abkuerzungen.html">Abkürzungen</a></li>
 </ul>
 
     </div>
@@ -434,7 +440,9 @@ document.write(`
   </button>
 `);
 </script>
-
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
 </div></div>
       
     </div>
@@ -450,6 +458,17 @@ document.write(`
     <div id="print-main-content">
         <div id="jb-print-toc">
             
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#forschungssoftware">Forschungssoftware</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#research-software-engineers">Research Software Engineers</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#gute-praxis-fur-forschungssoftware">Gute Praxis für Forschungssoftware</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zitierte-literatur">Zitierte Literatur</a></li>
+</ul>
+            </nav>
         </div>
     </div>
 </div>
@@ -461,10 +480,50 @@ document.write(`
                   
   <section class="tex2jax_ignore mathjax_ignore" id="research-software-engineering-rse">
 <h1>Research Software Engineering (RSE)<a class="headerlink" href="#research-software-engineering-rse" title="Link to this heading">#</a></h1>
-<p>Research Software Engineering (RSE) ist ein interdisziplinäres Feld an der Schnittstelle zwischen Forschung und Softwareentwicklung. RSE beschreibt die systematische Entwicklung und Pflege von Software, die für den Einsatz in der Forschung genutzt oder erstellt wird.
-Auch in den Digital Humanities gibt es entsprechende communities, die „die Position von Softwareentwickler_innen in den Geistes- und Kulturwissenschaften stärken und ihre Forschungsbeiträge innerhalb der Digital Humanities besser sichtbar machen wollen“ (Statement AG Research Software Engineering im DHd-Verband)</p>
-<p>Diese Seite befindet sich im Aufbau.</p>
-<p><a class="reference external" href="https://dh-rse.github.io">AG Research Software Engineering in den Digital Humanities (im DHd-Verband)</a></p>
+<p>Research Software Engineering (<a class="reference internal" href="../abkuerzungen.html#term-RSE"><span class="xref std std-term">RSE</span></a>) ist ein interdisziplinäres Feld an der Schnittstelle zwischen Forschung und Softwareentwicklung. RSE beschreibt die systematische Entwicklung und Pflege von Software, die für den Einsatz in der Forschung genutzt oder erstellt wird.
+Auch in den Digital Humanities gibt es entsprechende Communities, etwa die <a class="reference external" href="https://dh-rse.github.io">AG Research Software Engineering im DHd-Verband</a>, die „die Position von Softwareentwickler_innen in den Geistes- und Kulturwissenschaften stärken und ihre Forschungsbeiträge innerhalb der Digital Humanities besser sichtbar machen“ will.</p>
+<section id="forschungssoftware">
+<h2>Forschungssoftware<a class="headerlink" href="#forschungssoftware" title="Link to this heading">#</a></h2>
+<p>Als Forschungssoftware gilt Software, die im Forschungsprozess entsteht oder für ihn eingesetzt wird. Das reicht von kurzen Skripten, mit denen Daten bereinigt oder ausgewertet werden, über Werkzeuge wie Transkriptions- oder Annotationsumgebungen bis zu Infrastrukturen, auf denen digitale Editionen oder Sammlungen veröffentlicht werden. In der Digital History ist Software damit häufig selbst Teil der Forschungsergebnisse: Wer etwa mit einem eigenen Skript ein Korpus auswertet, kann die Ergebnisse nur nachvollziehbar machen, wenn auch das Skript zugänglich und verständlich ist.</p>
+<p>Forschungssoftware unterscheidet sich von kommerzieller Software vor allem in ihren Entstehungsbedingungen. Sie wird oft in befristeten Projekten von Forschenden entwickelt, die keine Ausbildung in der Softwareentwicklung haben, und nach Projektende häufig nicht weiter gepflegt. Eine Bestandsaufnahme für Deutschland beschreibt fehlende Stellen, Karrierewege und Finanzierung als zentrale Probleme für nachhaltige Forschungssoftware <span id="id1">[<a class="reference internal" href="#id27" title="Hartwig Anzt, Felix Bach, Stephan Druskat, Frank Löffler, Axel Loewe, Bernhard Y. Renard, Gunnar Seemann, Alexander Struck, Elke Achhammer, Piush Aggarwal, Franziska Appel, Michael Bader, Lutz Brusch, Christian Busse, Gerasimos Chourdakis, Piotr Wojciech Dabrowski, Peter Ebert, Bernd Flemisch, Sven Friedl, Bernadette Fritzsch, Maximilian D. Funk, Volker Gast, Florian Goth, Jean-Noël Grad, Jan Hegewald, Sibylle Hermann, Florian Hohmann, Stephan Janosch, Dominik Kutra, Jan Linxweiler, Thilo Muth, Wolfgang Peters-Kottig, Fabian Rack, Fabian H.C. Raters, Stephan Rave, Guido Reina, Malte Reißig, Timo Ropinski, Joerg Schaarschmidt, Heidi Seibold, Jan P. Thiele, Benjamin Uekermann, Stefan Unger, and Rudolf Weeber. An environment for sustainable research software in Germany and beyond: current state, open challenges, and call for action. F1000Research, 9:295, January 2021. URL: http://dx.doi.org/10.12688/f1000research.23224.2, doi:10.12688/f1000research.23224.2.">ABD+21</a>]</span>.</p>
+</section>
+<section id="research-software-engineers">
+<h2>Research Software Engineers<a class="headerlink" href="#research-software-engineers" title="Link to this heading">#</a></h2>
+<p>Die Bezeichnung <em>Research Software Engineer</em> entstand Anfang der 2010er Jahre in Großbritannien, um Personen sichtbar zu machen, die Forschungssoftware entwickeln, aber weder in klassischen wissenschaftlichen noch in reinen IT-Laufbahnen verortet sind. Cohen u. a. beschreiben das Feld anhand von vier Bereichen: der Softwareentwicklung selbst, dem Aufbau von Communities, der Aus- und Weiterbildung sowie der Wissenschaftspolitik, die Anerkennung und Stellen für RSE schaffen soll <span id="id2">[<a class="reference internal" href="#id28" title="Jeremy Cohen, Daniel S. Katz, Michelle Barker, Neil Chue Hong, Robert Haines, and Caroline Jay. The Four Pillars of Research Software Engineering. IEEE Software, 38(1):97–105, January 2021. URL: http://dx.doi.org/10.1109/MS.2020.2973362, doi:10.1109/ms.2020.2973362.">CKB+21</a>]</span>. In Deutschland vertritt der Verein <a class="reference external" href="https://de-rse.org">de-RSE</a> diese Anliegen.</p>
+<p>In Projekten der Digital History arbeiten Research Software Engineers mit Fachwissenschaftler*innen und Einrichtungen wie Bibliotheken und Archiven zusammen. Ihre Aufgabe besteht nicht nur in der Umsetzung, sondern auch in der gemeinsamen <a class="reference internal" href="modellierung.html"><span class="std std-doc">Modellierung</span></a> von Daten und Arbeitsabläufen. Damit stehen sie an der Schnittstelle zwischen Geisteswissenschaften und Informatik, die für die Digital Humanities insgesamt prägend ist (vgl. <a class="reference internal" href="../dh/digital-humanities-history.html"><span class="std std-doc">Digital Humanities und Digital History</span></a>).</p>
+</section>
+<section id="gute-praxis-fur-forschungssoftware">
+<h2>Gute Praxis für Forschungssoftware<a class="headerlink" href="#gute-praxis-fur-forschungssoftware" title="Link to this heading">#</a></h2>
+<p>Auch wer nur gelegentlich eigene Skripte schreibt, etwa in <a class="reference internal" href="python.html"><span class="std std-doc">Python</span></a>, kann einige Grundsätze der Softwareentwicklung übernehmen. Dazu gehören die Versionsverwaltung mit Git, eine Dokumentation, die erklärt, wofür der Code gedacht ist und wie er ausgeführt wird, sowie eine Lizenz, die regelt, ob und wie andere ihn nachnutzen dürfen.</p>
+<p>In Anlehnung an die <a class="reference internal" href="../abkuerzungen.html#term-FAIR"><span class="xref std std-term">FAIR</span></a>-Prinzipien für Forschungsdaten <span id="id3">[<a class="reference internal" href="#id68" title="Mark D. Wilkinson, Michel Dumontier, IJsbrand Jan Aalbersberg, Gabrielle Appleton, Myles Axton, Arie Baak, Niklas Blomberg, Jan-Willem Boiten, Luiz Bonino da Silva Santos, Philip E. Bourne, Jildau Bouwman, Anthony J. Brookes, Tim Clark, Mercè Crosas, Ingrid Dillo, Olivier Dumon, Scott Edmunds, Chris T. Evelo, and Richard Finkers. The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data, 3:160018, 2016. doi:10.1038/sdata.2016.18.">WDA+16</a>]</span> wurden FAIR-Prinzipien für Forschungssoftware formuliert <span id="id4">[<a class="reference internal" href="#id29" title="Michelle Barker, Neil P. Chue Hong, Daniel S. Katz, Anna-Lena Lamprecht, Carlos Martinez-Ortiz, Fotis Psomopoulos, Jennifer Harrow, Leyla Jael Castro, Morane Gruenpeter, Paula Andrea Martinez, and Tom Honeyman. Introducing the FAIR Principles for research software. Scientific Data, October 2022. URL: http://dx.doi.org/10.1038/s41597-022-01710-x, doi:10.1038/s41597-022-01710-x.">BCHK+22</a>]</span>. Sie berücksichtigen, dass Software ausführbar ist, sich weiterentwickelt und von anderer Software abhängt (vgl. <a class="reference internal" href="../praxis/forschungsdaten.html"><span class="std std-doc">Forschungsdaten</span></a>). Software soll außerdem wie andere Forschungsleistungen zitiert werden können <span id="id5">[<a class="reference internal" href="#id26" title="Arfon M. Smith, Daniel S. Katz, and Kyle E. Niemeyer. Software citation principles. PeerJ Computer Science, 2:e86, September 2016. URL: http://dx.doi.org/10.7717/peerj-cs.86, doi:10.7717/peerj-cs.86.">SKN16</a>]</span>. Praktisch lässt sich das umsetzen, indem ein Repository mit einer Datei im <a class="reference external" href="https://citation-file-format.github.io">Citation File Format</a> versehen und einzelne Versionen etwa über Zenodo mit einem <a class="reference internal" href="../abkuerzungen.html#term-DOI"><span class="xref std std-term">DOI</span></a> archiviert werden.</p>
+</section>
+<section id="zitierte-literatur">
+<h2>Zitierte Literatur<a class="headerlink" href="#zitierte-literatur" title="Link to this heading">#</a></h2>
+<div class="docutils container" id="id6">
+<div role="list" class="citation-list">
+<div class="citation" id="id27" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id1">ABD+21</a><span class="fn-bracket">]</span></span>
+<p>Hartwig Anzt, Felix Bach, Stephan Druskat, Frank Löffler, Axel Loewe, Bernhard Y. Renard, Gunnar Seemann, Alexander Struck, Elke Achhammer, Piush Aggarwal, Franziska Appel, Michael Bader, Lutz Brusch, Christian Busse, Gerasimos Chourdakis, Piotr Wojciech Dabrowski, Peter Ebert, Bernd Flemisch, Sven Friedl, Bernadette Fritzsch, Maximilian D. Funk, Volker Gast, Florian Goth, Jean-Noël Grad, Jan Hegewald, Sibylle Hermann, Florian Hohmann, Stephan Janosch, Dominik Kutra, Jan Linxweiler, Thilo Muth, Wolfgang Peters-Kottig, Fabian Rack, Fabian H.C. Raters, Stephan Rave, Guido Reina, Malte Reißig, Timo Ropinski, Joerg Schaarschmidt, Heidi Seibold, Jan P. Thiele, Benjamin Uekermann, Stefan Unger, and Rudolf Weeber. An environment for sustainable research software in Germany and beyond: current state, open challenges, and call for action. <em>F1000Research</em>, 9:295, January 2021. URL: <a class="reference external" href="http://dx.doi.org/10.12688/f1000research.23224.2">http://dx.doi.org/10.12688/f1000research.23224.2</a>, <a class="reference external" href="https://doi.org/10.12688/f1000research.23224.2">doi:10.12688/f1000research.23224.2</a>.</p>
+</div>
+<div class="citation" id="id29" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id4">BCHK+22</a><span class="fn-bracket">]</span></span>
+<p>Michelle Barker, Neil P. Chue Hong, Daniel S. Katz, Anna-Lena Lamprecht, Carlos Martinez-Ortiz, Fotis Psomopoulos, Jennifer Harrow, Leyla Jael Castro, Morane Gruenpeter, Paula Andrea Martinez, and Tom Honeyman. Introducing the FAIR Principles for research software. <em>Scientific Data</em>, October 2022. URL: <a class="reference external" href="http://dx.doi.org/10.1038/s41597-022-01710-x">http://dx.doi.org/10.1038/s41597-022-01710-x</a>, <a class="reference external" href="https://doi.org/10.1038/s41597-022-01710-x">doi:10.1038/s41597-022-01710-x</a>.</p>
+</div>
+<div class="citation" id="id28" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id2">CKB+21</a><span class="fn-bracket">]</span></span>
+<p>Jeremy Cohen, Daniel S. Katz, Michelle Barker, Neil Chue Hong, Robert Haines, and Caroline Jay. The Four Pillars of Research Software Engineering. <em>IEEE Software</em>, 38(1):97–105, January 2021. URL: <a class="reference external" href="http://dx.doi.org/10.1109/MS.2020.2973362">http://dx.doi.org/10.1109/MS.2020.2973362</a>, <a class="reference external" href="https://doi.org/10.1109/ms.2020.2973362">doi:10.1109/ms.2020.2973362</a>.</p>
+</div>
+<div class="citation" id="id26" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id5">SKN16</a><span class="fn-bracket">]</span></span>
+<p>Arfon M. Smith, Daniel S. Katz, and Kyle E. Niemeyer. Software citation principles. <em>PeerJ Computer Science</em>, 2:e86, September 2016. URL: <a class="reference external" href="http://dx.doi.org/10.7717/peerj-cs.86">http://dx.doi.org/10.7717/peerj-cs.86</a>, <a class="reference external" href="https://doi.org/10.7717/peerj-cs.86">doi:10.7717/peerj-cs.86</a>.</p>
+</div>
+<div class="citation" id="id68" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id3">WDA+16</a><span class="fn-bracket">]</span></span>
+<p>Mark D. Wilkinson, Michel Dumontier, IJsbrand Jan Aalbersberg, Gabrielle Appleton, Myles Axton, Arie Baak, Niklas Blomberg, Jan-Willem Boiten, Luiz Bonino da Silva Santos, Philip E. Bourne, Jildau Bouwman, Anthony J. Brookes, Tim Clark, Mercè Crosas, Ingrid Dillo, Olivier Dumon, Scott Edmunds, Chris T. Evelo, and Richard Finkers. The FAIR Guiding Principles for scientific data management and stewardship. <em>Scientific Data</em>, 3:160018, 2016. <a class="reference external" href="https://doi.org/10.1038/sdata.2016.18">doi:10.1038/sdata.2016.18</a>.</p>
+</div>
+</div>
+</div>
+</section>
 </section>
 
     <script type="text/x-thebe-config">
@@ -521,6 +580,24 @@ Auch in den Digital Humanities gibt es entsprechende communities, die „die Pos
             </div>
             
             
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#forschungssoftware">Forschungssoftware</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#research-software-engineers">Research Software Engineers</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#gute-praxis-fur-forschungssoftware">Gute Praxis für Forschungssoftware</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zitierte-literatur">Zitierte Literatur</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
               
             
           </div>

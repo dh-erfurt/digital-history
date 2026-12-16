@@ -59,8 +59,10 @@
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script defer="defer" src="https://unpkg.com/@popperjs/core@2"></script>
+    <script defer="defer" src="https://unpkg.com/tippy.js@6"></script>
+    <script defer="defer" src="../_static/tippy/praxis/datenextraktion.3073d3b3-d6cc-4ec9-8f24-04676490986e.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'praxis/datenextraktion';</script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="APIs" href="apis.html" />
@@ -207,11 +209,14 @@
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="kuenstliche-intelligenz.html">Künstliche Intelligenz</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="ki-und-llms.html">Grundlagen: KI und LLMs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="prompting.html">Prompting und Prompt Engineering</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-in-geschichte.html">KI als Werkzeug und als Methode</a></li>
 <li class="toctree-l2"><a class="reference internal" href="llms-geschichtswissenschaft.html">LLMs in der Geschichtswissenschaft</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-erinnerungskultur.html">KI und Erinnerungskultur</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
-<li class="toctree-l2"><a class="reference internal" href="prompting.html">Prompting und Prompt Engineering</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-ethik.html">KI und ethische Fragen</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-modelle-betreiben.html">Offene, lokale und gehostete Modelle</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-uni-richtlinien.html">KI-Richtlinien an der Universität</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-werkzeugkritik.html">KI-Werkzeuge einordnen und bewerten</a></li>
 <li class="toctree-l2"><a class="reference internal" href="werkzeuge.html">Werkzeuge</a></li>
@@ -221,7 +226,7 @@
 <li class="toctree-l1"><a class="reference internal" href="geographische-daten.html">Geographische Daten und Karten</a></li>
 <li class="toctree-l1"><a class="reference internal" href="hinweise-werkzeuge-quellen-projekte.html">Weiterführende Ressourcen</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">Projekte</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Lehrprojekte</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="../projekte/scan-zu-html.html">Von der Quelle zur webbasierten Präsentation</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../projekte/letter-2.html">Brief 2: Ladung vor ein geistliches Gericht</a></li>
@@ -245,6 +250,7 @@
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Bibliografie</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../bibliography.html">Bibliografie</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../abkuerzungen.html">Abkürzungen</a></li>
 </ul>
 
     </div>
@@ -434,7 +440,9 @@ document.write(`
   </button>
 `);
 </script>
-
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
 </div></div>
       
     </div>
@@ -450,6 +458,17 @@ document.write(`
     <div id="print-main-content">
         <div id="jb-print-toc">
             
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#wege-zu-den-daten">Wege zu den Daten</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#web-scraping">Web Scraping</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rechtliche-und-ethische-fragen">Rechtliche und ethische Fragen</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zitierte-literatur">Zitierte Literatur</a></li>
+</ul>
+            </nav>
         </div>
     </div>
 </div>
@@ -461,9 +480,32 @@ document.write(`
                   
   <section class="tex2jax_ignore mathjax_ignore" id="datenextraktion-und-data-scraping">
 <h1>Datenextraktion und Data Scraping<a class="headerlink" href="#datenextraktion-und-data-scraping" title="Link to this heading">#</a></h1>
-<p>In den Digital Humanities sind viele relevante Quellen wie historische Zeitungen, Archive oder soziale Medien nur als unstrukturierter Text im Web verfügbar. Scraping-Techniken ermöglichen es, diese Inhalte automatisiert zu erfassen und in strukturierte Forschungsdaten zu überführen, z. B. in Form durchsuchbarer Textkorpora. Datenextraktion bzw. <em>Data Scraping</em> bildet somit häufig den ersten Schritt in DH-Arbeitsprozessen und ermöglicht u. a. anschließende Bild- oder Textanalysen oder auch Visualisierungen.</p>
-<p>Dieses Kapitel wird grundlegende Vorgehensweisen und Technologien vorstellen und dabei einen Fokus auf Programmierschnittstellen (APIs) und die Herausforderungen und Möglichkeiten bei der Formatierung und Strukturierung extrahierter Daten legen.</p>
-<p>Diese Seite befindet sich im Aufbau.</p>
+<p>In den Digital Humanities sind viele relevante Quellen wie historische Zeitungen, Archive oder soziale Medien nur als unstrukturierter Text im Web verfügbar. Scraping-Techniken ermöglichen es, diese Inhalte automatisiert zu erfassen und in strukturierte Forschungsdaten zu überführen, z. B. in Form durchsuchbarer Textkorpora. Datenextraktion bzw. <em>Data Scraping</em> bildet somit häufig den ersten Schritt in <a class="reference internal" href="../abkuerzungen.html#term-DH"><span class="xref std std-term">DH</span></a>-Arbeitsprozessen und ermöglicht u. a. anschließende Bild- oder Textanalysen oder auch Visualisierungen.</p>
+<p>Dieses Kapitel wird grundlegende Vorgehensweisen und Technologien vorstellen und dabei einen Fokus auf Programmierschnittstellen (<a class="reference internal" href="../abkuerzungen.html#term-API"><span class="xref std std-term">APIs</span></a>) und die Herausforderungen und Möglichkeiten bei der Formatierung und Strukturierung extrahierter Daten legen.</p>
+<section id="wege-zu-den-daten">
+<h2>Wege zu den Daten<a class="headerlink" href="#wege-zu-den-daten" title="Link to this heading">#</a></h2>
+<p>Je nachdem, wie eine Quelle im Web bereitgestellt wird, kommen unterschiedliche Wege der Datenerhebung in Frage. Manche Einrichtungen bieten ihre Bestände als Datensätze zum Download an, etwa als <a class="reference internal" href="../abkuerzungen.html#term-CSV"><span class="xref std std-term">CSV</span></a>- oder <a class="reference internal" href="../abkuerzungen.html#term-XML"><span class="xref std std-term">XML</span></a>-Dateien. Andere stellen eine Programmierschnittstelle bereit, über die sich gezielt einzelne Datensätze oder Teilbestände abfragen lassen (vgl. <a class="reference internal" href="apis.html"><span class="std std-doc">APIs</span></a>). Erst wenn beides fehlt, ist <em>Web Scraping</em> nötig, also das automatisierte Auslesen von Inhalten aus Webseiten. Downloads und Schnittstellen sind dem Scraping in der Regel vorzuziehen, weil sie Daten in einer dokumentierten Struktur liefern und von der anbietenden Einrichtung für die Nachnutzung vorgesehen sind.</p>
+</section>
+<section id="web-scraping">
+<h2>Web Scraping<a class="headerlink" href="#web-scraping" title="Link to this heading">#</a></h2>
+<p>Beim Web Scraping wird der <a class="reference internal" href="../abkuerzungen.html#term-HTML"><span class="xref std std-term">HTML</span></a>-Quelltext einer Webseite abgerufen und anhand seiner Struktur ausgewertet (vgl. <a class="reference internal" href="../theorie/webentwicklung.html"><span class="std std-doc">Webentwicklung</span></a>). Gesuchte Inhalte wie Titel, Datumsangaben oder Fließtext lassen sich über ihre HTML-Elemente, Klassen oder Attribute ansteuern und in ein strukturiertes Format überführen. In <a class="reference internal" href="../theorie/python.html"><span class="std std-doc">Python</span></a> werden dafür häufig die Bibliotheken <a class="reference external" href="https://requests.readthedocs.io">Requests</a> zum Abrufen der Seiten und <a class="reference external" href="https://www.crummy.com/software/BeautifulSoup/bs4/doc/">Beautiful Soup</a> zum Auslesen des HTML verwendet <span id="id1">[<a class="reference internal" href="#id18" title="Ryan Mitchell. Web Scraping with Python. Collecting More Data from the Modern Web. O'Reilly, Sebastopol, 2 edition, 2018.">Mit18</a>]</span>. Ein Scraper folgt dabei oft Links von einer Übersichtsseite zu den einzelnen Detailseiten und erfasst so einen ganzen Bestand.</p>
+<p>Scraping ist fehleranfällig, weil es von der Gestaltung einer Webseite abhängt, die nicht für die maschinelle Auswertung gedacht ist. Ändert sich das Layout, funktioniert der Scraper unter Umständen nicht mehr. Inhalte, die erst im Browser per JavaScript nachgeladen werden, erscheinen zudem nicht im abgerufenen Quelltext. Für die Quellenkritik ist außerdem festzuhalten, wann und in welchem Zustand eine Seite erfasst wurde, da Webinhalte sich verändern oder verschwinden können.</p>
+</section>
+<section id="rechtliche-und-ethische-fragen">
+<h2>Rechtliche und ethische Fragen<a class="headerlink" href="#rechtliche-und-ethische-fragen" title="Link to this heading">#</a></h2>
+<p>Ob und in welchem Umfang Inhalte automatisiert erfasst werden dürfen, hängt vom Urheberrecht, von den Nutzungsbedingungen der jeweiligen Website und vom Datenschutz ab. Für die nicht kommerzielle wissenschaftliche Forschung erlaubt <a class="reference external" href="https://www.gesetze-im-internet.de/urhg/__60d.html">§ 60d UrhG</a> das Text und Data Mining an rechtmäßig zugänglichen Werken. Websites können in der Datei <code class="docutils literal notranslate"><span class="pre">robots.txt</span></code> angeben, welche Bereiche von automatisierten Programmen nicht abgerufen werden sollen (<a class="reference external" href="https://www.rfc-editor.org/rfc/rfc9309">RFC 9309</a>). Diese Angaben sollten beachtet werden, ebenso wie eine angemessene Pause zwischen den Anfragen, um die Server der anbietenden Einrichtung nicht zu überlasten. Besondere Sorgfalt erfordern personenbezogene Daten, etwa beim Erfassen von Beiträgen aus sozialen Medien, da hier zusätzlich die Datenschutz-Grundverordnung zu berücksichtigen ist.</p>
+</section>
+<section id="zitierte-literatur">
+<h2>Zitierte Literatur<a class="headerlink" href="#zitierte-literatur" title="Link to this heading">#</a></h2>
+<div class="docutils container" id="id2">
+<div role="list" class="citation-list">
+<div class="citation" id="id18" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id1">Mit18</a><span class="fn-bracket">]</span></span>
+<p>Ryan Mitchell. <em>Web Scraping with Python. Collecting More Data from the Modern Web</em>. O'Reilly, Sebastopol, 2 edition, 2018.</p>
+</div>
+</div>
+</div>
+</section>
 <div class="toctree-wrapper compound">
 </div>
 </section>
@@ -522,6 +564,24 @@ document.write(`
             </div>
             
             
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#wege-zu-den-daten">Wege zu den Daten</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#web-scraping">Web Scraping</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rechtliche-und-ethische-fragen">Rechtliche und ethische Fragen</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zitierte-literatur">Zitierte Literatur</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
               
             
           </div>

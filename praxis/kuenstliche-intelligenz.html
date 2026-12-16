@@ -59,8 +59,10 @@
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script defer="defer" src="https://unpkg.com/@popperjs/core@2"></script>
+    <script defer="defer" src="https://unpkg.com/tippy.js@6"></script>
+    <script defer="defer" src="../_static/tippy/praxis/kuenstliche-intelligenz.3eb2f3a3-c8a9-4e14-8348-ada3bdf68dab.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'praxis/kuenstliche-intelligenz';</script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="Grundlagen: KI und LLMs" href="ki-und-llms.html" />
@@ -207,11 +209,14 @@
 </details></li>
 <li class="toctree-l1 current active has-children"><a class="current reference internal" href="#">Künstliche Intelligenz</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="ki-und-llms.html">Grundlagen: KI und LLMs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="prompting.html">Prompting und Prompt Engineering</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-in-geschichte.html">KI als Werkzeug und als Methode</a></li>
 <li class="toctree-l2"><a class="reference internal" href="llms-geschichtswissenschaft.html">LLMs in der Geschichtswissenschaft</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-erinnerungskultur.html">KI und Erinnerungskultur</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
-<li class="toctree-l2"><a class="reference internal" href="prompting.html">Prompting und Prompt Engineering</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-ethik.html">KI und ethische Fragen</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-modelle-betreiben.html">Offene, lokale und gehostete Modelle</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-uni-richtlinien.html">KI-Richtlinien an der Universität</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-werkzeugkritik.html">KI-Werkzeuge einordnen und bewerten</a></li>
 <li class="toctree-l2"><a class="reference internal" href="werkzeuge.html">Werkzeuge</a></li>
@@ -221,7 +226,7 @@
 <li class="toctree-l1"><a class="reference internal" href="geographische-daten.html">Geographische Daten und Karten</a></li>
 <li class="toctree-l1"><a class="reference internal" href="hinweise-werkzeuge-quellen-projekte.html">Weiterführende Ressourcen</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">Projekte</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Lehrprojekte</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="../projekte/scan-zu-html.html">Von der Quelle zur webbasierten Präsentation</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../projekte/letter-2.html">Brief 2: Ladung vor ein geistliches Gericht</a></li>
@@ -245,6 +250,7 @@
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Bibliografie</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../bibliography.html">Bibliografie</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../abkuerzungen.html">Abkürzungen</a></li>
 </ul>
 
     </div>
@@ -476,10 +482,10 @@ document.write(`
 <h1>Künstliche Intelligenz<a class="headerlink" href="#kunstliche-intelligenz" title="Link to this heading">#</a></h1>
 <section id="ki-nutzung-ergebnisse-des-digital-index-2024-2025">
 <h2>KI-Nutzung: Ergebnisse des Digital-Index 2024/2025<a class="headerlink" href="#ki-nutzung-ergebnisse-des-digital-index-2024-2025" title="Link to this heading">#</a></h2>
-<p>Die Nutzung von KI hat in den vergangenen Jahren zugenommen und vor allem ChatGPT bietet einen niedrigschwelligen Einstiegspunkt.
-Der Digital-Index ist ein „jährliches Lagebild zur Digitalen Gesellschaft“ und wird seit 2013, gefördert vom Bundesministerium für Wirtschaft und Klimaschutz, von der Initiative D21 herausgegeben [<a class="reference external" href="https://initiatived21.de/publikationen/d21-digital-index/2024-25">D21-Digital-Index</a>].
+<p>Die Nutzung von <a class="reference internal" href="../abkuerzungen.html#term-KI"><span class="xref std std-term">KI</span></a> hat in den vergangenen Jahren zugenommen und vor allem ChatGPT bietet einen niedrigschwelligen Einstiegspunkt.
+Der Digital-Index ist ein „jährliches Lagebild zur Digitalen Gesellschaft“ und wird seit 2013, gefördert vom damaligen Bundesministerium für Wirtschaft und Klimaschutz, von der Initiative D21 herausgegeben [<a class="reference external" href="https://initiatived21.de/publikationen/d21-digital-index/2024-25">D21-Digital-Index</a>].
 Der Verein wird von 100 Unternehmen und Institutionen unterstützt (vgl. zum Verein den <a class="reference external" href="https://www.lobbyregister.bundestag.de/suche/R003404/31867">Registereintrag Initiative D21 e. V. im Lobbyregister des Deutschen Bundestags</a>).
-Der Index basiert auf Befragungen (online und persönlich) von rund 30.000 Personen für eine Erhebung von Grundlagendaten der Internetnutzung und von rund 6.000 Personen für eine Vertiefungsbefragung [vgl. <a class="reference external" href="https://initiatived21.de/publikationen/d21-digital-index/2024-25">D21-Digital-Index</a>, S. 6f.].</p>
+Der Index basiert auf Befragungen (online und persönlich) von rund 34.000 Personen für eine Erhebung von Grundlagendaten der Internetnutzung und von rund 7.000 Personen für eine Vertiefungsbefragung [vgl. <a class="reference external" href="https://initiatived21.de/publikationen/d21-digital-index/2024-25">D21-Digital-Index</a>, S. 2].</p>
 <p>Wesentliche Ergebnisse der Untersuchung zur Nutzung von KI-Chatbots sind (Quelle: <a class="reference external" href="https://initiatived21.de/publikationen/d21-digital-index/2024-25#KI">D21#KI</a>):</p>
 <ul class="simple">
 <li><p>Nutzung von KI wächst schneller als die Aneignung von KI-Kompetenzen</p></li>
@@ -491,17 +497,18 @@ Der Index basiert auf Befragungen (online und persönlich) von rund 30.000 Perso
 </section>
 <section id="einsatz-von-ki-in-der-geschichtswissenschaft">
 <h2>Einsatz von KI in der Geschichtswissenschaft<a class="headerlink" href="#einsatz-von-ki-in-der-geschichtswissenschaft" title="Link to this heading">#</a></h2>
-<p>Schon kurz nach der Veröffentlichung von ChatGPT wurde die Auswirkung und mögliche Anwendungsmöglichkeiten generativer KI und LLMs in einzelnen Fachdisziplinen diskutiert.
-In der Geschichtswissenschaft zielen Debatten dabei einerseits auf die Nutzung von ChatGPT als Werkzeug ab – zur Unterstützung beim Brainstorming, beim Verfassen von Texten, bei der Recherche – sowie auf den Einsatz von “KI als Methode” (vgl. zu dieser Dualität <span id="id1">[<a class="reference internal" href="../bibliography.html#id11" title="Sarah Oberbichler and Cindarella Petz. Working Paper: Implementing Generative AI in the Historical Studies. February 2025. URL: https://doi.org/10.5281/zenodo.14924737, doi:10.5281/zenodo.14924737.">OP25</a>]</span>) – etwa beim Einsatz von LLMs und generativer KI bei Digitalen Editionen <span id="id2">[<a class="reference internal" href="digitale-editionen.html#id27" title="Alexander Czmiel, Stefan Dumont, Franz Fischer, Christopher Pollin, Patrick Sahle, Torsten Schaßan, Martina Scholger, Georg Vogeler, Torsten Roeder, Christiane Fritze, and Ulrike Henny-Krahmer. Generative KI, LLMs und GPT bei digitalen Editionen. February 2024. URL: https://doi.org/10.5281/zenodo.10698210, doi:10.5281/zenodo.10698210.">CDF+24</a>]</span>. Auch geht es um die Auswirkungen auf Textproduktion, wissenschaftliches Arbeiten in der Geschichtswissenschaft und den Einsatz generativer KI in Bildung und Lehre.</p>
-<p>Aktuelle Diskussionen konzentrieren sich besonders auf generative KI und LLMs. Jedoch gibt es auch schon länger bestehende Anwendungsfelder, vorrangig im Bereich der optischen Zeichenerkennung (OCR).
+<p>Schon kurz nach der Veröffentlichung von ChatGPT wurde die Auswirkung und mögliche Anwendungsmöglichkeiten generativer KI und <a class="reference internal" href="../abkuerzungen.html#term-LLM"><span class="xref std std-term">LLMs</span></a> in einzelnen Fachdisziplinen diskutiert.
+In der Geschichtswissenschaft zielen Debatten dabei einerseits auf die Nutzung von KI-Chatbots wie ChatGPT als Werkzeug ab – zur Unterstützung beim Brainstorming, beim Verfassen von Texten, bei der Recherche – sowie auf den Einsatz von “KI als Methode” (vgl. zu dieser Dualität <span id="id1">[<a class="reference internal" href="ki-in-geschichte.html#id83" title="Sarah Oberbichler and Cindarella Petz. Working Paper: Implementing Generative AI in the Historical Studies. February 2025. URL: https://doi.org/10.5281/zenodo.14924737, doi:10.5281/zenodo.14924737.">OP25</a>]</span>) – etwa beim Einsatz von LLMs und generativer KI bei Digitalen Editionen <span id="id2">[<a class="reference internal" href="ki-in-geschichte.html#id88" title="Alexander Czmiel, Stefan Dumont, Franz Fischer, Christopher Pollin, Patrick Sahle, Torsten Schaßan, Martina Scholger, Georg Vogeler, Torsten Roeder, Christiane Fritze, and Ulrike Henny-Krahmer. Generative KI, LLMs und GPT bei digitalen Editionen. February 2024. URL: https://doi.org/10.5281/zenodo.10698210, doi:10.5281/zenodo.10698210.">CDF+24</a>]</span>. Auch geht es um die Auswirkungen auf Textproduktion, wissenschaftliches Arbeiten in der Geschichtswissenschaft und den Einsatz generativer KI in Bildung und Lehre.</p>
+<p>Aktuelle Diskussionen konzentrieren sich besonders auf generative KI und LLMs. Jedoch gibt es auch schon länger bestehende Anwendungsfelder, vorrangig im Bereich der optischen Zeichenerkennung (<a class="reference internal" href="../abkuerzungen.html#term-OCR"><span class="xref std std-term">OCR</span></a>).
 OCR steht für <em>Optical Character Recognition</em> und bezeichnet eine Technologie, mit der gedruckte oder handschriftliche Texte aus Bildern oder Scans automatisch in maschinenlesbaren Text umgewandelt werden. Technisch basiert OCR auf Bildverarbeitung, Zeichenerkennung mittels künstlicher Intelligenz (z. B. neuronale Netze) und einer nachgelagerten Sprachkorrektur. Moderne Systeme wie Tesseract nutzen dabei Machine Learning, um auch schwierige oder historische Schriftarten zuverlässig zu erkennen.</p>
 <p>KI-gestützte Technologien werfen dabei auch grundlegende Fragen zur Methodik, Quellenauthentizität und zum kritischen Umgang mit automatisierten Prozessen auf. Wie kann die Geschichtswissenschaft KI sinnvoll nutzen, welche Anwendungsfelder gibt es? Können mit KI historische Fragestellungen erforscht werden, die vorher methodisch nicht möglich wären? Wo liegen die Grenzen der Automatisierung? Wie wirkt sich KI-Einsatz auf bestimmte Bereiche der Geschichtswissenschaft, zum Beispiel Erinnerungskultur aus? Welche ethischen Überlegungen müssen beim Einsatz von KI in der Geschichtswissenschaft berücksichtigt werden?</p>
 </section>
 <section id="uberblick-uber-dieses-kapitel">
 <h2>Überblick über dieses Kapitel<a class="headerlink" href="#uberblick-uber-dieses-kapitel" title="Link to this heading">#</a></h2>
-<p>In diesem Kapitel werden zunächst wesentliche Anwendungsfelder von KI in der Geschichtswissenschaft dargestellt, mögliche Fehler bei der Nutzung von KI-Chatbots an konkreten Beispielen aufgezeigt, Grundlagen für ein Verständnis von Large Language Models (LLM) und deren Verortung im Feld der Künstlichen Intelligenz vermittelt.
-Dann wird das Schreiben von Texten mit KI-Chatbots und weitere Anwendungsfelder von LLMs betrachtet, die Richtlinien von Universitäten, die einen Rahmen für die Nutzung bilden, und die Möglichkeiten, mit optimierten Anfragen – dem <em>Prompt Engineering</em> – bestmögliche Ergebnisse zu erzielen.
-Abschließend werden Leitfragen und Kriterien für einen reflektierten Einsatz und eine Bewertung von KI-Werkzeugen und wesentliche ethische Fragestellungen rund um KI-Chatbots behandelt.</p>
+<p>In diesem Kapitel werden zunächst Grundlagen für ein Verständnis von Large Language Models (LLM) und deren Verortung im Feld der Künstlichen Intelligenz vermittelt und mögliche Fehler bei der Nutzung von KI-Chatbots an konkreten Beispielen aufgezeigt.
+Dann werden die Möglichkeiten, mit optimierten Anfragen – dem <em>Prompt Engineering</em> – bestmögliche Ergebnisse zu erzielen, das Schreiben von Texten mit KI-Chatbots und wesentliche Anwendungsfelder von KI in der Geschichtswissenschaft und der Erinnerungskultur betrachtet.
+Anschließend werden ethische Fragen beim Einsatz von KI sowie offene, lokal oder auf wissenschaftlicher Infrastruktur betriebene Modelle behandelt.
+Abschließend werden die Richtlinien von Universitäten, die einen Rahmen für die Nutzung bilden, sowie Leitfragen und Kriterien für einen reflektierten Einsatz und eine Bewertung von KI-Werkzeugen behandelt.</p>
 </section>
 <section id="einleitende-literatur">
 <h2>Einleitende Literatur<a class="headerlink" href="#einleitende-literatur" title="Link to this heading">#</a></h2>

@@ -59,8 +59,10 @@
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script defer="defer" src="https://unpkg.com/@popperjs/core@2"></script>
+    <script defer="defer" src="https://unpkg.com/tippy.js@6"></script>
+    <script defer="defer" src="../_static/tippy/praxis/natural-language-processing.8bca2c46-4600-42c3-af7d-c1bec697acd7.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'praxis/natural-language-processing';</script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="Grundlagen der Computerlinguistik" href="computerlinguistische-grundlagen.html" />
@@ -207,11 +209,14 @@
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="kuenstliche-intelligenz.html">Künstliche Intelligenz</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="ki-und-llms.html">Grundlagen: KI und LLMs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="prompting.html">Prompting und Prompt Engineering</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-in-geschichte.html">KI als Werkzeug und als Methode</a></li>
 <li class="toctree-l2"><a class="reference internal" href="llms-geschichtswissenschaft.html">LLMs in der Geschichtswissenschaft</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-erinnerungskultur.html">KI und Erinnerungskultur</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
-<li class="toctree-l2"><a class="reference internal" href="prompting.html">Prompting und Prompt Engineering</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-ethik.html">KI und ethische Fragen</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-modelle-betreiben.html">Offene, lokale und gehostete Modelle</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-uni-richtlinien.html">KI-Richtlinien an der Universität</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-werkzeugkritik.html">KI-Werkzeuge einordnen und bewerten</a></li>
 <li class="toctree-l2"><a class="reference internal" href="werkzeuge.html">Werkzeuge</a></li>
@@ -221,7 +226,7 @@
 <li class="toctree-l1"><a class="reference internal" href="geographische-daten.html">Geographische Daten und Karten</a></li>
 <li class="toctree-l1"><a class="reference internal" href="hinweise-werkzeuge-quellen-projekte.html">Weiterführende Ressourcen</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">Projekte</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Lehrprojekte</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="../projekte/scan-zu-html.html">Von der Quelle zur webbasierten Präsentation</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../projekte/letter-2.html">Brief 2: Ladung vor ein geistliches Gericht</a></li>
@@ -245,6 +250,7 @@
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Bibliografie</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../bibliography.html">Bibliografie</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../abkuerzungen.html">Abkürzungen</a></li>
 </ul>
 
     </div>
@@ -461,8 +467,8 @@ document.write(`
                   
   <section class="tex2jax_ignore mathjax_ignore" id="natural-language-processing">
 <h1>Natural Language Processing<a class="headerlink" href="#natural-language-processing" title="Link to this heading">#</a></h1>
-<p><em>Natural Language Processing (NLP)</em> ist eine Teildisziplin der Informatik, in der Methoden der künstlichen Intelligenz besonders relevant sind. Sie befasst sich damit, wie Computer natürliche Sprache interpretieren, analysieren und generieren können.</p>
-<p>Für die Digital Humanities ist <em>NLP</em> wesentlich, da es die automatisierte Verarbeitung großer Textmengen ermöglicht und so neue Perspektiven auf historische Quellen und kulturelle Artefakte eröffnet. Typische DH-Methoden, die dem Bereich zugeordnet werden, sind z. B. <em>Named Entity Recognition</em>, <em>Topic Modelling</em> oder <em>Sentiment Analysis</em>, welche im Unterkapitel <a class="reference internal" href="nlp-methoden-in-der-digital-history.html"><span class="std std-doc">NLP-Methoden in der Digital History</span></a> näher vorgestellt werden.</p>
+<p><em>Natural Language Processing (<a class="reference internal" href="../abkuerzungen.html#term-NLP"><span class="xref std std-term">NLP</span></a>)</em> ist eine Teildisziplin der Informatik, in der Methoden der künstlichen Intelligenz besonders relevant sind. Sie befasst sich damit, wie Computer natürliche Sprache interpretieren, analysieren und generieren können.</p>
+<p>Für die Digital Humanities ist <em>NLP</em> wesentlich, da es die automatisierte Verarbeitung großer Textmengen ermöglicht und so neue Perspektiven auf historische Quellen und kulturelle Artefakte eröffnet. Typische <a class="reference internal" href="../abkuerzungen.html#term-DH"><span class="xref std std-term">DH</span></a>-Methoden, die dem Bereich zugeordnet werden, sind z. B. <em>Named Entity Recognition</em>, <em>Topic Modelling</em> oder <em>Sentiment Analysis</em>, welche im Unterkapitel <a class="reference internal" href="nlp-methoden-in-der-digital-history.html"><span class="std std-doc">NLP-Methoden in der Digital History</span></a> näher vorgestellt werden.</p>
 <p>Die <em>Computerlinguistik</em> wiederum ist eine eigenständige wissenschaftliche Disziplin an der Schnittstelle von Sprachwissenschaft und Informatik. Sie beschäftigt sich mit der computergestützten Verarbeitung natürlicher Sprache und bearbeitet insbesondere sprachtheoretische Fragestellungen mit digitalen Methoden. So stellt sie einen theoretischen und technologischen Rahmen für viele NLP-Methoden und -Verfahren zur Verfügung. Grundlegende Verfahren und Konzepte werden im Unterkapitel <a class="reference internal" href="computerlinguistische-grundlagen.html"><span class="std std-doc">Computerlinguistische Grundlagen</span></a> betrachtet.</p>
 <p>Zudem wird Computerlinguistik gemeinhin als die Disziplin betrachtet, aus der sich die Digital Humanities entwickelt haben. Bereits in den 1950ern begannen Sprachwissenschaftler*innen, computergestützte Methoden zur Analyse von Texten zu nutzen. Als Pionier der Digital Humanities gilt hier Roberto Busa, der mit dem <em>Index Thomisticus</em> eines der ersten großen geisteswissenschaftlichen Textkorpusprojekte in Zusammenarbeit mit IBM realisierte.</p>
 <div class="toctree-wrapper compound">

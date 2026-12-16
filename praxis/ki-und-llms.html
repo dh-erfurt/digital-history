@@ -59,11 +59,13 @@
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script defer="defer" src="https://unpkg.com/@popperjs/core@2"></script>
+    <script defer="defer" src="https://unpkg.com/tippy.js@6"></script>
+    <script defer="defer" src="../_static/tippy/praxis/ki-und-llms.dd60348f-3f68-41fa-88bd-ababfcbb19ed.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'praxis/ki-und-llms';</script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="LLMs in der Geschichtswissenschaft" href="llms-geschichtswissenschaft.html" />
+    <link rel="next" title="Fehler und falsche Informationen in KI-Chatbots" href="ki-fehler-beispiele.html" />
     <link rel="prev" title="Künstliche Intelligenz" href="kuenstliche-intelligenz.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
@@ -207,11 +209,14 @@
 </details></li>
 <li class="toctree-l1 current active has-children"><a class="reference internal" href="kuenstliche-intelligenz.html">Künstliche Intelligenz</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
 <li class="toctree-l2 current active"><a class="current reference internal" href="#">Grundlagen: KI und LLMs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="prompting.html">Prompting und Prompt Engineering</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-in-geschichte.html">KI als Werkzeug und als Methode</a></li>
 <li class="toctree-l2"><a class="reference internal" href="llms-geschichtswissenschaft.html">LLMs in der Geschichtswissenschaft</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-erinnerungskultur.html">KI und Erinnerungskultur</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
-<li class="toctree-l2"><a class="reference internal" href="prompting.html">Prompting und Prompt Engineering</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-ethik.html">KI und ethische Fragen</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-modelle-betreiben.html">Offene, lokale und gehostete Modelle</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-uni-richtlinien.html">KI-Richtlinien an der Universität</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-werkzeugkritik.html">KI-Werkzeuge einordnen und bewerten</a></li>
 <li class="toctree-l2"><a class="reference internal" href="werkzeuge.html">Werkzeuge</a></li>
@@ -221,7 +226,7 @@
 <li class="toctree-l1"><a class="reference internal" href="geographische-daten.html">Geographische Daten und Karten</a></li>
 <li class="toctree-l1"><a class="reference internal" href="hinweise-werkzeuge-quellen-projekte.html">Weiterführende Ressourcen</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">Projekte</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Lehrprojekte</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="../projekte/scan-zu-html.html">Von der Quelle zur webbasierten Präsentation</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../projekte/letter-2.html">Brief 2: Ladung vor ein geistliches Gericht</a></li>
@@ -245,6 +250,7 @@
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Bibliografie</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../bibliography.html">Bibliografie</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../abkuerzungen.html">Abkürzungen</a></li>
 </ul>
 
     </div>
@@ -480,7 +486,7 @@ document.write(`
                   
   <section class="tex2jax_ignore mathjax_ignore" id="grundlagen-ki-und-llms">
 <h1>Grundlagen: KI und LLMs<a class="headerlink" href="#grundlagen-ki-und-llms" title="Link to this heading">#</a></h1>
-<p>Künstliche Intelligenz ist nicht nur ein bedeutendes und interdisziplinäres Teilgebiet der Informatik, sondern spätestens seit dem Aufkommen von KI-Chatbots wie <em>ChatGPT</em> auch eines der meistdiskutierten gesellschaftlichen Themen. Um informiert und präzise über Chancen und Risiken sprechen zu können, ist es sinnvoll, zunächst zentrale Begrifflichkeiten zu klären und ein grundlegendes Verständnis der Funktionsweise von KI-Technologien zu entwickeln. Beides wird Gegenstand dieses Kapitels sein.</p>
+<p>Künstliche Intelligenz ist nicht nur ein bedeutendes und interdisziplinäres Teilgebiet der Informatik, sondern spätestens seit dem Aufkommen von <a class="reference internal" href="../abkuerzungen.html#term-KI"><span class="xref std std-term">KI</span></a>-Chatbots wie <em>ChatGPT</em> auch eines der meistdiskutierten gesellschaftlichen Themen. Um informiert und präzise über Chancen und Risiken sprechen zu können, ist es sinnvoll, zunächst zentrale Begrifflichkeiten zu klären und ein grundlegendes Verständnis der Funktionsweise von KI-Technologien zu entwickeln. Beides wird Gegenstand dieses Kapitels sein.</p>
 <section id="begriffsabgrenzung">
 <h2>Begriffsabgrenzung<a class="headerlink" href="#begriffsabgrenzung" title="Link to this heading">#</a></h2>
 <figure class="align-left" id="begriffsabgrenzung-ki">
@@ -490,11 +496,11 @@ document.write(`
 </figcaption>
 </figure>
 <br/>
-<p>Wenn von KI-Chatbots wie <em>ChatGPT</em> o. Ä. gesprochen wird, ist die Rede von <em>LLMs (Large Language Models)</em>. Diese machen aber nur einen kleinen Teil der Technologien und Konzepte aus, die unter den Schirm der <em>künstlichen Intelligenz</em> fallen, wie <a class="reference internal" href="#begriffsabgrenzung-ki"><span class="std std-numref">Fig. 11</span></a> zeigt.</p>
-<p><em>Künstliche Intelligenz</em> bezeichnet zunächst einmal nur die Theorie, dass menschliche Intelligenz von einer Maschine gezeigt wird.</p>
-<p><em>Machine Learning</em> (ML), eines der größten und schnellstwachsenden Forschungsgebiete der Informatik, ist ein Teilbereich von KI. ML-Algorithmen verwenden große Datensätze, um Muster zu erkennen und zu lernen, autonome Entscheidungen und Vorhersagen zu treffen <span id="id1">[<a class="reference internal" href="#id12" title="Dipanjan Sarkar, Raghav Bali, and Tushar Sharma. Practical Machine Learning with Python. Apress, 2018. ISBN 978-1-4842-3207-1. doi:10.1007/978-1-4842-3207-1.">SBS18</a>]</span>. Neben ML stehen weitere Forschungsansätze, die unter <em>Künstliche Intelligenz</em> fallen, z. B. formale Logik, die aber heute seltener diskutiert werden.</p>
-<p><em>Deep Learning</em> (DL) ist wiederum ein Teilbereich von <em>Machine Learning</em>, bei dem künstliche neuronale Netze mit vielen Schichten zum Einsatz kommen (die Funktionsweise wird im Folgenden noch näher erläutert). DL ist sehr leistungsfähig und bildet die Grundlage vieler aktueller KI-Anwendungen, erfordert aber auch erhebliche Mengen an Daten- und Rechenressourcen <span id="id2">[<a class="reference internal" href="#id10" title="Christian Janiesch, Patrick Zschech, and Kai Heinrich. Machine learning and deep learning. Electronic Markets, 31(3):685–695, September 2021. URL: https://doi.org/10.1007/s12525-021-00475-2, doi:10.1007/s12525-021-00475-2.">JZH21</a>]</span>.</p>
-<p>Ein besonders sichtbares Anwendungsfeld von DL ist die Verarbeitung natürlicher Sprache, wobei <em>LLMs</em> verwendet werden - tiefe neuronale Netze, die mit sehr großen Textmengen trainiert wurden und deren Ziel es ist, Sprache zu verstehen und zu erzeugen <span id="id3">[<a class="reference internal" href="#id16" title="Yupeng Chang, Xu Wang, Jindong Wang, Yuan Wu, Linyi Yang, Kaijie Zhu, Hao Chen, Xiaoyuan Yi, Cunxiang Wang, Yidong Wang, Wei Ye, Yue Zhang, Yi Chang, Philip S. Yu, Qiang Yang, and Xing Xie. A Survey on Evaluation of Large Language Models. ACM Trans. Intell. Syst. Technol., March 2024. URL: https://doi.org/10.1145/3641289, doi:10.1145/3641289.">CWW+24</a>]</span>.</p>
+<p>Wenn von KI-Chatbots wie <em>ChatGPT</em> o. Ä. gesprochen wird, ist die Rede von <em><a class="reference internal" href="../abkuerzungen.html#term-LLM"><span class="xref std std-term">LLMs</span></a> (Large Language Models)</em>. Diese machen aber nur einen kleinen Teil der Technologien und Konzepte aus, die unter den Schirm der <em>künstlichen Intelligenz</em> fallen, wie <a class="reference internal" href="#begriffsabgrenzung-ki"><span class="std std-numref">Fig. 11</span></a> zeigt.</p>
+<p><em>Künstliche Intelligenz</em> bezeichnet zunächst einmal nur das Ziel, dass Maschinen Aufgaben lösen, für die Menschen Intelligenz einsetzen.</p>
+<p><em>Machine Learning</em> (<a class="reference internal" href="../abkuerzungen.html#term-ML"><span class="xref std std-term">ML</span></a>), eines der größten und schnellstwachsenden Forschungsgebiete der Informatik, ist ein Teilbereich von KI. ML-Algorithmen verwenden große Datensätze, um Muster zu erkennen und zu lernen, autonome Entscheidungen und Vorhersagen zu treffen <span id="id1">[<a class="reference internal" href="#id82" title="Dipanjan Sarkar, Raghav Bali, and Tushar Sharma. Practical Machine Learning with Python. Apress, 2018. ISBN 978-1-4842-3207-1. doi:10.1007/978-1-4842-3207-1.">SBS18</a>]</span>. Neben ML stehen weitere Forschungsansätze, die unter <em>Künstliche Intelligenz</em> fallen, z. B. formale Logik, die aber heute seltener diskutiert werden.</p>
+<p><em>Deep Learning</em> (DL) ist wiederum ein Teilbereich von <em>Machine Learning</em>, bei dem künstliche neuronale Netze mit vielen Schichten zum Einsatz kommen (die Funktionsweise wird im Folgenden noch näher erläutert). DL ist sehr leistungsfähig und bildet die Grundlage vieler aktueller KI-Anwendungen, erfordert aber auch erhebliche Mengen an Daten- und Rechenressourcen <span id="id2">[<a class="reference internal" href="#id80" title="Christian Janiesch, Patrick Zschech, and Kai Heinrich. Machine learning and deep learning. Electronic Markets, 31(3):685–695, September 2021. URL: https://doi.org/10.1007/s12525-021-00475-2, doi:10.1007/s12525-021-00475-2.">JZH21</a>]</span>.</p>
+<p>Ein besonders sichtbares Anwendungsfeld von DL ist die Verarbeitung natürlicher Sprache, wobei <em>LLMs</em> verwendet werden - tiefe neuronale Netze, die mit sehr großen Textmengen trainiert wurden und deren Ziel es ist, Sprache zu verstehen und zu erzeugen <span id="id3">[<a class="reference internal" href="#id86" title="Yupeng Chang, Xu Wang, Jindong Wang, Yuan Wu, Linyi Yang, Kaijie Zhu, Hao Chen, Xiaoyuan Yi, Cunxiang Wang, Yidong Wang, Wei Ye, Yue Zhang, Yi Chang, Philip S. Yu, Qiang Yang, and Xing Xie. A Survey on Evaluation of Large Language Models. ACM Trans. Intell. Syst. Technol., March 2024. URL: https://doi.org/10.1145/3641289, doi:10.1145/3641289.">CWW+24</a>]</span>.</p>
 </section>
 <section id="wie-funktioniert-deep-learning">
 <h2>Wie funktioniert Deep Learning?<a class="headerlink" href="#wie-funktioniert-deep-learning" title="Link to this heading">#</a></h2>
@@ -598,7 +604,8 @@ document.write(`
 <li><p>welche Sätze Sinn ergeben</p></li>
 <li><p>wie Fragen und Antworten zusammenhängen</p></li>
 </ul>
-<p>Das LLM generiert die Ausgabe Textbaustein für Textbaustein, d. h. für jedes Wort wird vorhergesagt, welches darauffolgende Wort am wahrscheinlichsten ist.</p>
+<p>Das LLM generiert die Ausgabe Textbaustein für Textbaustein (sogenannte <em>Tokens</em>, meist Wörter oder Wortteile), d. h. für jeden Textbaustein wird vorhergesagt, welcher darauffolgende am wahrscheinlichsten ist.</p>
+<p>Damit aus einem solchen Modell ein Chatbot wird, der Anweisungen befolgt, wird es anschließend mit Beispieldialogen und menschlichen Bewertungen nachtrainiert.</p>
 </section>
 </section>
 <section id="fazit">
@@ -606,6 +613,7 @@ document.write(`
 <p>ML ist abhängig von seiner Datenbasis und kann Biases seiner Trainingsdaten reproduzieren und verstärken.</p>
 <p>ML-Modelle sind statistische Systeme → Die <em>wahrscheinlichste</em> Antwort wird zurückgegeben.</p>
 <p>ML basiert oft auf sehr großen Modellen und benötigt entsprechende Ressourcen (Rechenleistung, Energie, Datenmengen).</p>
+<p>Neben kommerziellen Diensten gibt es offene Modelle, die sich lokal betreiben lassen. Das ist relevant, wenn mit unveröffentlichten Quellen oder personenbezogenen Daten gearbeitet wird (vgl. <a class="reference internal" href="ki-modelle-betreiben.html"><span class="std std-doc">Offene, lokale und gehostete Modelle</span></a>).</p>
 </section>
 <section id="quellen-und-weiterfuhrende-links">
 <h2>Quellen und weiterführende Links<a class="headerlink" href="#quellen-und-weiterfuhrende-links" title="Link to this heading">#</a></h2>
@@ -615,15 +623,15 @@ document.write(`
 <h2>Zitierte Literatur<a class="headerlink" href="#zitierte-literatur" title="Link to this heading">#</a></h2>
 <div class="docutils container" id="id4">
 <div role="list" class="citation-list">
-<div class="citation" id="id16" role="doc-biblioentry">
+<div class="citation" id="id86" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id3">CWW+24</a><span class="fn-bracket">]</span></span>
 <p>Yupeng Chang, Xu Wang, Jindong Wang, Yuan Wu, Linyi Yang, Kaijie Zhu, Hao Chen, Xiaoyuan Yi, Cunxiang Wang, Yidong Wang, Wei Ye, Yue Zhang, Yi Chang, Philip S. Yu, Qiang Yang, and Xing Xie. A Survey on Evaluation of Large Language Models. <em>ACM Trans. Intell. Syst. Technol.</em>, March 2024. URL: <a class="reference external" href="https://doi.org/10.1145/3641289">https://doi.org/10.1145/3641289</a>, <a class="reference external" href="https://doi.org/10.1145/3641289">doi:10.1145/3641289</a>.</p>
 </div>
-<div class="citation" id="id10" role="doc-biblioentry">
+<div class="citation" id="id80" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id2">JZH21</a><span class="fn-bracket">]</span></span>
 <p>Christian Janiesch, Patrick Zschech, and Kai Heinrich. Machine learning and deep learning. <em>Electronic Markets</em>, 31(3):685–695, September 2021. URL: <a class="reference external" href="https://doi.org/10.1007/s12525-021-00475-2">https://doi.org/10.1007/s12525-021-00475-2</a>, <a class="reference external" href="https://doi.org/10.1007/s12525-021-00475-2">doi:10.1007/s12525-021-00475-2</a>.</p>
 </div>
-<div class="citation" id="id12" role="doc-biblioentry">
+<div class="citation" id="id82" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id1">SBS18</a><span class="fn-bracket">]</span></span>
 <p>Dipanjan Sarkar, Raghav Bali, and Tushar Sharma. <em>Practical Machine Learning with Python</em>. Apress, 2018. ISBN 978-1-4842-3207-1. <a class="reference external" href="https://doi.org/10.1007/978-1-4842-3207-1">doi:10.1007/978-1-4842-3207-1</a>.</p>
 </div>
@@ -672,11 +680,11 @@ document.write(`
       </div>
     </a>
     <a class="right-next"
-       href="llms-geschichtswissenschaft.html"
+       href="ki-fehler-beispiele.html"
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">LLMs in der Geschichtswissenschaft</p>
+        <p class="prev-next-title">Fehler und falsche Informationen in KI-Chatbots</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>

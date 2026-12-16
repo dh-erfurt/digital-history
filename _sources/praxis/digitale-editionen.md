@@ -36,7 +36,7 @@ Bei ihrer Umsetzung gibt es einige Leitziele {cite:p}`fritzeWohinMitDigitalen201
 - Zugänglichkeit
 - Durchsuchbarkeit 
 - Benutzerfreundlichkeit
-- Berechenbarkeit (Inhalte können von Computern analysiert, durchsucht und weiterverarbeitet werden → standardisierte Datenformate, klare Annotationen, APIs etc.)
+- Berechenbarkeit (Inhalte können von Computern analysiert, durchsucht und weiterverarbeitet werden → standardisierte Datenformate, klare Annotationen, {term}`APIs <API>` etc.)
 
 ## Akteur\*innen
 
@@ -86,7 +86,7 @@ All dies wird getragen von einem technischen Unterbau, der u. a. durch Datenbank
 ## Nutzung
 Digitale Editionen eröffnen vielfältige Forschungszugänge: Historiker\*innen können, neben der hermeneutischen Auseinandersetzung mit dem Material, historische Kontexte durch Zeitachsen, Georeferenzierung oder Netzwerkanalysen erschließen.  Sprachwissenschaftler\*innen nutzen digitale Editionen als Korpora (s. [**NLP**](natural-language-processing.md)) und können so etwa Varianten, Wortgebrauch oder stilistische Merkmale systematisch auswerten. Auch andere Disziplinen, wie die Literatur- und Religionswissenschaften oder die Kunstgeschichte, profitieren von den vielfältigen Möglichkeiten, die digitale Editionen bieten. Durch die digitale Aufbereitung und Auszeichnung der Texte sind computergestützte Untersuchungen möglich, die mit analogen Mitteln kaum denkbar wären. Nicht zuletzt sind digitale Editionen für die Informatik von Interesse, etwa bei der Entwicklung von Algorithmen für Handschriftenerkennung (z. B. {cite:t}`mayrDataefficientHandwrittenText2025`) oder für semantische Annotation oder in der Forschung bei Fragen zu Usability, Datenmodellierung und Wissensrepräsentation.
 
-Über [APIs](apis.md) und Downloadfunktionen lassen sich strukturierte Daten exportieren, was wissenschaftliche Nachnutzbarkeit und Weiterverwendung gewährleistet. Jedoch veröffentlichen nicht alle Editionen ihren Quellcode oder bieten vollständige Datensätze an. Teilweise fehlen auch wichtige Informationen zur technischen Infrastruktur und zu den Daten, was nicht den FAIR-Prinzipien entspricht und Möglichkeiten der tieferen Analyse und Reproduzierbarkeit einschränkt.
+Über [APIs](apis.md) und Downloadfunktionen lassen sich strukturierte Daten exportieren, was wissenschaftliche Nachnutzbarkeit und Weiterverwendung gewährleistet. Jedoch veröffentlichen nicht alle Editionen ihren Quellcode oder bieten vollständige Datensätze an. Teilweise fehlen auch wichtige Informationen zur technischen Infrastruktur und zu den Daten, was nicht den {term}`FAIR`-Prinzipien entspricht und Möglichkeiten der tieferen Analyse und Reproduzierbarkeit einschränkt.
 
 
 ## Herausforderungen und Chancen
@@ -94,12 +94,12 @@ Klar dokumentierte Editionsrichtlinien, die die Prinzipien der Transkription, An
 
 Im Allgemeinen umfasst der Editionsprozess viele Schritte (Digitalisierung, Transkription, Annotation, Kommentierung, technische Umsetzung, Publikation, ...), die im Team sinnvoll aufeinander abgestimmt und dokumentiert werden müssen.
 
-Automatisierte Verfahren, unterstützt von KI-Technologien, wie OCR, automatische Annotation oder Named Entity Recognition, können Editionsworkflows sinnvoll unterstützen. Die Einsatzmöglichkeiten von LLMs bei digitalen Editionen werden unter anderem bei {cite:t}`czmielGenerativeKILLMs2024` diskutiert. 
+Automatisierte Verfahren, unterstützt von {term}`KI`-Technologien, wie {term}`OCR`, automatische Annotation oder Named Entity Recognition, können Editionsworkflows sinnvoll unterstützen. Die Einsatzmöglichkeiten von {term}`LLMs <LLM>` bei digitalen Editionen werden unter anderem bei {cite:t}`czmielGenerativeKILLMs2024` diskutiert. 
 
 Gleichermaßen wirft ihr Einsatz aber auch Fragen der Qualitätssicherung und Transparenz auf. KI-gestützte Tools erfordern nicht nur ein technisches Verständnis durch die Editor\*innen, die oft nicht aus technischen Disziplinen kommen, sondern auch eine kritische Reflexion ihrer Resultate.
 
 Eine der größten Herausforderungen, vor denen digitale Editionsprojekte stehen, ist die Frage nach ihrer Nachhaltigkeit, Nachnutzbarkeit und Langzeitarchivierung. Im Gegensatz zu gedruckten Editionen, die, einmal produziert und entsprechend gelagert, leicht Jahrhunderte überstehen, haben digitale Editionen mit ihrem technologischen Unterbau weitaus größere Wartungsanforderungen, entstehen aber oft in zeitlich befristeten Projekten {cite:p}`birrDigitaleNadelohrArbeit2024`, so dass über langfristige institutionelle Unterstützung und Hostingoptionen bereits bei Konzeption des Projektes nachgedacht werden sollte. 
-Zur langfristigen Nutzbarkeit digitaler Editionen trägt außerdem bei, wenn offene Standards (wie TEI/XML) verwendet werden, Wert auf klare Dokumentation gelegt wird und Maßnahmen zur Langzeitarchivierung (etwa durch das Verwenden von Repositorien wie Zenodo) getroffen werden.
+Zur langfristigen Nutzbarkeit digitaler Editionen trägt außerdem bei, wenn offene Standards (wie {term}`TEI`/XML) verwendet werden, Wert auf klare Dokumentation gelegt wird und Maßnahmen zur Langzeitarchivierung (etwa durch das Verwenden von Repositorien wie Zenodo) getroffen werden.
   
 
 ## Beispiele

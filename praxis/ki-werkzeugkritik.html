@@ -59,8 +59,10 @@
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script defer="defer" src="https://unpkg.com/@popperjs/core@2"></script>
+    <script defer="defer" src="https://unpkg.com/tippy.js@6"></script>
+    <script defer="defer" src="../_static/tippy/praxis/ki-werkzeugkritik.d52f378a-e2c9-415e-8089-426b2b171cb2.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'praxis/ki-werkzeugkritik';</script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="Werkzeuge" href="werkzeuge.html" />
@@ -207,11 +209,14 @@
 </details></li>
 <li class="toctree-l1 current active has-children"><a class="reference internal" href="kuenstliche-intelligenz.html">Künstliche Intelligenz</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="ki-und-llms.html">Grundlagen: KI und LLMs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="prompting.html">Prompting und Prompt Engineering</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-in-geschichte.html">KI als Werkzeug und als Methode</a></li>
 <li class="toctree-l2"><a class="reference internal" href="llms-geschichtswissenschaft.html">LLMs in der Geschichtswissenschaft</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-erinnerungskultur.html">KI und Erinnerungskultur</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
-<li class="toctree-l2"><a class="reference internal" href="prompting.html">Prompting und Prompt Engineering</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-ethik.html">KI und ethische Fragen</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-modelle-betreiben.html">Offene, lokale und gehostete Modelle</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-uni-richtlinien.html">KI-Richtlinien an der Universität</a></li>
 <li class="toctree-l2 current active"><a class="current reference internal" href="#">KI-Werkzeuge einordnen und bewerten</a></li>
 <li class="toctree-l2"><a class="reference internal" href="werkzeuge.html">Werkzeuge</a></li>
@@ -221,7 +226,7 @@
 <li class="toctree-l1"><a class="reference internal" href="geographische-daten.html">Geographische Daten und Karten</a></li>
 <li class="toctree-l1"><a class="reference internal" href="hinweise-werkzeuge-quellen-projekte.html">Weiterführende Ressourcen</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">Projekte</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Lehrprojekte</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="../projekte/scan-zu-html.html">Von der Quelle zur webbasierten Präsentation</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../projekte/letter-2.html">Brief 2: Ladung vor ein geistliches Gericht</a></li>
@@ -245,6 +250,7 @@
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Bibliografie</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../bibliography.html">Bibliografie</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../abkuerzungen.html">Abkürzungen</a></li>
 </ul>
 
     </div>
@@ -489,7 +495,7 @@ document.write(`
 <h2>Wie bewertet man KI-Tools?<a class="headerlink" href="#wie-bewertet-man-ki-tools" title="Link to this heading">#</a></h2>
 <p>Wie bewertet man Technologien und digitale Werkzeuge allgemein?</p>
 <p>Überlegen Sie: <strong>Welche Fragen können als Leitfragen für die Bewertung von Werkzeugen dienen?</strong></p>
-<p>Denken Sie dabei an konkrete Beispiele, die bei KI-Tools eine besondere Rolle spielen, aber auch an allgemeine Kriterien, wie man die Qualität von Software erkennt oder bewertet.</p>
+<p>Denken Sie dabei an konkrete Beispiele, die bei <a class="reference internal" href="../abkuerzungen.html#term-KI"><span class="xref std std-term">KI</span></a>-Tools eine besondere Rolle spielen, aber auch an allgemeine Kriterien, wie man die Qualität von Software erkennt oder bewertet.</p>
 </section>
 <section id="werkzeugkritik-mit-fokus-auf-ki-gestutzte-tools-vorschlage-fur-leitfragen">
 <h2>Werkzeugkritik mit Fokus auf KI-gestützte Tools: Vorschläge für Leitfragen<a class="headerlink" href="#werkzeugkritik-mit-fokus-auf-ki-gestutzte-tools-vorschlage-fur-leitfragen" title="Link to this heading">#</a></h2>
@@ -561,12 +567,12 @@ document.write(`
 <li><p>Fördert das Tool Bildung und Zugang zu Wissen?</p></li>
 </ul>
 </li>
-<li><p>Welche ökologischen Auswirkungen hat das Tool?</p>
+<li><p>Hat das Tool ökologische Auswirkungen, etwa durch einen hohen Energieverbrauch?</p>
 <ul>
 <li><p>Falls ja: Wird dies benannt? Gibt es Anstrengungen, die Auswirkungen zu reduzieren?</p></li>
 </ul>
 </li>
-<li><p>Besteht Gefahr für Manipulation oder Desinformation? (z. B. Bias in Trainingsdaten, algorithmische Bias / Fairness?)</p>
+<li><p>Besteht Gefahr für Manipulation oder Desinformation? (z. B. Bias in Trainingsdaten, algorithmischer Bias / Fairness?)</p>
 <ul>
 <li><p>Welche Schutzmechanismen / Eigenverpflichtungen gibt es dagegen?</p></li>
 <li><p>Können Fehler gemeldet werden?</p></li>
@@ -580,7 +586,7 @@ document.write(`
 <p>Die nachfolgenden Leitfragen entstanden im Kontext des Datenkompetenzzentrums <em>HERMES – Humanities Education in Research, Data, and Methods</em>, vgl. Schlander, A., Konstanciak, J., &amp; Reiche, R. (2025). LLMs in den Digital Humanities nutzen und reflektieren. Text+ Plenary, Mannheim. Zenodo. DOI: <a class="reference external" href="https://doi.org/10.5281/zenodo.15088755">https://doi.org/10.5281/zenodo.15088755</a>.</p>
 <p>Leitfragen:</p>
 <ul class="simple">
-<li><p>Wie helfen LLMs in der Recherche?</p></li>
+<li><p>Wie helfen <a class="reference internal" href="../abkuerzungen.html#term-LLM"><span class="xref std std-term">LLMs</span></a> in der Recherche?</p></li>
 <li><p>Welchen Einfluss nehmen LLMs beim Verfassen und Bewerten von Texten?</p></li>
 <li><p>Welchen Nutzen haben LLMs und KI-Tools für den GLAM-Bereich (GLAM = Galleries, Libraries, Archives, Museums)?</p></li>
 <li><p>Wie können LLMs zur Untersuchung von Daten eingesetzt werden?</p></li>

@@ -59,8 +59,10 @@
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script defer="defer" src="https://unpkg.com/@popperjs/core@2"></script>
+    <script defer="defer" src="https://unpkg.com/tippy.js@6"></script>
+    <script defer="defer" src="../_static/tippy/theorie/webentwicklung.0ae9837e-9478-4d5d-a181-5483e258323b.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'theorie/webentwicklung';</script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="Grundlagen Python" href="python.html" />
@@ -207,11 +209,14 @@
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../praxis/kuenstliche-intelligenz.html">Künstliche Intelligenz</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/ki-und-llms.html">Grundlagen: KI und LLMs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/prompting.html">Prompting und Prompt Engineering</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-in-geschichte.html">KI als Werkzeug und als Methode</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/llms-geschichtswissenschaft.html">LLMs in der Geschichtswissenschaft</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/ki-erinnerungskultur.html">KI und Erinnerungskultur</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../praxis/prompting.html">Prompting und Prompt Engineering</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-ethik.html">KI und ethische Fragen</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-modelle-betreiben.html">Offene, lokale und gehostete Modelle</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/ki-uni-richtlinien.html">KI-Richtlinien an der Universität</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/ki-werkzeugkritik.html">KI-Werkzeuge einordnen und bewerten</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/werkzeuge.html">Werkzeuge</a></li>
@@ -221,7 +226,7 @@
 <li class="toctree-l1"><a class="reference internal" href="../praxis/geographische-daten.html">Geographische Daten und Karten</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../praxis/hinweise-werkzeuge-quellen-projekte.html">Weiterführende Ressourcen</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">Projekte</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Lehrprojekte</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="../projekte/scan-zu-html.html">Von der Quelle zur webbasierten Präsentation</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../projekte/letter-2.html">Brief 2: Ladung vor ein geistliches Gericht</a></li>
@@ -245,6 +250,7 @@
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Bibliografie</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../bibliography.html">Bibliografie</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../abkuerzungen.html">Abkürzungen</a></li>
 </ul>
 
     </div>
@@ -434,7 +440,9 @@ document.write(`
   </button>
 `);
 </script>
-
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
 </div></div>
       
     </div>
@@ -450,6 +458,21 @@ document.write(`
     <div id="print-main-content">
         <div id="jb-print-toc">
             
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#das-world-wide-web">Das World Wide Web</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#html">HTML</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#semantisches-html">Semantisches HTML</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#css">CSS</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#webtechnologien-in-den-digital-humanities">Webtechnologien in den Digital Humanities</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ressourcen">Ressourcen</a></li>
+</ul>
+            </nav>
         </div>
     </div>
 </div>
@@ -462,8 +485,75 @@ document.write(`
   <section class="tex2jax_ignore mathjax_ignore" id="grundlagen-webentwicklung">
 <h1>Grundlagen Webentwicklung<a class="headerlink" href="#grundlagen-webentwicklung" title="Link to this heading">#</a></h1>
 <p>Webentwicklung ist nicht nur ein technisches Mittel zur Präsentation geisteswissenschaftlicher Inhalte, sondern sie beeinflusst auch, <em>wie</em> Wissen dargestellt, vermittelt und rezipiert wird. Dementsprechend sind Grundkenntnisse in der Webentwicklung für digitale Geisteswissenschaftler*innen unumgänglich.</p>
-<p>Das Kapitel wird eine Einführung in HTML, CSS und einen Einblick in JavaScript und PHP geben.</p>
-<p>Diese Seite befindet sich im Aufbau.</p>
+<p>Das Kapitel gibt eine Einführung in <a class="reference internal" href="../abkuerzungen.html#term-HTML"><span class="xref std std-term">HTML</span></a> und <a class="reference internal" href="../abkuerzungen.html#term-CSS"><span class="xref std std-term">CSS</span></a>.</p>
+<section id="das-world-wide-web">
+<h2>Das World Wide Web<a class="headerlink" href="#das-world-wide-web" title="Link to this heading">#</a></h2>
+<p>Das World Wide Web geht auf einen Vorschlag zurück, den Tim Berners-Lee 1989 am Forschungszentrum CERN vorlegte (<a class="reference external" href="https://www.w3.org/History/1989/proposal.html">Information Management: A Proposal</a>). 1991 ging dort die <a class="reference external" href="http://info.cern.ch/hypertext/WWW/TheProject.html">erste Website</a> online. Das Web beruht auf drei Basiskomponenten: der Auszeichnungssprache HTML für die Dokumente, dem Übertragungsprotokoll <a class="reference internal" href="../abkuerzungen.html#term-HTTP"><span class="xref std std-term">HTTP</span></a> und den Uniform Resource Identifiers (<a class="reference internal" href="../abkuerzungen.html#term-URI"><span class="xref std std-term">URIs</span></a>), mit denen sich Ressourcen eindeutig adressieren lassen. Sein wesentliches Kennzeichen sind Hyperlinks, über die ein Dokument auf ein anderes verweisen kann, auch wenn dieses auf einem anderen Server liegt. Die lineare Struktur des Textes wird dadurch zugunsten eines Netzwerks von Informationen aufgebrochen.</p>
+</section>
+<section id="html">
+<h2>HTML<a class="headerlink" href="#html" title="Link to this heading">#</a></h2>
+<p>Die <em>Hypertext Markup Language</em> (HTML) bezeichnete Dave Raggett, einer ihrer frühen Entwickler, als „publishing language of the World Wide Web“ (<a class="reference external" href="https://www.w3.org/People/Raggett/book4/ch01.html">Raggett on HTML 4</a>). HTML ist eine textbasierte Auszeichnungssprache, die die Struktur eines Dokuments beschreibt, nicht aber sein Aussehen. Webbrowser interpretieren den HTML-Code und stellen die Inhalte entsprechend dar. Die Sprache wird heute als <em>HTML Living Standard</em> von der Web Hypertext Application Technology Working Group (WHATWG) gepflegt (<a class="reference external" href="https://html.spec.whatwg.org">HTML-Spezifikation</a>). Wie in <a class="reference internal" href="../abkuerzungen.html#term-XML"><span class="xref std std-term">XML</span></a> gilt, dass Elemente ineinander geschachtelt sein können, sich aber nicht überschneiden dürfen. Anders als in XML sind die Namen der Elemente jedoch fest vorgegeben (vgl. <a class="reference internal" href="xml.html"><span class="std std-doc">XML und TEI</span></a>).</p>
+<p>Jedes HTML-Dokument folgt einem Grundgerüst. Der Kopfbereich (<code class="docutils literal notranslate"><span class="pre">&lt;head&gt;</span></code>) enthält Informationen über das Dokument, etwa Zeichenkodierung und Titel, die vor allem der automatischen Verarbeitung dienen. Der Körper (<code class="docutils literal notranslate"><span class="pre">&lt;body&gt;</span></code>) enthält den sichtbaren Inhalt:</p>
+<div class="highlight-html notranslate"><div class="highlight"><pre><span></span><span class="cp">&lt;!DOCTYPE html&gt;</span>
+<span class="p">&lt;</span><span class="nt">html</span> <span class="na">lang</span><span class="o">=</span><span class="s">&quot;de&quot;</span><span class="p">&gt;</span>
+  <span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+    <span class="p">&lt;</span><span class="nt">meta</span> <span class="na">charset</span><span class="o">=</span><span class="s">&quot;UTF-8&quot;</span><span class="p">&gt;</span>
+    <span class="p">&lt;</span><span class="nt">meta</span> <span class="na">name</span><span class="o">=</span><span class="s">&quot;viewport&quot;</span> <span class="na">content</span><span class="o">=</span><span class="s">&quot;width=device-width, initial-scale=1.0&quot;</span><span class="p">&gt;</span>
+    <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>Historische Dokumente<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
+  <span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+  <span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+    <span class="p">&lt;</span><span class="nt">h1</span><span class="p">&gt;</span>Historische Dokumente<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
+    <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>Eine Auswahl von Quellen aus dem Stadtarchiv.<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
+    <span class="p">&lt;</span><span class="nt">ul</span><span class="p">&gt;</span>
+      <span class="p">&lt;</span><span class="nt">li</span><span class="p">&gt;</span>Urkunden<span class="p">&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
+      <span class="p">&lt;</span><span class="nt">li</span><span class="p">&gt;</span>Briefe<span class="p">&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
+    <span class="p">&lt;/</span><span class="nt">ul</span><span class="p">&gt;</span>
+    <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>Mehr dazu auf der <span class="p">&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;https://www.uni-erfurt.de&quot;</span><span class="p">&gt;</span>Website der Universität Erfurt<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;</span>.<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
+  <span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+<span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
+</pre></div>
+</div>
+<p>Die Angabe <code class="docutils literal notranslate"><span class="pre">lang=&quot;de&quot;</span></code> teilt Suchmaschinen und Screenreadern die Sprache des Dokuments mit, <code class="docutils literal notranslate"><span class="pre">charset=&quot;UTF-8&quot;</span></code> die Zeichenkodierung (vgl. <a class="reference internal" href="python.html"><span class="std std-doc">Grundlagen Python</span></a>). Überschriften werden mit <code class="docutils literal notranslate"><span class="pre">&lt;h1&gt;</span></code> bis <code class="docutils literal notranslate"><span class="pre">&lt;h6&gt;</span></code> ausgezeichnet, Absätze mit <code class="docutils literal notranslate"><span class="pre">&lt;p&gt;</span></code>, Listen mit <code class="docutils literal notranslate"><span class="pre">&lt;ul&gt;</span></code> oder <code class="docutils literal notranslate"><span class="pre">&lt;ol&gt;</span></code> und Links mit <code class="docutils literal notranslate"><span class="pre">&lt;a&gt;</span></code>, wobei das Attribut <code class="docutils literal notranslate"><span class="pre">href</span></code> das Ziel angibt. Für eine barrierearme Gestaltung sollte der Linktext das Ziel klar benennen, statt nur „hier klicken“ zu lauten.</p>
+<section id="semantisches-html">
+<h3>Semantisches HTML<a class="headerlink" href="#semantisches-html" title="Link to this heading">#</a></h3>
+<p>Neben Elementen, die nur der Gliederung oder Gestaltung dienen wie <code class="docutils literal notranslate"><span class="pre">&lt;div&gt;</span></code> und <code class="docutils literal notranslate"><span class="pre">&lt;span&gt;</span></code>, kennt HTML <em>semantische</em> Elemente, die den Inhalt näher beschreiben. <code class="docutils literal notranslate"><span class="pre">&lt;header&gt;</span></code> und <code class="docutils literal notranslate"><span class="pre">&lt;footer&gt;</span></code> kennzeichnen Kopf- und Fußbereich, <code class="docutils literal notranslate"><span class="pre">&lt;nav&gt;</span></code> die Navigation, <code class="docutils literal notranslate"><span class="pre">&lt;main&gt;</span></code> den Hauptinhalt einer Seite, <code class="docutils literal notranslate"><span class="pre">&lt;section&gt;</span></code> einen thematisch abgeschlossenen Abschnitt und <code class="docutils literal notranslate"><span class="pre">&lt;article&gt;</span></code> einen eigenständigen Inhalt. Ein solches Markup erleichtert es Screenreadern, sich auf einer Seite zu orientieren, und verbessert die automatische Verarbeitung durch Suchmaschinen. Zugleich macht es den Code für andere nachvollziehbarer. Ergänzend beschreibt die Spezifikation <a class="reference external" href="https://www.w3.org/WAI/standards-guidelines/aria/">WAI-ARIA</a> Attribute, mit denen sich Elemente für assistive Technologien zusätzlich kennzeichnen lassen.</p>
+</section>
+</section>
+<section id="css">
+<h2>CSS<a class="headerlink" href="#css" title="Link to this heading">#</a></h2>
+<p>Die <em>Cascading Style Sheets</em> (CSS) legen fest, wie die Elemente eines Dokuments dargestellt werden (<a class="reference external" href="https://www.w3.org/Style/CSS">W3C: Cascading Style Sheets</a>). Die Trennung von Struktur und Gestaltung hält den HTML-Code übersichtlich und erlaubt eine zentrale Pflege des Layouts. Zudem lässt sich dasselbe Dokument auf diese Weise für verschiedene Ausgabemedien unterschiedlich gestalten. CSS kann zwar direkt im HTML-Element angegeben werden, üblicherweise wird es aber in einer eigenen Datei abgelegt und im Kopfbereich eingebunden:</p>
+<div class="highlight-html notranslate"><div class="highlight"><pre><span></span><span class="p">&lt;</span><span class="nt">link</span> <span class="na">rel</span><span class="o">=</span><span class="s">&quot;stylesheet&quot;</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;css/style.css&quot;</span><span class="p">&gt;</span>
+</pre></div>
+</div>
+<p>Eine CSS-Regel besteht aus einem <em>Selektor</em>, der bestimmt, welche Elemente gestaltet werden, und einer oder mehreren Eigenschaften mit ihren Werten. Ein Element-Selektor wählt alle Elemente eines Typs aus, ein Klassen-Selektor (<code class="docutils literal notranslate"><span class="pre">.name</span></code>) alle Elemente mit einem bestimmten <code class="docutils literal notranslate"><span class="pre">class</span></code>-Attribut und ein ID-Selektor (<code class="docutils literal notranslate"><span class="pre">#name</span></code>) ein einzelnes Element mit einem bestimmten <code class="docutils literal notranslate"><span class="pre">id</span></code>-Attribut:</p>
+<div class="highlight-css notranslate"><div class="highlight"><pre><span></span><span class="nt">h1</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="k">color</span><span class="p">:</span><span class="w"> </span><span class="mh">#333333</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="p">.</span><span class="nc">ortsname</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="k">background-color</span><span class="p">:</span><span class="w"> </span><span class="kc">yellow</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="p">#</span><span class="nn">einleitung</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="k">font-size</span><span class="p">:</span><span class="w"> </span><span class="mf">1.2</span><span class="kt">rem</span><span class="p">;</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+<p>Farben lassen sich über vordefinierte Namen, als Hexadezimalwerte oder als RGB-Werte angeben. Da Browser einzelne CSS-Eigenschaften unterschiedlich unterstützen, kann dieselbe Seite in verschiedenen Browsern leicht abweichend aussehen. Welche Eigenschaften wo unterstützt werden, zeigt die Übersicht <a class="reference external" href="https://caniuse.com">Can I use</a>.</p>
+</section>
+<section id="webtechnologien-in-den-digital-humanities">
+<h2>Webtechnologien in den Digital Humanities<a class="headerlink" href="#webtechnologien-in-den-digital-humanities" title="Link to this heading">#</a></h2>
+<p>Für die Digital Humanities sind HTML und CSS vor allem deshalb relevant, weil digitale Editionen, Sammlungen und Projektwebsites in aller Regel im Browser präsentiert werden. Auf welchem Weg aus kodierten Quellen eine Webansicht entsteht, unterscheidet sich je nach Projekt. Lange verbreitet war die Umwandlung von <a class="reference internal" href="../abkuerzungen.html#term-TEI"><span class="xref std std-term">TEI</span></a>-Dokumenten in HTML mithilfe von <a class="reference internal" href="../abkuerzungen.html#term-XSLT"><span class="xref std std-term">XSLT</span></a>. Daneben kommen heute eigens entwickelte Webanwendungen und Publikationsumgebungen wie <a class="reference external" href="https://tei-publisher.org">TEI Publisher</a> zum Einsatz, außerdem Bibliotheken wie <a class="reference external" href="https://github.com/TEIC/CETEIcean">CETEIcean</a>, die TEI-Dokumente unmittelbar im Browser darstellen (vgl. <a class="reference internal" href="xml.html"><span class="std std-doc">XML und TEI</span></a>). Unabhängig vom gewählten Weg bleiben Grundkenntnisse in HTML und CSS nötig, um die Darstellung anzupassen, Barrierefreiheit zu gewährleisten und die Präsentation einer Edition kritisch beurteilen zu können. Wie Studierende eigene Briefeditionen als Webseiten umgesetzt haben, zeigt das Projekt <a class="reference internal" href="../projekte/scan-zu-html.html"><span class="std std-doc">Von der Quelle zur webbasierten Präsentation</span></a>.</p>
+</section>
+<section id="ressourcen">
+<h2>Ressourcen<a class="headerlink" href="#ressourcen" title="Link to this heading">#</a></h2>
+<ul class="simple">
+<li><p><a class="reference external" href="https://html.spec.whatwg.org">HTML-Spezifikation der WHATWG</a></p></li>
+<li><p><a class="reference external" href="https://wiki.selfhtml.org/wiki/HTML">SELFHTML</a> mit deutschsprachigen Tutorials zu HTML und CSS</p></li>
+<li><p><a class="reference external" href="https://developer.mozilla.org/en-US/docs/Web/HTML">MDN Web Docs</a> von Mozilla</p></li>
+<li><p><a class="reference external" href="https://validator.w3.org">Markup Validation Service</a> des W3C zur Prüfung von HTML-Dokumenten</p></li>
+</ul>
+</section>
 </section>
 
     <script type="text/x-thebe-config">
@@ -520,6 +610,28 @@ document.write(`
             </div>
             
             
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#das-world-wide-web">Das World Wide Web</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#html">HTML</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#semantisches-html">Semantisches HTML</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#css">CSS</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#webtechnologien-in-den-digital-humanities">Webtechnologien in den Digital Humanities</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ressourcen">Ressourcen</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
               
             
           </div>

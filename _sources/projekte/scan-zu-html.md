@@ -102,4 +102,12 @@ Abschließend erstellen sie, aufbauend auf einem simplen XSL-Stylesheet für die
 
 
 ## Ergebnisse
-Die Editionen, die von den Studierenden erarbeitet wurden, finden sich in den nachfolgenden Kapiteln.
+Die Editionen, die von den Studierenden erarbeitet wurden, finden sich in den nachfolgenden Kapiteln:
+
+- [Brief 2: Ladung vor ein geistliches Gericht](letter-2.md)
+- [Brief 3: Ein Kaufmann unter falschem Namen](letter-3.md)
+- [Brief 5: Gefälschtes Gold aus Erfurt](letter-5.md)
+- [Brief 6: Klage vor einem heimlichen Gericht](letter-6.md)
+- [Brief 10: Ein Rechtsstreit zwischen Josep Gans und Seligmann](letter-10.md)
+- [Brief 15: Geliehenes Silber](letter-15.md)
+- [Brief 16: Ladungen vor das Nürnberger Landgericht](letter-16.md)

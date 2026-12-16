@@ -59,8 +59,10 @@
     <script async="async" src="../../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script defer="defer" src="https://unpkg.com/@popperjs/core@2"></script>
+    <script defer="defer" src="https://unpkg.com/tippy.js@6"></script>
+    <script defer="defer" src="../../_static/tippy/projekte/martha-glass/poster.ae05c7d3-dcfa-4882-8464-946f3074e2ce.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'projekte/martha-glass/poster';</script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
     <link rel="next" title="Bibliografie" href="../../bibliography.html" />
@@ -207,11 +209,14 @@
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../praxis/kuenstliche-intelligenz.html">Künstliche Intelligenz</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../praxis/ki-und-llms.html">Grundlagen: KI und LLMs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../praxis/ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../praxis/prompting.html">Prompting und Prompt Engineering</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../praxis/ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../praxis/ki-in-geschichte.html">KI als Werkzeug und als Methode</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../praxis/llms-geschichtswissenschaft.html">LLMs in der Geschichtswissenschaft</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../praxis/ki-erinnerungskultur.html">KI und Erinnerungskultur</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../praxis/ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../praxis/prompting.html">Prompting und Prompt Engineering</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../praxis/ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../praxis/ki-ethik.html">KI und ethische Fragen</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../praxis/ki-modelle-betreiben.html">Offene, lokale und gehostete Modelle</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../praxis/ki-uni-richtlinien.html">KI-Richtlinien an der Universität</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../praxis/ki-werkzeugkritik.html">KI-Werkzeuge einordnen und bewerten</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../praxis/werkzeuge.html">Werkzeuge</a></li>
@@ -221,7 +226,7 @@
 <li class="toctree-l1"><a class="reference internal" href="../../praxis/geographische-daten.html">Geographische Daten und Karten</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../praxis/hinweise-werkzeuge-quellen-projekte.html">Weiterführende Ressourcen</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">Projekte</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Lehrprojekte</span></p>
 <ul class="current nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="../scan-zu-html.html">Von der Quelle zur webbasierten Präsentation</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../letter-2.html">Brief 2: Ladung vor ein geistliches Gericht</a></li>
@@ -245,6 +250,7 @@
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Bibliografie</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../../bibliography.html">Bibliografie</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../abkuerzungen.html">Abkürzungen</a></li>
 </ul>
 
     </div>
@@ -434,7 +440,9 @@ document.write(`
   </button>
 `);
 </script>
-
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
 </div></div>
       
     </div>
@@ -450,6 +458,19 @@ document.write(`
     <div id="print-main-content">
         <div id="jb-print-toc">
             
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#die-letzten-briefe-von-marianne-joachim">Die letzten Briefe von Marianne Joachim</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#miriam-feiners-tagebuch-19351939">Miriam Feiners Tagebuch (1935–1939)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zwischen-den-zeilen">Zwischen den Zeilen</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#coping-zwischen-vertreibung-und-ungewissheit">Coping zwischen Vertreibung und Ungewissheit</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#premier-combat">Premier Combat</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#renata-laqueur-tagebuch-aus-bergen-belsen">Renata Laqueur: Tagebuch aus Bergen-Belsen</a></li>
+</ul>
+            </nav>
         </div>
     </div>
 </div>
@@ -464,8 +485,44 @@ document.write(`
 <p>Im Seminar haben die Studierenden jeweils ein eigenes Selbstzeugnis zum Holocaust recherchiert und in einer Postersession vorgestellt. Jedes Poster stellt die Quelle in ihrem historischen Kontext vor und zeigt an kurzen Textbeispielen, wie die Schreibenden Gefühle ausdrücken. Abschließend wird das Selbstzeugnis mit dem Tagebuch von Martha Glass verglichen.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Die Poster werden hier mit Einverständnis der Studierenden veröffentlicht, sobald sie vorliegen.</p>
+<p>Die Poster werden hier mit Einverständnis der Studierenden veröffentlicht. Die Poster lassen sich jeweils als PDF herunterladen und dort vergrößern.</p>
 </div>
+<section id="die-letzten-briefe-von-marianne-joachim">
+<h2>Die letzten Briefe von Marianne Joachim<a class="headerlink" href="#die-letzten-briefe-von-marianne-joachim" title="Link to this heading">#</a></h2>
+<p>Briefe der Berlinerin Marianne Joachim (1921–1943), die zur Widerstandsgruppe um Herbert Baum gehörte und in Berlin-Plötzensee hingerichtet wurde.</p>
+<a class="reference internal image-reference" href="../../_images/poster-marianne-joachim.jpg"><img alt="Poster „Die letzten Briefe von Marianne Joachim“" src="../../_images/poster-marianne-joachim.jpg" style="width: 100%;" /></a>
+<p><a class="reference download internal" download="" href="../../_downloads/99e802c0ac48d6e1b6409ce693fe44f4/poster-marianne-joachim.pdf"><code class="xref download docutils literal notranslate"><span class="pre">Poster</span> <span class="pre">als</span> <span class="pre">PDF</span></code></a></p>
+</section>
+<section id="miriam-feiners-tagebuch-19351939">
+<h2>Miriam Feiners Tagebuch (1935–1939)<a class="headerlink" href="#miriam-feiners-tagebuch-19351939" title="Link to this heading">#</a></h2>
+<p>Tagebuch eines Mädchens, das 1928 mit seiner Familie nach Erfurt kam und 1938 ohne seine Eltern nach Palästina auswandern musste.</p>
+<a class="reference internal image-reference" href="../../_images/poster-miriam-feiner.jpg"><img alt="Poster „Miriam Feiners Tagebuch (1935–1939)“" src="../../_images/poster-miriam-feiner.jpg" style="width: 100%;" /></a>
+<p><a class="reference download internal" download="" href="../../_downloads/94eef92e70b1cc9f46c9a7f3e546952b/poster-miriam-feiner.pdf"><code class="xref download docutils literal notranslate"><span class="pre">Poster</span> <span class="pre">als</span> <span class="pre">PDF</span></code></a></p>
+</section>
+<section id="zwischen-den-zeilen">
+<h2>Zwischen den Zeilen<a class="headerlink" href="#zwischen-den-zeilen" title="Link to this heading">#</a></h2>
+<p>Emotionale Ausdrucksformen in einem Brief der Hamburger Orientalistin Hedwig Klein vom 2. November 1941.</p>
+<a class="reference internal image-reference" href="../../_images/poster-hedwig-klein.jpg"><img alt="Poster „Zwischen den Zeilen“" src="../../_images/poster-hedwig-klein.jpg" style="width: 100%;" /></a>
+<p><a class="reference download internal" download="" href="../../_downloads/6532488858cf655f69e889d7b79c3f9a/poster-hedwig-klein.pdf"><code class="xref download docutils literal notranslate"><span class="pre">Poster</span> <span class="pre">als</span> <span class="pre">PDF</span></code></a></p>
+</section>
+<section id="coping-zwischen-vertreibung-und-ungewissheit">
+<h2>Coping zwischen Vertreibung und Ungewissheit<a class="headerlink" href="#coping-zwischen-vertreibung-und-ungewissheit" title="Link to this heading">#</a></h2>
+<p>Die „Polenaktion“ von 1938 in den Erinnerungen des Hamburger Kantors Joseph Cysner.</p>
+<a class="reference internal image-reference" href="../../_images/poster-joseph-cysner.jpg"><img alt="Poster „Coping zwischen Vertreibung und Ungewissheit“" src="../../_images/poster-joseph-cysner.jpg" style="width: 100%;" /></a>
+<p><a class="reference download internal" download="" href="../../_downloads/c335d4d78dc73cf64242ecc178413ba8/poster-joseph-cysner.pdf"><code class="xref download docutils literal notranslate"><span class="pre">Poster</span> <span class="pre">als</span> <span class="pre">PDF</span></code></a></p>
+</section>
+<section id="premier-combat">
+<h2>Premier Combat<a class="headerlink" href="#premier-combat" title="Link to this heading">#</a></h2>
+<p>Jean Moulins Aufzeichnungen über die Tage im Juni 1940, in denen die deutsche Wehrmacht nach Chartres vorrückte.</p>
+<a class="reference internal image-reference" href="../../_images/poster-jean-moulin.jpg"><img alt="Poster „Premier Combat“" src="../../_images/poster-jean-moulin.jpg" style="width: 100%;" /></a>
+<p><a class="reference download internal" download="" href="../../_downloads/c9ca2f561566060f4bf13b8e44a6828b/poster-jean-moulin.pdf"><code class="xref download docutils literal notranslate"><span class="pre">Poster</span> <span class="pre">als</span> <span class="pre">PDF</span></code></a></p>
+</section>
+<section id="renata-laqueur-tagebuch-aus-bergen-belsen">
+<h2>Renata Laqueur: Tagebuch aus Bergen-Belsen<a class="headerlink" href="#renata-laqueur-tagebuch-aus-bergen-belsen" title="Link to this heading">#</a></h2>
+<p>Tagebuch, das Renata Laqueur zwischen März und Dezember 1944 im Konzentrationslager Bergen-Belsen führte.</p>
+<a class="reference internal image-reference" href="../../_images/poster-renata-laqueur.jpg"><img alt="Poster „Renata Laqueur: Tagebuch aus Bergen-Belsen“" src="../../_images/poster-renata-laqueur.jpg" style="width: 100%;" /></a>
+<p><a class="reference download internal" download="" href="../../_downloads/ec83b4254ca1ad828fad71e0dd2e0c46/poster-renata-laqueur.pdf"><code class="xref download docutils literal notranslate"><span class="pre">Poster</span> <span class="pre">als</span> <span class="pre">PDF</span></code></a></p>
+</section>
 </section>
 
     <script type="text/x-thebe-config">
@@ -522,6 +579,26 @@ document.write(`
             </div>
             
             
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#die-letzten-briefe-von-marianne-joachim">Die letzten Briefe von Marianne Joachim</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#miriam-feiners-tagebuch-19351939">Miriam Feiners Tagebuch (1935–1939)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zwischen-den-zeilen">Zwischen den Zeilen</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#coping-zwischen-vertreibung-und-ungewissheit">Coping zwischen Vertreibung und Ungewissheit</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#premier-combat">Premier Combat</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#renata-laqueur-tagebuch-aus-bergen-belsen">Renata Laqueur: Tagebuch aus Bergen-Belsen</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
               
             
           </div>

@@ -59,12 +59,14 @@
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script defer="defer" src="https://unpkg.com/@popperjs/core@2"></script>
+    <script defer="defer" src="https://unpkg.com/tippy.js@6"></script>
+    <script defer="defer" src="../_static/tippy/praxis/llms-geschichtswissenschaft.7a7dd4b4-1b2b-4ccb-b41b-6e18ce67ad9c.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'praxis/llms-geschichtswissenschaft';</script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="KI und Erinnerungskultur" href="ki-erinnerungskultur.html" />
-    <link rel="prev" title="Grundlagen: KI und LLMs" href="ki-und-llms.html" />
+    <link rel="prev" title="KI als Werkzeug und als Methode" href="ki-in-geschichte.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   </head>
@@ -207,11 +209,14 @@
 </details></li>
 <li class="toctree-l1 current active has-children"><a class="reference internal" href="kuenstliche-intelligenz.html">Künstliche Intelligenz</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="ki-und-llms.html">Grundlagen: KI und LLMs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="prompting.html">Prompting und Prompt Engineering</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-in-geschichte.html">KI als Werkzeug und als Methode</a></li>
 <li class="toctree-l2 current active"><a class="current reference internal" href="#">LLMs in der Geschichtswissenschaft</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-erinnerungskultur.html">KI und Erinnerungskultur</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
-<li class="toctree-l2"><a class="reference internal" href="prompting.html">Prompting und Prompt Engineering</a></li>
-<li class="toctree-l2"><a class="reference internal" href="ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-ethik.html">KI und ethische Fragen</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ki-modelle-betreiben.html">Offene, lokale und gehostete Modelle</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-uni-richtlinien.html">KI-Richtlinien an der Universität</a></li>
 <li class="toctree-l2"><a class="reference internal" href="ki-werkzeugkritik.html">KI-Werkzeuge einordnen und bewerten</a></li>
 <li class="toctree-l2"><a class="reference internal" href="werkzeuge.html">Werkzeuge</a></li>
@@ -221,7 +226,7 @@
 <li class="toctree-l1"><a class="reference internal" href="geographische-daten.html">Geographische Daten und Karten</a></li>
 <li class="toctree-l1"><a class="reference internal" href="hinweise-werkzeuge-quellen-projekte.html">Weiterführende Ressourcen</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">Projekte</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Lehrprojekte</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="../projekte/scan-zu-html.html">Von der Quelle zur webbasierten Präsentation</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../projekte/letter-2.html">Brief 2: Ladung vor ein geistliches Gericht</a></li>
@@ -245,6 +250,7 @@
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Bibliografie</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../bibliography.html">Bibliografie</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../abkuerzungen.html">Abkürzungen</a></li>
 </ul>
 
     </div>
@@ -460,10 +466,7 @@ document.write(`
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#arbeit-mit-historischen-quellen">Arbeit mit historischen Quellen</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#verstehen-und-analysieren-von-text">Verstehen und Analysieren von Text</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#fazit">Fazit</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#quellen-und-weiterfuhrende-ressourcen">Quellen und weiterführende Ressourcen</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#zitierte-literatur">Zitierte Literatur</a></li>
-</ul>
-</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#quellen-und-weiterfuhrende-ressourcen">Quellen und weiterführende Ressourcen</a></li>
 </ul>
             </nav>
         </div>
@@ -477,25 +480,22 @@ document.write(`
                   
   <section class="tex2jax_ignore mathjax_ignore" id="llms-in-der-geschichtswissenschaft">
 <h1>LLMs in der Geschichtswissenschaft<a class="headerlink" href="#llms-in-der-geschichtswissenschaft" title="Link to this heading">#</a></h1>
-<p>LLMs wie ChatGPT können nicht nur beim Verfassen von Texten unterstützen, sondern bieten darüber hinaus vielfältige Einsatzmöglichkeiten, auch besonders im Bereich der Geschichtswissenschaften.</p>
+<p><a class="reference internal" href="../abkuerzungen.html#term-LLM"><span class="xref std std-term">LLMs</span></a> wie ChatGPT können nicht nur beim Verfassen von Texten unterstützen, sondern bieten darüber hinaus vielfältige Einsatzmöglichkeiten, auch besonders im Bereich der Geschichtswissenschaften.</p>
 <section id="arbeit-mit-historischen-quellen">
 <h2>Arbeit mit historischen Quellen<a class="headerlink" href="#arbeit-mit-historischen-quellen" title="Link to this heading">#</a></h2>
-<p>Bei der Transkription von historischen Quellen kommt oft <em>Optical Character Recognition (OCR)</em> zum Einsatz. <em>OCR</em>-Tools werden oft mithilfe von KI verbessert. LLMs können auch hilfreich dabei sein, den Output von OCR zu bereinigen, indem sie Fehler erkennen und korrigieren.</p>
+<p>Bei der Transkription von historischen Quellen kommt oft <em>Optical Character Recognition (OCR)</em> zum Einsatz. <em>OCR</em>-Tools werden oft mithilfe von KI verbessert. LLMs können auch hilfreich dabei sein, den Output von OCR zu bereinigen, indem sie Fehler erkennen und korrigieren. Inzwischen können multimodale LLMs Scans auch direkt transkribieren, auch bei Handschriften. Die Ergebnisse müssen aber ebenso wie bei OCR geprüft werden.</p>
 </section>
 <section id="verstehen-und-analysieren-von-text">
 <h2>Verstehen und Analysieren von Text<a class="headerlink" href="#verstehen-und-analysieren-von-text" title="Link to this heading">#</a></h2>
-<p>Ein zentrales Anwendungsfeld von LLMs ist nicht nur das Verfassen, sondern auch das Verstehen und die Analyse von Texten. Für die Geschichtswissenschaften hilfreich können u. a. <em>Named Entity Recognition</em>, <em>Sentiment Analysis</em>, <em>Topic Modelling</em> und <em>Stilometrie</em>-Analysen sein. Diese Methoden werden vor allem dann eingesetzt, wenn große Textmengen schnell und systematisch analysiert werden sollen.</p>
+<p>Ein zentrales Anwendungsfeld von LLMs ist nicht nur das Verfassen, sondern auch das Verstehen und die Analyse von Texten. Für die Geschichtswissenschaften hilfreich können u. a. <em>Named Entity Recognition</em>, <em>Sentiment Analysis</em>, <em>Topic Modelling</em> und <em>Stilometrie</em>-Analysen sein. Diese Methoden werden vor allem dann eingesetzt, wenn große Textmengen schnell und systematisch analysiert werden sollen. Beispiele dafür finden sich im Kapitel <a class="reference internal" href="nlp-methoden-in-der-digital-history.html"><span class="std std-doc">NLP-Methoden in der Digital History</span></a>.</p>
 </section>
 <section id="fazit">
 <h2>Fazit<a class="headerlink" href="#fazit" title="Link to this heading">#</a></h2>
-<p>LLMs können auf vielfältige Art und Weise zu einem vertieften Textverständnis beitragen – angefangen von Zusammenfassungen und „Übersetzungen“ in leichte Sprache über Verfeinerung automatischer Transkription bis hin zur computergestützten Textanalyse. Methoden wie <em>NER</em> oder <em>Sentiment Analysis</em> eröffnen neue Herangehensweisen an die Analyse historischer Quellen. Auf ihrer Basis können Daten ausgewertet und visualisiert werden – u. a. können identifizierte Entitäten (Personen, Orte, …) in Beziehungsnetzwerken dargestellt, chronologische Zusammenhänge können erschlossen und Entitäten mit Ortsbezug können auf Karten projiziert werden.</p>
+<p>LLMs können auf vielfältige Art und Weise zu einem vertieften Textverständnis beitragen – angefangen von Zusammenfassungen und „Übersetzungen“ in leichte Sprache über Verfeinerung automatischer Transkription bis hin zur computergestützten Textanalyse. Methoden wie <em><a class="reference internal" href="../abkuerzungen.html#term-NER"><span class="xref std std-term">NER</span></a></em> oder <em>Sentiment Analysis</em> eröffnen neue Herangehensweisen an die Analyse historischer Quellen. Auf ihrer Basis können Daten ausgewertet und visualisiert werden – u. a. können identifizierte Entitäten (Personen, Orte, …) in Beziehungsnetzwerken dargestellt, chronologische Zusammenhänge können erschlossen und Entitäten mit Ortsbezug können auf Karten projiziert werden.</p>
 </section>
 <section id="quellen-und-weiterfuhrende-ressourcen">
 <h2>Quellen und weiterführende Ressourcen<a class="headerlink" href="#quellen-und-weiterfuhrende-ressourcen" title="Link to this heading">#</a></h2>
 <p>Die Chancen und Herausforderungen von LLMs in der Geschichtswissenschaft schlüsselt auch <a class="reference external" href="https://dhdhi.hypotheses.org/9197">dieser</a> Blogbeitrag auf.</p>
-<section id="zitierte-literatur">
-<h3>Zitierte Literatur<a class="headerlink" href="#zitierte-literatur" title="Link to this heading">#</a></h3>
-<span class="target" id="id1"></span></section>
 </section>
 </section>
 
@@ -530,12 +530,12 @@ document.write(`
                   
 <div class="prev-next-area">
     <a class="left-prev"
-       href="ki-und-llms.html"
+       href="ki-in-geschichte.html"
        title="previous page">
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title">Grundlagen: KI und LLMs</p>
+        <p class="prev-next-title">KI als Werkzeug und als Methode</p>
       </div>
     </a>
     <a class="right-next"
@@ -566,10 +566,7 @@ document.write(`
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#arbeit-mit-historischen-quellen">Arbeit mit historischen Quellen</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#verstehen-und-analysieren-von-text">Verstehen und Analysieren von Text</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#fazit">Fazit</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#quellen-und-weiterfuhrende-ressourcen">Quellen und weiterführende Ressourcen</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#zitierte-literatur">Zitierte Literatur</a></li>
-</ul>
-</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#quellen-und-weiterfuhrende-ressourcen">Quellen und weiterführende Ressourcen</a></li>
 </ul>
   </nav></div>
 

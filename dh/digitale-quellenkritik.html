@@ -59,8 +59,10 @@
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script defer="defer" src="https://unpkg.com/@popperjs/core@2"></script>
+    <script defer="defer" src="https://unpkg.com/tippy.js@6"></script>
+    <script defer="defer" src="../_static/tippy/dh/digitale-quellenkritik.5e263d70-28c6-4c6f-bbcc-86f705cf3526.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'dh/digitale-quellenkritik';</script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="Modellierung" href="../theorie/modellierung.html" />
@@ -207,11 +209,14 @@
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../praxis/kuenstliche-intelligenz.html">Künstliche Intelligenz</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/ki-und-llms.html">Grundlagen: KI und LLMs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/prompting.html">Prompting und Prompt Engineering</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-in-geschichte.html">KI als Werkzeug und als Methode</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/llms-geschichtswissenschaft.html">LLMs in der Geschichtswissenschaft</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/ki-erinnerungskultur.html">KI und Erinnerungskultur</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-texte-schreiben.html">Texte schreiben mit KI</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../praxis/prompting.html">Prompting und Prompt Engineering</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-fehler-beispiele.html">Fehler und falsche Informationen in KI-Chatbots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-ethik.html">KI und ethische Fragen</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../praxis/ki-modelle-betreiben.html">Offene, lokale und gehostete Modelle</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/ki-uni-richtlinien.html">KI-Richtlinien an der Universität</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/ki-werkzeugkritik.html">KI-Werkzeuge einordnen und bewerten</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../praxis/werkzeuge.html">Werkzeuge</a></li>
@@ -221,7 +226,7 @@
 <li class="toctree-l1"><a class="reference internal" href="../praxis/geographische-daten.html">Geographische Daten und Karten</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../praxis/hinweise-werkzeuge-quellen-projekte.html">Weiterführende Ressourcen</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">Projekte</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Lehrprojekte</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="../projekte/scan-zu-html.html">Von der Quelle zur webbasierten Präsentation</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../projekte/letter-2.html">Brief 2: Ladung vor ein geistliches Gericht</a></li>
@@ -245,6 +250,7 @@
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Bibliografie</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../bibliography.html">Bibliografie</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../abkuerzungen.html">Abkürzungen</a></li>
 </ul>
 
     </div>
@@ -434,7 +440,9 @@ document.write(`
   </button>
 `);
 </script>
-
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
 </div></div>
       
     </div>
@@ -450,6 +458,20 @@ document.write(`
     <div id="print-main-content">
         <div id="jb-print-toc">
             
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#hermeneutik-und-digitale-hermeneutik">Hermeneutik und digitale Hermeneutik</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#quellenkritik-im-digitalen">Quellenkritik im Digitalen</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#historische-daten">Historische Daten</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#close-reading-und-distant-reading">Close Reading und Distant Reading</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#deterministische-und-probabilistische-werkzeuge">Deterministische und probabilistische Werkzeuge</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#digitale-kompetenzen">Digitale Kompetenzen</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zitierte-literatur">Zitierte Literatur</a></li>
+</ul>
+            </nav>
         </div>
     </div>
 </div>
@@ -465,11 +487,79 @@ document.write(`
 <p>Die Digitalisierung und die Anwendung digitaler Methoden führen zu neuen Fragestellungen und Herangehensweisen. Zentrale Fragen sind dabei:</p>
 <ul class="simple">
 <li><p>Welche Anforderungen ergeben sich durch Digitalisierung und den Einsatz von digitalen Methoden an die „klassische“ historische Hermeneutik?</p></li>
-<li><p>Wie lässt sich Quellenkritik in digitalen Umgebungen – etwa bei digitalen Editionen, Datenbanken oder „born digital“-Quellen – methodisch angemessen durchführen?</p></li>
+<li><p>Wie lässt sich Quellenkritik in digitalen Umgebungen, etwa bei digitalen Editionen, Datenbanken oder „born digital“-Quellen, methodisch angemessen durchführen?</p></li>
 <li><p>An welchen Stellen im Forschungsprozess und im wissenschaftlichen Arbeiten verändert der Einsatz digitaler Werkzeuge das Verständnis, die Interpretation und das Arbeiten mit historischen Quellen?</p></li>
 <li><p>Inwiefern beeinflussen algorithmische Verfahren, Datenmodellierung oder Visualisierungen die Interpretation?</p></li>
 <li><p>Welche Rollen spielen digitale Kompetenzen?</p></li>
 </ul>
+<section id="hermeneutik-und-digitale-hermeneutik">
+<h2>Hermeneutik und digitale Hermeneutik<a class="headerlink" href="#hermeneutik-und-digitale-hermeneutik" title="Link to this heading">#</a></h2>
+<p>Die Hermeneutik als Lehre vom Verstehen und Auslegen von Texten und anderen Zeugnissen prägt die Geschichtswissenschaft seit dem 19. Jahrhundert. Wilhelm Dilthey verstand das Verstehen als Zugang zu historischer Erfahrung <span id="id1">[<a class="reference internal" href="#id63" title="Wilhelm Dilthey. Die Entstehung der Hermeneutik. In Philosophische Abhandlungen. Christoph Sigwart zu seinem siebzigsten Geburtstage 28. März 1900 gewidmet, pages 185–202. Mohr, Tübingen, 1900.">Dil00</a>]</span>. Grundlegend ist dabei die Figur des hermeneutischen Zirkels, in dem sich das Verständnis des Einzelnen und des Ganzen ebenso wechselseitig bedingen wie das Vorverständnis der Forschenden und die Quelle selbst <span id="id2">[<a class="reference internal" href="#id49" title="Hans-Georg Gadamer. Wahrheit und Methode. Grundzüge einer philosophischen Hermeneutik. Mohr, Tübingen, 1960.">Gad60</a>]</span>. Methodisch konkretisiert sich diese Haltung in der historisch-kritischen Methode mit ihren Arbeitsschritten Heuristik, Quellenkritik und Interpretation.</p>
+<p>Die Digitalisierung betrifft dieses Arbeiten in mehrfacher Hinsicht. Quellen liegen zunehmend als Digitalisate oder als genuin digitale Zeugnisse (<em>born digital</em>) vor und werden mit Werkzeugen gesucht und ausgewertet, die immer häufiger auf <a class="reference internal" href="../abkuerzungen.html#term-KI"><span class="xref std std-term">KI</span></a> beruhen. Damit wandeln sich auch die Praktiken des Recherchierens, Schreibens und Publizierens. Zwischen Forschende und Quelle treten damit neue Vermittlungsinstanzen wie Benutzeroberflächen, Datenmodelle und Algorithmen. Eine digitale Hermeneutik versteht diese Instanzen als Teil des Verstehensprozesses und macht sie selbst zum Gegenstand der Reflexion <span id="id3">[<a class="reference internal" href="#id67" title="Torsten Hiltmann. Vom Medienwandel zum Methodenwandel. Die fortschreitende Digitalisierung und ihre Konsequenzen für die Geschichtswissenschaften in historischer Perspektive. In Karoline Dominika Döring, Stefan Haas, Mareike König, and Jörg Wettlaufer, editors, Digital History. Konzepte, Methoden und Kritiken Digitaler Geschichtswissenschaft, pages 13–44. De Gruyter Oldenbourg, Berlin, Boston, 2022. doi:10.1515/9783110757101-002.">Hil22</a>, <a class="reference internal" href="#id66" title="Torsten Hiltmann. Hermeneutik in Zeiten der KI. Large Language Models als hermeneutische Instrumente in den Geschichtswissenschaften. In Gerhard Schreiber and Lukas Ohly, editors, KI:Text. Diskurse über KI-Textgeneratoren, pages 201–232. De Gruyter, Berlin, Boston, 2024. doi:10.1515/9783111351490-014.">Hil24</a>]</span>.</p>
+</section>
+<section id="quellenkritik-im-digitalen">
+<h2>Quellenkritik im Digitalen<a class="headerlink" href="#quellenkritik-im-digitalen" title="Link to this heading">#</a></h2>
+<p>Die Grundfragen der Quellenkritik bleiben auch im Digitalen bestehen: Wer hat eine Information erstellt und in welchem Umfeld? Mit welcher Absicht und für welche Zielgruppe ist sie entstanden? Lassen sich die Aussagen anhand von Belegen nachprüfen und stimmen sie mit unabhängigen Quellen überein? Diese Fragen richten sich heute nicht nur an historische Dokumente, sondern ebenso an Webseiten, Datenbanken oder die Ausgaben von KI-Chatbots.</p>
+<p>Hinzu kommen Fragen, die sich aus dem Prozess der Digitalisierung und Erschließung ergeben:</p>
+<ul class="simple">
+<li><p>Was ist das Original und was das Digitalisat? Was geht bei der Digitalisierung verloren, etwa die Materialität oder der Überlieferungskontext, und was kommt hinzu, etwa Durchsuchbarkeit und Metadaten?</p></li>
+<li><p>Wer hat nach welchen Kriterien digitalisiert, ausgewählt und erschlossen?</p></li>
+<li><p>Welche Fehler bringen automatische Verfahren wie OCR und HTR, Normalisierung oder automatische Verschlagwortung mit sich?</p></li>
+<li><p>Welche Werkzeuge haben die Suche und Auswahl der Quellen geprägt, etwa eine Suchmaschine, eine Datenbank oder ein Chatbot?</p></li>
+</ul>
+<p>Die Quellenkritik erweitert sich damit um eine Daten- und eine Werkzeugkritik. Kriterien für Letztere finden sich im Kapitel <a class="reference internal" href="../praxis/ki-werkzeugkritik.html"><span class="std std-doc">KI-Werkzeuge einordnen und bewerten</span></a>, Fragen zur Dokumentation und Nachnutzbarkeit von Daten im Kapitel <a class="reference internal" href="../praxis/forschungsdaten.html"><span class="std std-doc">Forschungsdaten</span></a>.</p>
+</section>
+<section id="historische-daten">
+<h2>Historische Daten<a class="headerlink" href="#historische-daten" title="Link to this heading">#</a></h2>
+<p>Historische Quellen weisen Eigenschaften auf, die ihre Überführung in Daten erschweren. In der Regel sind sie fragmentarisch überliefert, sodass das Erhaltene immer nur einen Ausschnitt dessen zeigt, was einmal existiert hat. Hinzu kommen Mehrdeutigkeiten, etwa bei Datierungen oder bei uneinheitlichen Schreibweisen von Personen- und Ortsnamen, sowie die Prägung durch das Medium, in dem eine Quelle entstanden und überliefert ist. Jede Datenmodellierung und jede digitale Analyse muss deshalb einen Umgang mit Lücken und Unsicherheiten finden, statt diese stillschweigend zu glätten.</p>
+</section>
+<section id="close-reading-und-distant-reading">
+<h2>Close Reading und Distant Reading<a class="headerlink" href="#close-reading-und-distant-reading" title="Link to this heading">#</a></h2>
+<p>Die klassische hermeneutische Praxis ist das <em>Close Reading</em>, die genaue und interpretierende Lektüre einzelner Texte. Unter dem Begriff <em>Distant Reading</em> hat Franco Moretti dem eine Analyse großer Textmengen mit computergestützten Verfahren gegenübergestellt, die Muster, Trends und Strukturen sichtbar macht, die bei der Einzellektüre verborgen bleiben <span id="id4">[<a class="reference internal" href="#id65" title="Franco Moretti. Distant Reading. Verso, London, New York, 2013.">Mor13</a>]</span>. Der auf Martin Mueller zurückgehende Ansatz des <em>Scalable Reading</em> betont, dass beide Perspektiven einander nicht ausschließen <span id="id5">[<a class="reference internal" href="#id64" title="Thomas Weitin. Scalable Reading. Zeitschrift für Literaturwissenschaft und Linguistik, 47(1):1–6, 2017. doi:10.1007/s41244-017-0048-4.">Wei17</a>]</span>. Vielmehr wechseln Forschende zwischen den Ebenen: Auffälligkeiten, die eine quantitative Analyse zutage fördert, werfen neue Fragen auf, die wiederum eine genaue Lektüre erfordern.</p>
+</section>
+<section id="deterministische-und-probabilistische-werkzeuge">
+<h2>Deterministische und probabilistische Werkzeuge<a class="headerlink" href="#deterministische-und-probabilistische-werkzeuge" title="Link to this heading">#</a></h2>
+<p>Für die Kritik digitaler Werkzeuge ist eine weitere Unterscheidung hilfreich. Deterministische Verfahren wie regelbasierte Systeme oder klassische Algorithmen liefern bei gleicher Eingabe stets dasselbe Ergebnis. Probabilistische Verfahren wie <a class="reference internal" href="../abkuerzungen.html#term-LLM"><span class="xref std std-term">LLMs</span></a> beruhen dagegen auf Wahrscheinlichkeiten, sodass ihre Ergebnisse auch bei identischer Eingabe variieren können. Das hat unmittelbare Folgen für das wissenschaftliche Arbeiten: Ergebnisse probabilistischer Werkzeuge lassen sich nicht ohne Weiteres reproduzieren und müssen daher sorgfältig dokumentiert und überprüft werden, bevor sie zitiert oder weiterverwendet werden.</p>
+</section>
+<section id="digitale-kompetenzen">
+<h2>Digitale Kompetenzen<a class="headerlink" href="#digitale-kompetenzen" title="Link to this heading">#</a></h2>
+<p>Die genannten Anforderungen setzen Kompetenzen voraus, die über den klassischen Methodenkanon der Geschichtswissenschaft hinausgehen. In der Diskussion finden sich dafür zahlreiche Begriffe, von <em>Information Literacy</em> und <em>Data Literacy</em> über <em>Search Literacy</em> und <em>Tool Literacy</em> bis zur <em>AI Literacy</em> <span id="id6">[<a class="reference internal" href="#id13" title="Duri Long and Brian Magerko. What is AI Literacy? Competencies and Design Considerations. In Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems, 1–16. 2020. doi:10.1145/3313831.3376727.">LM20</a>]</span>. Gemeinsam ist ihnen die Einsicht, dass digitale Werkzeuge nicht nur bedient, sondern in ihrer Funktionsweise und ihren Grenzen verstanden werden müssen. Für den Einsatz von KI in der historischen Lehre hat etwa die American Historical Association <a class="reference external" href="https://www.historians.org/wp-content/uploads/2025/08/AHA-Artificial-Intelligence-in-History-Education.pdf">Leitlinien</a> veröffentlicht.</p>
+</section>
+<section id="zitierte-literatur">
+<h2>Zitierte Literatur<a class="headerlink" href="#zitierte-literatur" title="Link to this heading">#</a></h2>
+<div class="docutils container" id="id7">
+<div role="list" class="citation-list">
+<div class="citation" id="id63" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id1">Dil00</a><span class="fn-bracket">]</span></span>
+<p>Wilhelm Dilthey. Die Entstehung der Hermeneutik. In <em>Philosophische Abhandlungen. Christoph Sigwart zu seinem siebzigsten Geburtstage 28. März 1900 gewidmet</em>, pages 185–202. Mohr, Tübingen, 1900.</p>
+</div>
+<div class="citation" id="id49" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id2">Gad60</a><span class="fn-bracket">]</span></span>
+<p>Hans-Georg Gadamer. <em>Wahrheit und Methode. Grundzüge einer philosophischen Hermeneutik</em>. Mohr, Tübingen, 1960.</p>
+</div>
+<div class="citation" id="id67" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id3">Hil22</a><span class="fn-bracket">]</span></span>
+<p>Torsten Hiltmann. Vom Medienwandel zum Methodenwandel. Die fortschreitende Digitalisierung und ihre Konsequenzen für die Geschichtswissenschaften in historischer Perspektive. In Karoline Dominika Döring, Stefan Haas, Mareike König, and Jörg Wettlaufer, editors, <em>Digital History. Konzepte, Methoden und Kritiken Digitaler Geschichtswissenschaft</em>, pages 13–44. De Gruyter Oldenbourg, Berlin, Boston, 2022. <a class="reference external" href="https://doi.org/10.1515/9783110757101-002">doi:10.1515/9783110757101-002</a>.</p>
+</div>
+<div class="citation" id="id66" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id3">Hil24</a><span class="fn-bracket">]</span></span>
+<p>Torsten Hiltmann. Hermeneutik in Zeiten der KI. Large Language Models als hermeneutische Instrumente in den Geschichtswissenschaften. In Gerhard Schreiber and Lukas Ohly, editors, <em>KI:Text. Diskurse über KI-Textgeneratoren</em>, pages 201–232. De Gruyter, Berlin, Boston, 2024. <a class="reference external" href="https://doi.org/10.1515/9783111351490-014">doi:10.1515/9783111351490-014</a>.</p>
+</div>
+<div class="citation" id="id13" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id6">LM20</a><span class="fn-bracket">]</span></span>
+<p>Duri Long and Brian Magerko. What is AI Literacy? Competencies and Design Considerations. In <em>Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems</em>, 1–16. 2020. <a class="reference external" href="https://doi.org/10.1145/3313831.3376727">doi:10.1145/3313831.3376727</a>.</p>
+</div>
+<div class="citation" id="id65" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id4">Mor13</a><span class="fn-bracket">]</span></span>
+<p>Franco Moretti. <em>Distant Reading</em>. Verso, London, New York, 2013.</p>
+</div>
+<div class="citation" id="id64" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id5">Wei17</a><span class="fn-bracket">]</span></span>
+<p>Thomas Weitin. Scalable Reading. <em>Zeitschrift für Literaturwissenschaft und Linguistik</em>, 47(1):1–6, 2017. <a class="reference external" href="https://doi.org/10.1007/s41244-017-0048-4">doi:10.1007/s41244-017-0048-4</a>.</p>
+</div>
+</div>
+</div>
+</section>
 </section>
 
     <script type="text/x-thebe-config">
@@ -526,6 +616,27 @@ document.write(`
             </div>
             
             
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#hermeneutik-und-digitale-hermeneutik">Hermeneutik und digitale Hermeneutik</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#quellenkritik-im-digitalen">Quellenkritik im Digitalen</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#historische-daten">Historische Daten</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#close-reading-und-distant-reading">Close Reading und Distant Reading</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#deterministische-und-probabilistische-werkzeuge">Deterministische und probabilistische Werkzeuge</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#digitale-kompetenzen">Digitale Kompetenzen</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zitierte-literatur">Zitierte Literatur</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
               
             
           </div>
