@@ -5,7 +5,7 @@
 | {numref}`simples-erm` | Einfaches Entity-Relationship-Modell zur Briefkorrespondenz | eigene Abbildung |
 | {numref}`nbb-erm` | Entity-Relationship-Modell zu den Nürnberger Briefbüchern | eigene Abbildung |
 | {numref}`grundbegriffe-rel-db` | Bestandteile einer relationalen Datenbank | eigene Abbildung nach Bühler u. a. 2019 |
-| {numref}`sonnet` | Shakespeares Sonett 130 | Lou Burnard, [What is the Text Encoding Initiative?](https://books.openedition.org/oep/688), OpenEdition Press |
+| {numref}`sonnet` | Shakespeares Sonett 130 in der Quarto-Ausgabe von 1609 | Folger Shakespeare Library, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sonnet_130_1609.jpg), gemeinfrei |
 | {numref}`tokenization` | Tokenisierung | eigene Abbildung |
 | {numref}`lemmatization` | Lemmatisierung | eigene Abbildung |
 | {numref}`pos-tagging` | POS-Tagging | eigene Abbildung |
@@ -23,7 +23,7 @@
 | {numref}`ml-beispiel-4` | Berechnung des vierten Knotens | eigene Abbildung |
 | {numref}`ml-beispiel-output` | Ausgabe des neuronalen Netzes | eigene Abbildung |
 | {numref}`trainingsmechanismus` | Trainingsmechanismus | eigene Abbildung |
-| {numref}`jakob-viehausen` | Falsche Antwort eines KI-Chatbots zu einer erfundenen Person | Screenshot von ChatGPT (GPT-4o mini), Mai 2025 |
+| {numref}`jakob-viehausen` | Falsche Antwort eines KI-Chatbots zu einer erfundenen Person | eigene Abbildung mit dem Text einer Antwort von ChatGPT (GPT-4o mini), Mai 2025 |
 | {numref}`europa` | KI-generierte Europakarte | generiert mit ChatGPT, Mai 2025 |
 | {numref}`capitals` | KI-generierte Karte europäischer Hauptstädte | generiert mit ChatGPT, Mai 2025 |
 | {numref}`algorithmic-bias` | Arten algorithmischer Biases | eigene Abbildung nach Suresh und Guttag 2021 |
